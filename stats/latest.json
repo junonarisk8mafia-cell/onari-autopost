@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T21:09+09:00",
+ "fetched_at": "2026-11-29T06:09+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -17,8 +17,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 14,
-     "reach": 13,
+     "views": 120,
+     "reach": 111,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -53,7 +53,7 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 247,
+     "views": 249,
      "reach": 220,
      "likes": 1,
      "comments": 0,
@@ -563,7 +563,7 @@
        "end_time": "2026-11-27T08:00:00+0000"
       },
       {
-       "value": 116,
+       "value": 186,
        "end_time": "2026-11-28T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795694961&until=1795781361",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795867763&until=1795954163"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795727391&until=1795813791",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795900193&until=1795986593"
    }
   },
   "posts": [
@@ -613,7 +613,7 @@
     "text": "税務署に行ってきた。 屋号は「Onari Creations」。  昼は造船所で溶接。 夜はAIを相棒に、アプリを作って",
     "permalink": "https://www.threads.com/@onaricreations/post/DgSAYtXFmqV",
     "insights": {
-     "views": 113,
+     "views": 124,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -627,7 +627,7 @@
     "text": "本屋のビジネス書ランキングを見てきた。 上位10冊のうち、AIの本が2冊。 溶接の本は、0冊。  AIで株、AIで仕事。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgPbqxDlCXU",
     "insights": {
-     "views": 45,
+     "views": 50,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -641,7 +641,7 @@
     "text": "リフォーム会社の倒産が、今年1〜9月で96件。過去最多。 資材は高い、値引きは求められる。  仕事は続くって言われてる。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgM237PFl6a",
     "insights": {
-     "views": 595,
+     "views": 596,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -655,7 +655,7 @@
     "text": "SOSを出さずに、突然辞める「びっくり退職」が増えてるらしい。 辞めた人の54%は、本当の理由を会社に言わなかった。  ",
     "permalink": "https://www.threads.com/@onaricreations/post/DgKSDjlkQnz",
     "insights": {
-     "views": 70,
+     "views": 71,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -669,7 +669,7 @@
     "text": "勤労感謝の日、作業着で行けばラーメン70円の店があったらしい。 毎年10円ずつ下げて、2032年には10円を目指すとか。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgHtaIsHNy0",
     "insights": {
-     "views": 140,
+     "views": 141,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -683,7 +683,7 @@
     "text": "今、俺が払ってるサブスクは、AIだけ。  その分、AIを相棒にして、溶接の仕事終わりにアプリを作ってる。 溶接の知識をク",
     "permalink": "https://www.threads.com/@onaricreations/post/DgCj6XxFsTX",
     "insights": {
-     "views": 86,
+     "views": 87,
      "likes": 1,
      "replies": 1,
      "reposts": 0,
@@ -697,7 +697,7 @@
     "text": "スペースXが、宇宙船を巨大なクレーンの腕で空中キャッチしたらしい。  それで思い出した。 イーロン・マスクが去年、ジョー",
     "permalink": "https://www.threads.com/@onaricreations/post/Df_-xqyoalB",
     "insights": {
-     "views": 82,
+     "views": 83,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -711,7 +711,7 @@
     "text": "正直、家はほしい。 でも買うと、あとあと面倒やから考えてる。  子育て世帯が中古の家を買う時、フラット35の金利が優遇さ",
     "permalink": "https://www.threads.com/@onaricreations/post/Df9Z-CGFjU1",
     "insights": {
-     "views": 177,
+     "views": 178,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -725,7 +725,7 @@
     "text": "造船所で一番すごいと思うのは、クレーンの運転士。  ブロックを反転する時や、壁で見えへん所は、 玉掛けの指示だけを頼りに",
     "permalink": "https://www.threads.com/@onaricreations/post/Df61MRMEQP3",
     "insights": {
-     "views": 261,
+     "views": 262,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -739,7 +739,7 @@
     "text": "俺の現場は、30〜40代が多い。  せやから「現場に40〜50代がいない」って話が回ってきて、ちょっと驚いた。 このまま",
     "permalink": "https://www.threads.com/@onaricreations/post/Df4QXwYIJnp",
     "insights": {
-     "views": 362,
+     "views": 363,
      "likes": 0,
      "replies": 1,
      "reposts": 0,
@@ -753,7 +753,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7265,
+     "views": 7269,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -767,7 +767,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14100,
+     "views": 14104,
      "likes": 56,
      "replies": 16,
      "reposts": 0,
@@ -781,7 +781,7 @@
     "text": "日曜。今週もなんとか終わった。  6日働いて、腰にきてる。  日曜の回復法、ひとつだけ教えて。",
     "permalink": "https://www.threads.com/@onaricreations/post/Dfwh-t0lmMW",
     "insights": {
-     "views": 199,
+     "views": 200,
      "likes": 1,
      "replies": 2,
      "reposts": 0,
@@ -795,7 +795,7 @@
     "text": "しんどい時でも、聞かれたら「大丈夫っす」。  アメリカの調査で、10人に7人が 職場で「大丈夫なフリ」をしてるらしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/Dft9LuJmz-x",
     "insights": {
-     "views": 383,
+     "views": 384,
      "likes": 5,
      "replies": 0,
      "reposts": 0,
@@ -809,7 +809,7 @@
     "text": "AIの王様みたいな会社、NVIDIAのトップが急に辞めた。 株価も急落してるらしい。  報道では、中国のスパイと疑われる",
     "permalink": "https://www.threads.com/@onaricreations/post/DfqKgTZmAV0",
     "insights": {
-     "views": 251,
+     "views": 252,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -823,7 +823,7 @@
     "text": "学校説明会にコーヒー持っていくのはアリかナシか、で揉めてるらしい。  現場やと、朝の缶コーヒーは儀式みたいなもん。 あれ",
     "permalink": "https://www.threads.com/@onaricreations/post/Dfozr9elQ69",
     "insights": {
-     "views": 270,
+     "views": 271,
      "likes": 0,
      "replies": 7,
      "reposts": 0,
@@ -837,7 +837,7 @@
     "text": "20万で殴っても、6万しか効かない。  毎月の返済20万のうち、14万は利息と延滞金に吸われる。 借金のHPは、ほとんど",
     "permalink": "https://www.threads.com/@onaricreations/post/DfmfGLumLTh",
     "insights": {
-     "views": 126,
+     "views": 127,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -851,7 +851,7 @@
     "text": "鳥取の食フェス、5万人の見込みで、来たのは約500人らしい。  出店者さん、他人事と思えん。 見込みと現実の差、俺も知っ",
     "permalink": "https://www.threads.com/@onaricreations/post/Dfk9vDyn4sU",
     "insights": {
-     "views": 324,
+     "views": 325,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -865,7 +865,7 @@
     "text": "しまむらのセールが話題になってる。  作業着、前みたいに買えなくなった。 溶接の火花で、すぐ穴があく。 なのに値段は上が",
     "permalink": "https://www.threads.com/@onaricreations/post/Dfj3MClnIfB",
     "insights": {
-     "views": 528,
+     "views": 529,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -879,7 +879,7 @@
     "text": "実習生に、現場用語が伝わらない。  「開先とって」 「仮付けしといて」 「ケガキ線どこ？」  日本人の新人でも最初わから",
     "permalink": "https://www.threads.com/@onaricreations/post/DfjqO8OlYkH",
     "insights": {
-     "views": 330,
+     "views": 331,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -893,7 +893,7 @@
     "text": "「物価が上がってる」と感じてる人、99.4%。 家計が苦しくなった人、88.2%。 （2026年9月の調査）  残りの0",
     "permalink": "https://www.threads.com/@onaricreations/post/DfiT9vUEkTZ",
     "insights": {
-     "views": 104,
+     "views": 105,
      "likes": 1,
      "replies": 1,
      "reposts": 0,
@@ -907,7 +907,7 @@
     "text": "借金800万が、794万になった。 1か月で減ったのは6万。  このペースやと、単純計算で完済まで11年。 長すぎて、笑",
     "permalink": "https://www.threads.com/@onaricreations/post/DfhBokkm2uF",
     "insights": {
-     "views": 5949,
+     "views": 5950,
      "likes": 66,
      "replies": 11,
      "reposts": 0,
@@ -921,7 +921,7 @@
     "text": "将来不安  20〜30代の4割以上が「次に何をすべきかわからない」らしい。 分かる。俺も昔そうだった。 今の俺の答えはシ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfgsgRamYmJ",
     "insights": {
-     "views": 157,
+     "views": 158,
      "likes": 0,
      "replies": 1,
      "reposts": 0,
@@ -935,7 +935,7 @@
     "text": "日曜。今週もなんとか終わった。  借金800万、毎月20万。数字は重いけど、ここに書くと少しだけ軽くなる。  今週がんば",
     "permalink": "https://www.threads.com/@onaricreations/post/Dfc9BoJGb-g",
     "insights": {
-     "views": 1707,
+     "views": 1709,
      "likes": 45,
      "replies": 3,
      "reposts": 0,
@@ -949,7 +949,7 @@
     "text": "造船所で溶接してる借金持ちの職人です。  求人票、ちゃんと最後まで読んでる？ 全部好条件に見える4つ、あなたならどれに応",
     "permalink": "https://www.threads.com/@onaricreations/post/DfbyZ18Gcf0",
     "insights": {
-     "views": 282,
+     "views": 283,
      "likes": 2,
      "replies": 1,
      "reposts": 0,
@@ -963,7 +963,7 @@
     "text": "金曜。今週も月曜から火花浴びた。  作業着、まじで穴だらけ。 最近の作業着、バリ高いしなぁ。  職人のみんな、最近の作業",
     "permalink": "https://www.threads.com/@onaricreations/post/DfYY5A2mmgE",
     "insights": {
-     "views": 423,
+     "views": 424,
      "likes": 3,
      "replies": 0,
      "reposts": 0,
@@ -977,7 +977,7 @@
     "text": "子どもによく言われる。 「お父さん、しんどそうな顔してる」  まじでしんどい。 けど、子どもの顔見ると諦められない。  ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfVuvQdGgzx",
     "insights": {
-     "views": 1792,
+     "views": 1793,
      "likes": 28,
      "replies": 6,
      "reposts": 0,
@@ -991,7 +991,7 @@
     "text": "火花の中だけは、借金を忘れられる。 正直、現実逃避ができる。  面を外した瞬間に、全部戻ってくる。  仕事中だけ無になれ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfTHUF7FWQt",
     "insights": {
-     "views": 1018,
+     "views": 1019,
      "likes": 11,
      "replies": 6,
      "reposts": 0,
@@ -1005,7 +1005,7 @@
     "text": "毎月20万返して、元本が減るのは6万。 残りの14万は、借金に届かない。  まじで金無い。 財布の中、だいたい400円。",
     "permalink": "https://www.threads.com/@onaricreations/post/DfQscJgke2R",
     "insights": {
-     "views": 6851,
+     "views": 6853,
      "likes": 61,
      "replies": 24,
      "reposts": 0,
@@ -1019,7 +1019,7 @@
     "text": "今月、借金を20万返した。  そのうち16万は利息と延滞金。 元本が減ったのは、4万。  残り796万。  週6で溶接し",
     "permalink": "https://www.threads.com/@onaricreations/post/DfPTLaumaO6",
     "insights": {
-     "views": 675,
+     "views": 676,
      "likes": 4,
      "replies": 1,
      "reposts": 0,
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-11-28T21:09+09:00",
+  "fetched_at": "2026-11-29T06:10+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 1,
