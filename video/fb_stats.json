@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T06:09+09:00",
+  "fetched_at": "2026-11-28T21:09+09:00",
   "page": {
     "name": "Debt Welder Japan - Onari Creations",
     "followers_count": 1,
@@ -255,6 +255,21 @@
       "length": 16.5,
       "permalink": "/reel/1811453896752238/",
       "description": "I went to the tax office. 📄\nMy business name is now official: Onari Creations.\nDay: welding at a shipyard. Night: buildi",
+      "likes": 0,
+      "comments": 0,
+      "insights": {},
+      "errors": {
+        "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+      }
+    },
+    {
+      "id": "1472982784791102",
+      "date": "2026-11-28",
+      "file": "fb_g_nichiyo.mp4",
+      "created_time": "2026-11-28T10:09:05+0000",
+      "length": 16.5,
+      "permalink": "/reel/1472982784791102/",
+      "description": "Sunday. Made it through another week. 🌅\nI was doing too many things, so I cut it down.\nNext week: welding and apps. That",
       "likes": 0,
       "comments": 0,
       "insights": {},

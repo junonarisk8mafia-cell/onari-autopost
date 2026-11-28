@@ -1,13 +1,31 @@
 {
- "fetched_at": "2026-11-28T06:09+09:00",
+ "fetched_at": "2026-11-28T21:09+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 16,
-   "media_count": 93,
+   "media_count": 94,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "18150099025605072",
+    "time": "2026-11-28T10:10:27+0000",
+    "type": "VIDEO",
+    "caption": "税務署に行ってきた。  屋号は「Onari Creations」。 昼は造船所で溶接。 夜はAIを相棒に、アプリを作って",
+    "permalink": "https://www.instagram.com/reel/DgSAgZdK8ue/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 14,
+     "reach": 13,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "17885610930628516",
     "time": "2026-11-27T10:10:57+0000",
@@ -17,8 +35,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 127,
-     "reach": 113,
+     "views": 130,
+     "reach": 116,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -35,8 +53,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 243,
-     "reach": 218,
+     "views": 247,
+     "reach": 220,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -529,24 +547,6 @@
      "saved": 1,
      "total_interactions": 6
     }
-   },
-   {
-    "id": "17893187697447313",
-    "time": "2026-10-25T21:14:08+0000",
-    "type": "VIDEO",
-    "caption": "雨の朝、現場へ。  借金800万の溶接工。 昼は造船所で火花を浴びて、 夜はアプリを作ってる。  完済の日まで、面は上げ",
-    "permalink": "https://www.instagram.com/reel/De7pbmHgRDI/",
-    "likes": 9,
-    "comments": 0,
-    "insights": {
-     "views": 3888,
-     "reach": 2942,
-     "likes": 9,
-     "comments": 0,
-     "shares": 0,
-     "saved": 1,
-     "total_interactions": 11
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 637,
-       "end_time": "2026-11-26T08:00:00+0000"
+       "value": 73,
+       "end_time": "2026-11-27T08:00:00+0000"
       },
       {
-       "value": 66,
-       "end_time": "2026-11-27T08:00:00+0000"
+       "value": 116,
+       "end_time": "2026-11-28T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -602,18 +602,32 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795640956&until=1795727356",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795813758&until=1795900158"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795694961&until=1795781361",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795867763&until=1795954163"
    }
   },
   "posts": [
+   {
+    "id": "18111129911569364",
+    "time": "2026-11-28T10:09:06+0000",
+    "text": "税務署に行ってきた。 屋号は「Onari Creations」。  昼は造船所で溶接。 夜はAIを相棒に、アプリを作って",
+    "permalink": "https://www.threads.com/@onaricreations/post/DgSAYtXFmqV",
+    "insights": {
+     "views": 113,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "18207649069378446",
     "time": "2026-11-27T10:09:46+0000",
     "text": "本屋のビジネス書ランキングを見てきた。 上位10冊のうち、AIの本が2冊。 溶接の本は、0冊。  AIで株、AIで仕事。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgPbqxDlCXU",
     "insights": {
-     "views": 41,
+     "views": 45,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -627,7 +641,7 @@
     "text": "リフォーム会社の倒産が、今年1〜9月で96件。過去最多。 資材は高い、値引きは求められる。  仕事は続くって言われてる。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgM237PFl6a",
     "insights": {
-     "views": 594,
+     "views": 595,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -739,7 +753,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7264,
+     "views": 7265,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -753,7 +767,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14099,
+     "views": 14100,
      "likes": 56,
      "replies": 16,
      "reposts": 0,
@@ -893,7 +907,7 @@
     "text": "借金800万が、794万になった。 1か月で減ったのは6万。  このペースやと、単純計算で完済まで11年。 長すぎて、笑",
     "permalink": "https://www.threads.com/@onaricreations/post/DfhBokkm2uF",
     "insights": {
-     "views": 5948,
+     "views": 5949,
      "likes": 66,
      "replies": 11,
      "reposts": 0,
@@ -1012,25 +1026,11 @@
      "quotes": 0,
      "shares": 0
     }
-   },
-   {
-    "id": "18120542171005650",
-    "time": "2026-11-02T00:45:13+0000",
-    "text": "【速報】溶接、AIに奪われるらしい。  ファナックが「AI溶接エージェント」を発表。 図面を読んで、溶接の条件もロボット",
-    "permalink": "https://www.threads.com/@onaricreations/post/DfODL3hmpcA",
-    "insights": {
-     "views": 5722,
-     "likes": 30,
-     "replies": 11,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
    }
   ]
  },
  "facebook": {
-  "fetched_at": "2026-11-28T06:09+09:00",
+  "fetched_at": "2026-11-28T21:09+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 1,
@@ -1286,6 +1286,21 @@
     "length": 16.5,
     "permalink": "/reel/1811453896752238/",
     "description": "I went to the tax office. 📄\nMy business name is now official: Onari Creations.\nDay: welding at a shipyard. Night: buildi",
+    "likes": 0,
+    "comments": 0,
+    "insights": {},
+    "errors": {
+     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    }
+   },
+   {
+    "id": "1472982784791102",
+    "date": "2026-11-28",
+    "file": "fb_g_nichiyo.mp4",
+    "created_time": "2026-11-28T10:09:05+0000",
+    "length": 16.5,
+    "permalink": "/reel/1472982784791102/",
+    "description": "Sunday. Made it through another week. 🌅\nI was doing too many things, so I cut it down.\nNext week: welding and apps. That",
     "likes": 0,
     "comments": 0,
     "insights": {},
