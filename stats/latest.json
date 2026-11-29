@@ -1,13 +1,31 @@
 {
- "fetched_at": "2026-11-29T06:09+09:00",
+ "fetched_at": "2026-11-29T21:09+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 16,
-   "media_count": 94,
+   "media_count": 95,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "18120072919824191",
+    "time": "2026-11-29T10:10:08+0000",
+    "type": "VIDEO",
+    "caption": "日曜。今週もなんとか。  インスタとアプリ、手を広げすぎてた。 だから、やることを絞った。  来週も、溶接とアプリ。それ",
+    "permalink": "https://www.instagram.com/reel/DgUlQXyhQJn/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 15,
+     "reach": 13,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18150099025605072",
     "time": "2026-11-28T10:10:27+0000",
@@ -17,8 +35,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 120,
-     "reach": 111,
+     "views": 124,
+     "reach": 115,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -54,7 +72,7 @@
     "comments": 0,
     "insights": {
      "views": 249,
-     "reach": 220,
+     "reach": 221,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -529,24 +547,6 @@
      "saved": 0,
      "total_interactions": 3
     }
-   },
-   {
-    "id": "18089372147278393",
-    "time": "2026-10-26T22:53:32+0000",
-    "type": "VIDEO",
-    "caption": "造船所のブロックの中。  火花の中だけは、借金を忘れる。 面を上げたら、また現実。  それでも明日も、面をかぶる。  🔥",
-    "permalink": "https://www.instagram.com/reel/De-ZmH7Dhur/",
-    "likes": 5,
-    "comments": 0,
-    "insights": {
-     "views": 1825,
-     "reach": 1581,
-     "likes": 5,
-     "comments": 0,
-     "shares": 0,
-     "saved": 1,
-     "total_interactions": 6
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 73,
-       "end_time": "2026-11-27T08:00:00+0000"
+       "value": 216,
+       "end_time": "2026-11-28T08:00:00+0000"
       },
       {
-       "value": 186,
-       "end_time": "2026-11-28T08:00:00+0000"
+       "value": 28,
+       "end_time": "2026-11-29T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -602,18 +602,32 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795727391&until=1795813791",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795900193&until=1795986593"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795781380&until=1795867780",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1795954182&until=1796040582"
    }
   },
   "posts": [
+   {
+    "id": "18147622777519765",
+    "time": "2026-11-29T10:09:31+0000",
+    "text": "日曜。今週もなんとか終わった。  インスタとアプリ、手を広げすぎてた。 だから、やることを絞った。  来週も、溶接とアプ",
+    "permalink": "https://www.threads.com/@onaricreations/post/DgUlOq_oHpd",
+    "insights": {
+     "views": 23,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "18111129911569364",
     "time": "2026-11-28T10:09:06+0000",
     "text": "税務署に行ってきた。 屋号は「Onari Creations」。  昼は造船所で溶接。 夜はAIを相棒に、アプリを作って",
     "permalink": "https://www.threads.com/@onaricreations/post/DgSAYtXFmqV",
     "insights": {
-     "views": 124,
+     "views": 137,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -627,7 +641,7 @@
     "text": "本屋のビジネス書ランキングを見てきた。 上位10冊のうち、AIの本が2冊。 溶接の本は、0冊。  AIで株、AIで仕事。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgPbqxDlCXU",
     "insights": {
-     "views": 50,
+     "views": 51,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -641,7 +655,7 @@
     "text": "リフォーム会社の倒産が、今年1〜9月で96件。過去最多。 資材は高い、値引きは求められる。  仕事は続くって言われてる。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgM237PFl6a",
     "insights": {
-     "views": 596,
+     "views": 597,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -655,7 +669,7 @@
     "text": "SOSを出さずに、突然辞める「びっくり退職」が増えてるらしい。 辞めた人の54%は、本当の理由を会社に言わなかった。  ",
     "permalink": "https://www.threads.com/@onaricreations/post/DgKSDjlkQnz",
     "insights": {
-     "views": 71,
+     "views": 72,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -669,7 +683,7 @@
     "text": "勤労感謝の日、作業着で行けばラーメン70円の店があったらしい。 毎年10円ずつ下げて、2032年には10円を目指すとか。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgHtaIsHNy0",
     "insights": {
-     "views": 141,
+     "views": 142,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -683,7 +697,7 @@
     "text": "今、俺が払ってるサブスクは、AIだけ。  その分、AIを相棒にして、溶接の仕事終わりにアプリを作ってる。 溶接の知識をク",
     "permalink": "https://www.threads.com/@onaricreations/post/DgCj6XxFsTX",
     "insights": {
-     "views": 87,
+     "views": 88,
      "likes": 1,
      "replies": 1,
      "reposts": 0,
@@ -697,7 +711,7 @@
     "text": "スペースXが、宇宙船を巨大なクレーンの腕で空中キャッチしたらしい。  それで思い出した。 イーロン・マスクが去年、ジョー",
     "permalink": "https://www.threads.com/@onaricreations/post/Df_-xqyoalB",
     "insights": {
-     "views": 83,
+     "views": 84,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -711,7 +725,7 @@
     "text": "正直、家はほしい。 でも買うと、あとあと面倒やから考えてる。  子育て世帯が中古の家を買う時、フラット35の金利が優遇さ",
     "permalink": "https://www.threads.com/@onaricreations/post/Df9Z-CGFjU1",
     "insights": {
-     "views": 178,
+     "views": 179,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -753,7 +767,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7269,
+     "views": 7271,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -767,7 +781,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14104,
+     "views": 14106,
      "likes": 56,
      "replies": 16,
      "reposts": 0,
@@ -1005,23 +1019,9 @@
     "text": "毎月20万返して、元本が減るのは6万。 残りの14万は、借金に届かない。  まじで金無い。 財布の中、だいたい400円。",
     "permalink": "https://www.threads.com/@onaricreations/post/DfQscJgke2R",
     "insights": {
-     "views": 6853,
+     "views": 6857,
      "likes": 61,
      "replies": 24,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "17923466391444058",
-    "time": "2026-11-02T12:24:06+0000",
-    "text": "今月、借金を20万返した。  そのうち16万は利息と延滞金。 元本が減ったのは、4万。  残り796万。  週6で溶接し",
-    "permalink": "https://www.threads.com/@onaricreations/post/DfPTLaumaO6",
-    "insights": {
-     "views": 676,
-     "likes": 4,
-     "replies": 1,
      "reposts": 0,
      "quotes": 0,
      "shares": 0
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-11-29T06:10+09:00",
+  "fetched_at": "2026-11-29T21:09+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 1,
