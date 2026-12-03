@@ -1,11 +1,554 @@
 {
- "fetched_at": "2026-12-03T21:09+09:00",
+ "fetched_at": "2026-12-04T06:09+09:00",
  "instagram": {
   "account": {
-   "_error": "Error validating access token: Session has expired on Tuesday, 01-Dec-26 03:03:40 PST. The current time is Thursday, 03-Dec-26 04:09:12 PST."
+   "username": "onaricreations",
+   "followers_count": 17,
+   "media_count": 97,
+   "id": "28482597618057822"
   },
-  "media_error": "Error validating access token: Session has expired on Tuesday, 01-Dec-26 03:03:40 PST. The current time is Thursday, 03-Dec-26 04:09:12 PST.",
-  "media": []
+  "media": [
+   {
+    "id": "18476569693138250",
+    "time": "2026-12-03T13:13:57+0000",
+    "type": "VIDEO",
+    "caption": "ケガした日、最初に言われたのは「大丈夫か」だけ。  そのあと 「なぜそんな仕事をしたのか」 「危ないとわからないのか」 ",
+    "permalink": "https://www.instagram.com/reel/DgfNezkMk13/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 125,
+     "reach": 114,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "18085412330356769",
+    "time": "2026-12-01T10:11:06+0000",
+    "type": "VIDEO",
+    "caption": "今日12月1日から、所得税の控除が変わる。  ・基礎控除が最大104万円に（合計所得489万円以下） ・給与所得控除の最",
+    "permalink": "https://www.instagram.com/reel/DgZu9FGhr4j/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 125,
+     "reach": 112,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "18120072919824191",
+    "time": "2026-11-29T10:10:08+0000",
+    "type": "VIDEO",
+    "caption": "日曜。今週もなんとか。  インスタとアプリ、手を広げすぎてた。 だから、やることを絞った。  来週も、溶接とアプリ。それ",
+    "permalink": "https://www.instagram.com/reel/DgUlQXyhQJn/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 120,
+     "reach": 113,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1
+    }
+   },
+   {
+    "id": "18150099025605072",
+    "time": "2026-11-28T10:10:27+0000",
+    "type": "VIDEO",
+    "caption": "税務署に行ってきた。  屋号は「Onari Creations」。 昼は造船所で溶接。 夜はAIを相棒に、アプリを作って",
+    "permalink": "https://www.instagram.com/reel/DgSAgZdK8ue/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 124,
+     "reach": 115,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "17885610930628516",
+    "time": "2026-11-27T10:10:57+0000",
+    "type": "VIDEO",
+    "caption": "本屋のランキング、溶接の本は0冊。  本屋のビジネス書の週間ランキングを見てきた。 上位10冊のうち、AIの本が2冊。 ",
+    "permalink": "https://www.instagram.com/reel/DgPbwfMBc2k/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 130,
+     "reach": 116,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "18131725498848408",
+    "time": "2026-11-26T10:10:14+0000",
+    "type": "VIDEO",
+    "caption": "リフォーム会社の倒産が、過去最多。  2026年1〜9月のリフォーム工事会社の倒産は96件。前の年より20%増えて、20",
+    "permalink": "https://www.instagram.com/reel/DgM24gwS8SF/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 250,
+     "reach": 222,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1
+    }
+   },
+   {
+    "id": "18122812195762512",
+    "time": "2026-11-25T10:10:08+0000",
+    "type": "VIDEO",
+    "caption": "SOSを出さずに、突然辞める。  普段どおり働いていた人が、ある日突然「辞めます」と言う「びっくり退職」が増えているらし",
+    "permalink": "https://www.instagram.com/reel/DgKSE0VheLD/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 138,
+     "reach": 115,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1
+    }
+   },
+   {
+    "id": "18662691931044935",
+    "time": "2026-11-24T10:11:36+0000",
+    "type": "VIDEO",
+    "caption": "作業着で行けば、ラーメン70円。  11月23日の勤労感謝の日、静岡・磐田の「スズキラーメン」で、スーツか作業服で行くと",
+    "permalink": "https://www.instagram.com/reel/DgHtcawgExE/",
+    "likes": 2,
+    "comments": 0,
+    "insights": {
+     "views": 220,
+     "reach": 198,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 3
+    }
+   },
+   {
+    "id": "18082348931388196",
+    "time": "2026-11-19T10:09:40+0000",
+    "type": "VIDEO",
+    "caption": "残業を増やした。返済は1円も変わらんかった。  25〜34歳の正社員で、人生の悩みを感じてる人の悩み、 1位「十分に稼げ",
+    "permalink": "https://www.instagram.com/reel/Df61QknjN3R/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 139,
+     "reach": 126,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1
+    }
+   },
+   {
+    "id": "18132054187634043",
+    "time": "2026-11-18T10:09:09+0000",
+    "type": "VIDEO",
+    "caption": "着替えの時間、給料出てる？  「パートの着替え時間も給料出る？」が気になってる人が多いらしい。  実はこの問題の有名な最",
+    "permalink": "https://www.instagram.com/reel/Df4QZlbjIWH/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 147,
+     "reach": 125,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1
+    }
+   },
+   {
+    "id": "18088490117339333",
+    "time": "2026-11-17T10:09:22+0000",
+    "type": "VIDEO",
+    "caption": "調味料が、高い。  2026年の調味料の値上げは、累計6,258品目。 11月だけで644品目で、全分野で最多。ソースや",
+    "permalink": "https://www.instagram.com/reel/Df1rpZMgEjy/",
+    "likes": 2,
+    "comments": 0,
+    "insights": {
+     "views": 126,
+     "reach": 115,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 2
+    }
+   },
+   {
+    "id": "18022120130945979",
+    "time": "2026-11-16T10:09:06+0000",
+    "type": "VIDEO",
+    "caption": "造船所が、また撤退していく。  ・日本の造船の世界シェアは約13%。かつては世界1位だった ・造船で働く人は、2016年",
+    "permalink": "https://www.instagram.com/reel/DfzGzUlmSS6/",
+    "likes": 16,
+    "comments": 0,
+    "insights": {
+     "views": 3506,
+     "reach": 2693,
+     "likes": 16,
+     "comments": 0,
+     "shares": 2,
+     "saved": 2,
+     "total_interactions": 21
+    }
+   },
+   {
+    "id": "18139162318640665",
+    "time": "2026-11-15T10:08:54+0000",
+    "type": "VIDEO",
+    "caption": "冬のボーナス、6年連続で増えるらしい。  民間の1人あたりのボーナスは、前年より+3.0%の見込み（第一生命経済研究所の",
+    "permalink": "https://www.instagram.com/reel/Dfwh_BmALEM/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 132,
+     "reach": 124,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1
+    }
+   },
+   {
+    "id": "18013275567005942",
+    "time": "2026-11-14T10:08:53+0000",
+    "type": "VIDEO",
+    "caption": "子どもに「しんどそう」って言われる。  ・「1年後も物価は上がる」と答えた人は約9割で過去最高（日銀・6月の調査） ・家",
+    "permalink": "https://www.instagram.com/reel/Dft9MHQDfMt/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 125,
+     "reach": 116,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1
+    }
+   },
+   {
+    "id": "18100037003411789",
+    "time": "2026-11-13T10:10:27+0000",
+    "type": "VIDEO",
+    "caption": "Scratchでちょっと遊んだだけの溶接工が、AIでアプリを作り始めた。  「次に何をすべきかわからない」42.0%（2",
+    "permalink": "https://www.instagram.com/reel/DfrYla5DpnH/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 54,
+     "reach": 49,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1
+    }
+   },
+   {
+    "id": "18117346682024356",
+    "time": "2026-11-12T22:53:51+0000",
+    "type": "VIDEO",
+    "caption": "AIの王様が、突然の辞任。  NVIDIAのジェンスン・フアンCEOが、11月11日付でCEOと取締役を辞任（会社の発表",
+    "permalink": "https://www.instagram.com/reel/DfqLJAcGd9R/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 123,
+     "reach": 117,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "18647247973055459",
+    "time": "2026-11-12T10:09:46+0000",
+    "type": "VIDEO",
+    "caption": "冬の電気代、補助が戻ってくる。  ・電気：12月は1kWhあたり1円引き、1月・2月は4.5円引き ・政府は「標準的な家",
+    "permalink": "https://www.instagram.com/reel/DfozsvZnDF5/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 126,
+     "reach": 113,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "18192667345409411",
+    "time": "2026-11-11T10:10:18+0000",
+    "type": "VIDEO",
+    "caption": "作業着、前みたいに買えなくなった。  服が高い理由、調べたら「中東の原油」やった。 ・ポリエステルの糸や生地が20%以上",
+    "permalink": "https://www.instagram.com/reel/DfmO-AwDSRq/",
+    "likes": 5,
+    "comments": 4,
+    "insights": {
+     "views": 2504,
+     "reach": 2207,
+     "likes": 5,
+     "comments": 4,
+     "shares": 0,
+     "saved": 1,
+     "total_interactions": 10
+    }
+   },
+   {
+    "id": "18115558556124631",
+    "time": "2026-11-10T10:11:15+0000",
+    "type": "VIDEO",
+    "caption": "20万で殴っても、6万しか効かない。  毎月の返済20万のうち、14万は利息と延滞金に吸われる。 借金のHPは、ほとんど",
+    "permalink": "https://www.instagram.com/reel/DfjqS8nmWV7/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 136,
+     "reach": 122,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "18113058701220613",
+    "time": "2026-11-09T09:38:02+0000",
+    "type": "VIDEO",
+    "caption": "【速報】造船に1兆円、入るらしい。  政府の「造船業再生ロードマップ」。 2035年までに国内の建造量を倍増。 官民で1",
+    "permalink": "https://www.instagram.com/reel/DfhBpvqDz1D/",
+    "likes": 5,
+    "comments": 0,
+    "insights": {
+     "views": 1302,
+     "reach": 1128,
+     "likes": 5,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 5
+    }
+   },
+   {
+    "id": "18117609311034818",
+    "time": "2026-11-08T13:14:26+0000",
+    "type": "VIDEO",
+    "caption": "日曜の夜、今週をふり返る。  借金800万。 毎月20万返して、元本は6万。 子どもには、また心配された。  それでも、",
+    "permalink": "https://www.instagram.com/reel/Dfe1qEKDchv/",
+    "likes": 3,
+    "comments": 0,
+    "insights": {
+     "views": 238,
+     "reach": 200,
+     "likes": 3,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 3
+    }
+   },
+   {
+    "id": "18126321598927712",
+    "time": "2026-11-06T23:33:04+0000",
+    "type": "VIDEO",
+    "caption": "雨の朝。 督促状が、また届いた。 市県民税、健康保険、年金。  それでも、今日も現場へ。 それでも、面は上げない。  🔥",
+    "permalink": "https://www.instagram.com/reel/DfaykVLlbvC/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 167,
+     "reach": 135,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1
+    }
+   },
+   {
+    "id": "18136369588597215",
+    "time": "2026-11-05T23:50:41+0000",
+    "type": "VIDEO",
+    "caption": "給料日まで残り14日。  所持金：400円 借金：800万  この前は、急な出張現場。 電車代が足りなかった。 帰りの切",
+    "permalink": "https://www.instagram.com/reel/DfYQE-ejOFk/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 174,
+     "reach": 137,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1
+    }
+   },
+   {
+    "id": "18196597399393564",
+    "time": "2026-11-04T23:55:30+0000",
+    "type": "VIDEO",
+    "caption": "子どもによく言われる。 「お父さん、しんどそうな顔してる」  溶接面の下の顔なんて、見えないはずなのに。  しんどい顔は",
+    "permalink": "https://www.instagram.com/reel/DfVr1XunDrY/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 129,
+     "reach": 125,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 1
+    }
+   },
+   {
+    "id": "18113094650122192",
+    "time": "2026-11-03T23:39:40+0000",
+    "type": "VIDEO",
+    "caption": "借金溶接工のステータス。  職業：造船溶接工 借金：8,000,000 今月の返済：200,000 減った元本：60,0",
+    "permalink": "https://www.instagram.com/reel/DfTFP6gjBFm/",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "views": 471,
+     "reach": 343,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saved": 2,
+     "total_interactions": 3
+    }
+   },
+   {
+    "id": "18498628294107878",
+    "time": "2026-11-03T01:14:22+0000",
+    "type": "VIDEO",
+    "caption": "給料日。 20万、返した。 減ったのは、6万。  残りの14万は、借金に届かない。  それでも、面は上げない。 完済の日",
+    "permalink": "https://www.instagram.com/reel/DfQrRYqm4Lp/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 160,
+     "reach": 130,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "17978314245070713",
+    "time": "2026-11-01T22:23:41+0000",
+    "type": "VIDEO",
+    "caption": "9月に、図面を読んで溶接するAIが発表された。 今週のJIMTOF2026では、生成AIでロボットを動かすフィジカルAI",
+    "permalink": "https://www.instagram.com/reel/DfNy8kdjaZL/",
+    "likes": 5,
+    "comments": 1,
+    "insights": {
+     "views": 1000,
+     "reach": 751,
+     "likes": 5,
+     "comments": 1,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 6
+    }
+   },
+   {
+    "id": "18167032915426593",
+    "time": "2026-10-31T21:52:18+0000",
+    "type": "VIDEO",
+    "caption": "日曜の夜、屋上で。  日曜の夜だけ、面を少し上げる。 完済の日には、全部上げる。  今週も見てくれて、ありがとう。  🔥",
+    "permalink": "https://www.instagram.com/reel/DfLKjgSgoX4/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 127,
+     "reach": 117,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "18148321057601565",
+    "time": "2026-10-30T22:39:04+0000",
+    "type": "VIDEO",
+    "caption": "土曜の夜、今週をふり返る。  今週も、借金800万。 月曜から土曜まで、火花を浴びた。  それでも、面は上げない。 完済",
+    "permalink": "https://www.instagram.com/reel/DfIrIhND7Vp/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 154,
+     "reach": 140,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "18359908255168711",
+    "time": "2026-10-29T22:58:16+0000",
+    "type": "VIDEO",
+    "caption": "大雨の造船所。  雨でも、現場は止まらない。 借金も、止まってくれない。  だから今日も、火花を散らす。  🔥 保存して",
+    "permalink": "https://www.instagram.com/reel/DfGIhADkV0T/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 201,
+     "reach": 160,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   }
+  ]
  },
  "threads": {
   "account": {
@@ -20,7 +563,7 @@
        "end_time": "2026-12-02T08:00:00+0000"
       },
       {
-       "value": 93,
+       "value": 119,
        "end_time": "2026-12-03T08:00:00+0000"
       }
      ],
@@ -59,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796126951&until=1796213351",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796299753&until=1796386153"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796159368&until=1796245768",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796332170&until=1796418570"
    }
   },
   "posts": [
@@ -70,7 +613,7 @@
     "text": "「自業自得」と言われても、労災は基本的に出る。 例外は「故意」と「重大な過失」で、範囲はせまい。 出すか決めるのは会社じ",
     "permalink": "https://www.threads.com/@onaricreations/post/Dge4cojoKig",
     "insights": {
-     "views": 87,
+     "views": 92,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -266,7 +809,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7299,
+     "views": 7302,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -280,7 +823,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14130,
+     "views": 14136,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -487,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-03T21:09+09:00",
+  "fetched_at": "2026-12-04T06:09+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 1,
