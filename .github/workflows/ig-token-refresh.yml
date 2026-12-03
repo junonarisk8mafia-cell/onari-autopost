@@ -1,0 +1,43 @@
+name: Instagram Token Refresh
+
+# Instagram のトークン（IG_TOKEN）は60日で切れる。週1回延長して、切れないようにする。
+# 必要な鍵:
+#   IG_TOKEN          : Instagram のトークン（今使っているもの）
+#   GH_SECRETS_TOKEN  : GitHub の個人トークン（このリポジトリの Secrets を Read and write できるもの）
+# 失敗したら GitHub からメールが届く。そのときはトークンを手で発行し直す。
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 毎週月曜 日本時間 12:23（cron は UTC 表記）
+    - cron: "23 3 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh IG_TOKEN
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${GH_TOKEN}" ]; then
+            echo "❌ GH_SECRETS_TOKEN が未登録。Secrets に追加して"; exit 1
+          fi
+          res=$(curl -sS -G "https://graph.instagram.com/refresh_access_token" \
+            --data-urlencode "grant_type=ig_refresh_token" \
+            --data-urlencode "access_token=${IG_TOKEN}")
+          new=$(echo "$res" | jq -r '.access_token // empty')
+          if [ -z "$new" ]; then
+            echo "❌ 延長に失敗: $(echo "$res" | jq -c '.error // .')"
+            echo "トークンが切れている可能性あり。Meta で発行し直して IG_TOKEN を更新して"
+            exit 1
+          fi
+          echo "::add-mask::$new"
+          days=$(( $(echo "$res" | jq -r '.expires_in') / 86400 ))
+          gh secret set IG_TOKEN --repo "${{ github.repository }}" --body "$new"
+          echo "✅ 延長できた。あと約${days}日有効"
