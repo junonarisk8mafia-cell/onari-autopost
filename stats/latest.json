@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-03T06:09+09:00",
+ "fetched_at": "2026-12-03T21:09+09:00",
  "instagram": {
   "account": {
-   "_error": "Error validating access token: Session has expired on Tuesday, 01-Dec-26 03:03:40 PST. The current time is Wednesday, 02-Dec-26 13:09:33 PST."
+   "_error": "Error validating access token: Session has expired on Tuesday, 01-Dec-26 03:03:40 PST. The current time is Thursday, 03-Dec-26 04:09:12 PST."
   },
-  "media_error": "Error validating access token: Session has expired on Tuesday, 01-Dec-26 03:03:40 PST. The current time is Wednesday, 02-Dec-26 13:09:33 PST.",
+  "media_error": "Error validating access token: Session has expired on Tuesday, 01-Dec-26 03:03:40 PST. The current time is Thursday, 03-Dec-26 04:09:12 PST.",
   "media": []
  },
  "threads": {
@@ -16,12 +16,12 @@
      "period": "day",
      "values": [
       {
-       "value": 526,
-       "end_time": "2026-12-01T08:00:00+0000"
+       "value": 63,
+       "end_time": "2026-12-02T08:00:00+0000"
       },
       {
-       "value": 49,
-       "end_time": "2026-12-02T08:00:00+0000"
+       "value": 93,
+       "end_time": "2026-12-03T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -34,7 +34,7 @@
      "title": "likes",
      "description": "The number of likes on your posts.",
      "total_value": {
-      "value": 0
+      "value": 1
      }
     },
     {
@@ -59,18 +59,32 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796072973&until=1796159373",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796245775&until=1796332175"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796126951&until=1796213351",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796299753&until=1796386153"
    }
   },
   "posts": [
+   {
+    "id": "18116098067150862",
+    "time": "2026-12-03T10:09:51+0000",
+    "text": "「自業自得」と言われても、労災は基本的に出る。 例外は「故意」と「重大な過失」で、範囲はせまい。 出すか決めるのは会社じ",
+    "permalink": "https://www.threads.com/@onaricreations/post/Dge4cojoKig",
+    "insights": {
+     "views": 87,
+     "likes": 1,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "17996730285025463",
     "time": "2026-12-02T10:09:42+0000",
     "text": "ケガした日、最初に言われたのは「大丈夫か」だけ。 そのあと「なぜそんな仕事をしたのか」「自業自得」「お金は出せない」。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DgcTnybG1Q_",
     "insights": {
-     "views": 36,
+     "views": 37,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -252,7 +266,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7295,
+     "views": 7299,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -266,8 +280,8 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14125,
-     "likes": 56,
+     "views": 14130,
+     "likes": 55,
      "replies": 16,
      "reposts": 0,
      "quotes": 0,
@@ -406,7 +420,7 @@
     "text": "借金800万が、794万になった。 1か月で減ったのは6万。  このペースやと、単純計算で完済まで11年。 長すぎて、笑",
     "permalink": "https://www.threads.com/@onaricreations/post/DfhBokkm2uF",
     "insights": {
-     "views": 5954,
+     "views": 5955,
      "likes": 66,
      "replies": 11,
      "reposts": 0,
@@ -435,7 +449,7 @@
     "permalink": "https://www.threads.com/@onaricreations/post/Dfc9BoJGb-g",
     "insights": {
      "views": 1710,
-     "likes": 45,
+     "likes": 44,
      "replies": 3,
      "reposts": 0,
      "quotes": 0,
@@ -469,25 +483,11 @@
      "quotes": 0,
      "shares": 0
     }
-   },
-   {
-    "id": "18418002919093356",
-    "time": "2026-11-05T00:20:29+0000",
-    "text": "子どもによく言われる。 「お父さん、しんどそうな顔してる」  まじでしんどい。 けど、子どもの顔見ると諦められない。  ",
-    "permalink": "https://www.threads.com/@onaricreations/post/DfVuvQdGgzx",
-    "insights": {
-     "views": 1793,
-     "likes": 28,
-     "replies": 6,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
    }
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-03T06:09+09:00",
+  "fetched_at": "2026-12-03T21:09+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 1,
