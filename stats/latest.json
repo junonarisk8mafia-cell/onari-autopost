@@ -1,13 +1,31 @@
 {
- "fetched_at": "2026-12-04T06:09+09:00",
+ "fetched_at": "2026-12-04T21:08+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 17,
-   "media_count": 97,
+   "media_count": 98,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "18203392378353166",
+    "time": "2026-12-04T10:10:46+0000",
+    "type": "VIDEO",
+    "caption": "「自業自得」と言われても、労災は基本的に出る。  ・不注意やミスでも、原則は対象 ・例外は「故意」と「重大な過失」 ・重",
+    "permalink": "https://www.instagram.com/reel/DghdT3tOEP1/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 43,
+     "reach": 40,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18476569693138250",
     "time": "2026-12-03T13:13:57+0000",
@@ -17,8 +35,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 125,
-     "reach": 114,
+     "views": 137,
+     "reach": 124,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -215,7 +233,7 @@
     "likes": 16,
     "comments": 0,
     "insights": {
-     "views": 3506,
+     "views": 3508,
      "reach": 2693,
      "likes": 16,
      "comments": 0,
@@ -356,16 +374,16 @@
     "type": "VIDEO",
     "caption": "【速報】造船に1兆円、入るらしい。  政府の「造船業再生ロードマップ」。 2035年までに国内の建造量を倍増。 官民で1",
     "permalink": "https://www.instagram.com/reel/DfhBpvqDz1D/",
-    "likes": 5,
+    "likes": 6,
     "comments": 0,
     "insights": {
      "views": 1302,
      "reach": 1128,
-     "likes": 5,
+     "likes": 6,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 5
+     "total_interactions": 6
     }
    },
    {
@@ -529,24 +547,6 @@
      "saved": 0,
      "total_interactions": 0
     }
-   },
-   {
-    "id": "18359908255168711",
-    "time": "2026-10-29T22:58:16+0000",
-    "type": "VIDEO",
-    "caption": "大雨の造船所。  雨でも、現場は止まらない。 借金も、止まってくれない。  だから今日も、火花を散らす。  🔥 保存して",
-    "permalink": "https://www.instagram.com/reel/DfGIhADkV0T/",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 201,
-     "reach": 160,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 0
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 63,
-       "end_time": "2026-12-02T08:00:00+0000"
+       "value": 129,
+       "end_time": "2026-12-03T08:00:00+0000"
       },
       {
-       "value": 119,
-       "end_time": "2026-12-03T08:00:00+0000"
+       "value": 128,
+       "end_time": "2026-12-04T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -577,7 +577,7 @@
      "title": "likes",
      "description": "The number of likes on your posts.",
      "total_value": {
-      "value": 1
+      "value": 0
      }
     },
     {
@@ -602,18 +602,32 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796159368&until=1796245768",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796332170&until=1796418570"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796213321&until=1796299721",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796386123&until=1796472523"
    }
   },
   "posts": [
+   {
+    "id": "18226407418352998",
+    "time": "2026-12-04T10:09:28+0000",
+    "text": "今日から第64回技能五輪全国大会（愛知）。 12月4日〜7日、42職種991人が出場予定。 電気溶接も構造物鉄工もある。",
+    "permalink": "https://www.threads.com/@onaricreations/post/DghdMq0lptZ",
+    "insights": {
+     "views": 124,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "18116098067150862",
     "time": "2026-12-03T10:09:51+0000",
     "text": "「自業自得」と言われても、労災は基本的に出る。 例外は「故意」と「重大な過失」で、範囲はせまい。 出すか決めるのは会社じ",
     "permalink": "https://www.threads.com/@onaricreations/post/Dge4cojoKig",
     "insights": {
-     "views": 92,
+     "views": 97,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -809,7 +823,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7302,
+     "views": 7304,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -823,7 +837,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14136,
+     "views": 14142,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -1012,25 +1026,11 @@
      "quotes": 0,
      "shares": 0
     }
-   },
-   {
-    "id": "18467848738136955",
-    "time": "2026-11-06T01:07:17+0000",
-    "text": "金曜。今週も月曜から火花浴びた。  作業着、まじで穴だらけ。 最近の作業着、バリ高いしなぁ。  職人のみんな、最近の作業",
-    "permalink": "https://www.threads.com/@onaricreations/post/DfYY5A2mmgE",
-    "insights": {
-     "views": 424,
-     "likes": 3,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
    }
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-04T06:09+09:00",
+  "fetched_at": "2026-12-04T21:08+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 1,
