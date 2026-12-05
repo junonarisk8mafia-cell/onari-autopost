@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-05T21:08+09:00",
+ "fetched_at": "2026-12-06T06:08+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
-   "followers_count": 17,
+   "followers_count": 18,
    "media_count": 99,
    "id": "28482597618057822"
   },
@@ -17,8 +17,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 125,
-     "reach": 112,
+     "views": 158,
+     "reach": 143,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -251,7 +251,7 @@
     "likes": 16,
     "comments": 0,
     "insights": {
-     "views": 3510,
+     "views": 3511,
      "reach": 2693,
      "likes": 16,
      "comments": 0,
@@ -359,7 +359,7 @@
     "likes": 5,
     "comments": 4,
     "insights": {
-     "views": 2505,
+     "views": 2506,
      "reach": 2207,
      "likes": 5,
      "comments": 4,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-04T08:00:00+0000"
       },
       {
-       "value": 70,
+       "value": 78,
        "end_time": "2026-12-05T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796299718&until=1796386118",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796472520&until=1796558920"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796332138&until=1796418538",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796504940&until=1796591340"
    }
   },
   "posts": [
@@ -613,7 +613,7 @@
     "text": "仕事のケガで「健康保険で行って」と言われたら、労災かくしの可能性がある。 労災かくしは犯罪。相談は匿名でもできる。  黙",
     "permalink": "https://www.threads.com/@onaricreations/post/DgkB9XbFds2",
     "insights": {
-     "views": 69,
+     "views": 71,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -627,7 +627,7 @@
     "text": "今日から第64回技能五輪全国大会（愛知）。 12月4日〜7日、42職種991人が出場予定。 電気溶接も構造物鉄工もある。",
     "permalink": "https://www.threads.com/@onaricreations/post/DghdMq0lptZ",
     "insights": {
-     "views": 145,
+     "views": 147,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-05T21:08+09:00",
+  "fetched_at": "2026-12-06T06:09+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 1,
