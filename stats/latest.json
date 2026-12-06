@@ -1,29 +1,47 @@
 {
- "fetched_at": "2026-12-06T06:08+09:00",
+ "fetched_at": "2026-12-06T21:08+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 18,
-   "media_count": 99,
+   "media_count": 100,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "18183679249449614",
+    "time": "2026-12-06T10:09:25+0000",
+    "type": "VIDEO",
+    "caption": "仕事のケガで「健康保険で行って」と言われたら。  ・仕事のケガに、健康保険は使えない ・「労災を使うな」は労災かくしの可",
+    "permalink": "https://www.instagram.com/reel/DgmmwQcRaA9/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 110,
+     "reach": 85,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18125953390934605",
     "time": "2026-12-05T10:09:16+0000",
     "type": "VIDEO",
     "caption": "今日から、第64回技能五輪全国大会（愛知）。  12月4日〜7日、42職種・991人が出場予定。 職種には「電気溶接」「",
     "permalink": "https://www.instagram.com/reel/DgkB7KPB1Rp/",
-    "likes": 0,
+    "likes": 3,
     "comments": 0,
     "insights": {
-     "views": 158,
-     "reach": 143,
-     "likes": 0,
+     "views": 242,
+     "reach": 207,
+     "likes": 3,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 0
+     "total_interactions": 3
     }
    },
    {
@@ -359,8 +377,8 @@
     "likes": 5,
     "comments": 4,
     "insights": {
-     "views": 2506,
-     "reach": 2207,
+     "views": 2507,
+     "reach": 2208,
      "likes": 5,
      "comments": 4,
      "shares": 0,
@@ -529,24 +547,6 @@
      "saved": 0,
      "total_interactions": 6
     }
-   },
-   {
-    "id": "18167032915426593",
-    "time": "2026-10-31T21:52:18+0000",
-    "type": "VIDEO",
-    "caption": "日曜の夜、屋上で。  日曜の夜だけ、面を少し上げる。 完済の日には、全部上げる。  今週も見てくれて、ありがとう。  🔥",
-    "permalink": "https://www.instagram.com/reel/DfLKjgSgoX4/",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 127,
-     "reach": 117,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 0
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 158,
-       "end_time": "2026-12-04T08:00:00+0000"
+       "value": 94,
+       "end_time": "2026-12-05T08:00:00+0000"
       },
       {
-       "value": 78,
-       "end_time": "2026-12-05T08:00:00+0000"
+       "value": 37,
+       "end_time": "2026-12-06T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -577,7 +577,7 @@
      "title": "likes",
      "description": "The number of likes on your posts.",
      "total_value": {
-      "value": 2
+      "value": 1
      }
     },
     {
@@ -602,18 +602,32 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796332138&until=1796418538",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796504940&until=1796591340"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796386125&until=1796472525",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796558927&until=1796645327"
    }
   },
   "posts": [
+   {
+    "id": "18256249978309773",
+    "time": "2026-12-06T10:08:53+0000",
+    "text": "日曜。今週はお金と労災の話をしてきた。 ケガして泣き寝入りした俺が、知ったことを置いていく。  今週の話、役に立った？ ",
+    "permalink": "https://www.threads.com/@onaricreations/post/DgmmucWFcbZ",
+    "insights": {
+     "views": 34,
+     "likes": 1,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "18030567890928583",
     "time": "2026-12-05T10:09:11+0000",
     "text": "仕事のケガで「健康保険で行って」と言われたら、労災かくしの可能性がある。 労災かくしは犯罪。相談は匿名でもできる。  黙",
     "permalink": "https://www.threads.com/@onaricreations/post/DgkB9XbFds2",
     "insights": {
-     "views": 71,
+     "views": 76,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -627,7 +641,7 @@
     "text": "今日から第64回技能五輪全国大会（愛知）。 12月4日〜7日、42職種991人が出場予定。 電気溶接も構造物鉄工もある。",
     "permalink": "https://www.threads.com/@onaricreations/post/DghdMq0lptZ",
     "insights": {
-     "views": 147,
+     "views": 148,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -837,7 +851,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7305,
+     "views": 7309,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -851,7 +865,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14144,
+     "views": 14147,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -1012,25 +1026,11 @@
      "quotes": 0,
      "shares": 0
     }
-   },
-   {
-    "id": "18312756463305139",
-    "time": "2026-11-07T19:39:58+0000",
-    "text": "日曜。今週もなんとか終わった。  借金800万、毎月20万。数字は重いけど、ここに書くと少しだけ軽くなる。  今週がんば",
-    "permalink": "https://www.threads.com/@onaricreations/post/Dfc9BoJGb-g",
-    "insights": {
-     "views": 1710,
-     "likes": 44,
-     "replies": 3,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
    }
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-06T06:09+09:00",
+  "fetched_at": "2026-12-06T21:08+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 1,
