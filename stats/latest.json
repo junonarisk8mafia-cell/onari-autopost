@@ -1,13 +1,31 @@
 {
- "fetched_at": "2026-12-07T06:08+09:00",
+ "fetched_at": "2026-12-07T19:15+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 18,
-   "media_count": 100,
+   "media_count": 101,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "18017358806764921",
+    "time": "2026-12-07T10:11:21+0000",
+    "type": "VIDEO",
+    "caption": "日曜。今週はお金と労災の話をしてきた。  ・所得税の控除が変わった ・「自業自得」でも労災は出る ・「健康保険で」は労災",
+    "permalink": "https://www.instagram.com/reel/DgpLwnKgDwz/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 0,
+     "reach": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18183679249449614",
     "time": "2026-12-06T10:09:25+0000",
@@ -17,8 +35,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 120,
-     "reach": 107,
+     "views": 125,
+     "reach": 112,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -35,8 +53,8 @@
     "likes": 3,
     "comments": 0,
     "insights": {
-     "views": 246,
-     "reach": 211,
+     "views": 247,
+     "reach": 212,
      "likes": 3,
      "comments": 0,
      "shares": 0,
@@ -529,24 +547,6 @@
      "saved": 0,
      "total_interactions": 0
     }
-   },
-   {
-    "id": "17978314245070713",
-    "time": "2026-11-01T22:23:41+0000",
-    "type": "VIDEO",
-    "caption": "9月に、図面を読んで溶接するAIが発表された。 今週のJIMTOF2026では、生成AIでロボットを動かすフィジカルAI",
-    "permalink": "https://www.instagram.com/reel/DfNy8kdjaZL/",
-    "likes": 5,
-    "comments": 1,
-    "insights": {
-     "views": 1000,
-     "reach": 751,
-     "likes": 5,
-     "comments": 1,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 6
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 94,
-       "end_time": "2026-12-05T08:00:00+0000"
+       "value": 54,
+       "end_time": "2026-12-06T08:00:00+0000"
       },
       {
-       "value": 43,
-       "end_time": "2026-12-06T08:00:00+0000"
+       "value": 2,
+       "end_time": "2026-12-07T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -577,7 +577,7 @@
      "title": "likes",
      "description": "The number of likes on your posts.",
      "total_value": {
-      "value": 1
+      "value": 0
      }
     },
     {
@@ -602,18 +602,32 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796418535&until=1796504935",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796591337&until=1796677737"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796465733&until=1796552133",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796638535&until=1796724935"
    }
   },
   "posts": [
+   {
+    "id": "17917031004489197",
+    "time": "2026-12-07T10:10:32+0000",
+    "text": "もしもの時のために、録音アプリ KIROKU（記録）を作った。 録音は自分の端末に残る。日付・相手・メモで日誌にできる。",
+    "permalink": "https://www.threads.com/@onaricreations/post/DgpLtE4nB64",
+    "insights": {
+     "views": 0,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "18256249978309773",
     "time": "2026-12-06T10:08:53+0000",
     "text": "日曜。今週はお金と労災の話をしてきた。 ケガして泣き寝入りした俺が、知ったことを置いていく。  今週の話、役に立った？ ",
     "permalink": "https://www.threads.com/@onaricreations/post/DgmmucWFcbZ",
     "insights": {
-     "views": 37,
+     "views": 38,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -641,7 +655,7 @@
     "text": "今日から第64回技能五輪全国大会（愛知）。 12月4日〜7日、42職種991人が出場予定。 電気溶接も構造物鉄工もある。",
     "permalink": "https://www.threads.com/@onaricreations/post/DghdMq0lptZ",
     "insights": {
-     "views": 149,
+     "views": 152,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -851,7 +865,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7309,
+     "views": 7311,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -865,7 +879,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14148,
+     "views": 14150,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -1005,23 +1019,9 @@
     "text": "借金800万が、794万になった。 1か月で減ったのは6万。  このペースやと、単純計算で完済まで11年。 長すぎて、笑",
     "permalink": "https://www.threads.com/@onaricreations/post/DfhBokkm2uF",
     "insights": {
-     "views": 5957,
+     "views": 5959,
      "likes": 66,
      "replies": 11,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18373449229245778",
-    "time": "2026-11-09T06:32:30+0000",
-    "text": "将来不安  20〜30代の4割以上が「次に何をすべきかわからない」らしい。 分かる。俺も昔そうだった。 今の俺の答えはシ",
-    "permalink": "https://www.threads.com/@onaricreations/post/DfgsgRamYmJ",
-    "insights": {
-     "views": 158,
-     "likes": 0,
-     "replies": 1,
      "reposts": 0,
      "quotes": 0,
      "shares": 0
@@ -1030,11 +1030,11 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-07T06:09+09:00",
+  "fetched_at": "2026-12-07T19:15+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
-   "followers_count": 1,
-   "fan_count": 1,
+   "followers_count": 2,
+   "fan_count": 2,
    "link": "https://www.facebook.com/1342658825601783",
    "id": "1342658825601783"
   },
@@ -1213,7 +1213,7 @@
     "length": 16.5,
     "permalink": "/reel/3847508825422834/",
     "description": "Winter electric bill? A discount is coming ⚡\n• Electricity: ¥1 off per kWh in December, ¥4.5 off per kWh in January & Fe",
-    "likes": 1,
+    "likes": 2,
     "comments": 3,
     "insights": {},
     "errors": {
@@ -1241,7 +1241,7 @@
     "length": 16.5,
     "permalink": "/reel/4552139531675488/",
     "description": "Wear your work clothes, get ramen for 70 yen 🍜\n• Nov 23 is Labor Thanksgiving Day in Japan, a holiday to thank all worke",
-    "likes": 1,
+    "likes": 2,
     "comments": 0,
     "insights": {},
     "errors": {
@@ -1301,6 +1301,21 @@
     "length": 16.5,
     "permalink": "/reel/1472982784791102/",
     "description": "Sunday. Made it through another week. 🌅\nI was doing too many things, so I cut it down.\nNext week: welding and apps. That",
+    "likes": 1,
+    "comments": 0,
+    "insights": {},
+    "errors": {
+     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    }
+   },
+   {
+    "id": "2623041024790100",
+    "date": "2026-12-07",
+    "file": "s1_ep1.mp4",
+    "created_time": "2026-12-07T10:10:27+0000",
+    "length": 22,
+    "permalink": "/reel/2623041024790100/",
+    "description": "I'm a shipyard welder in Japan. 3 kids. ¥8,000,000 in debt.\n\nThis is Episode 1 of my comeback. Every step, right here. 🔥",
     "likes": 0,
     "comments": 0,
     "insights": {},
