@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T21:08+09:00",
+ "fetched_at": "2026-12-07T21:21+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -17,8 +17,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 9,
-     "reach": 5,
+     "views": 10,
+     "reach": 6,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -54,7 +54,7 @@
     "comments": 0,
     "insights": {
      "views": 248,
-     "reach": 212,
+     "reach": 213,
      "likes": 3,
      "comments": 0,
      "shares": 0,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-06T08:00:00+0000"
       },
       {
-       "value": 11,
+       "value": 15,
        "end_time": "2026-12-07T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796472519&until=1796558919",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796645321&until=1796731721"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796473292&until=1796559692",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796646094&until=1796732494"
    }
   },
   "posts": [
@@ -613,7 +613,7 @@
     "text": "もしもの時のために、録音アプリ KIROKU（記録）を作った。 録音は自分の端末に残る。日付・相手・メモで日誌にできる。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgpLtE4nB64",
     "insights": {
-     "views": 6,
+     "views": 8,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-07T21:08+09:00",
+  "fetched_at": "2026-12-07T21:21+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 2,
@@ -1039,7 +1039,83 @@
    "id": "1342658825601783"
   },
   "page_insights": {
-   "_error": "(#100) The value must be a valid insights metric"
+   "page_media_view": {
+    "2026-11-28": 216,
+    "2026-11-29": 184,
+    "2026-11-30": 3,
+    "2026-12-01": 2,
+    "2026-12-02": 0,
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 1,
+    "2026-12-06": 0
+   },
+   "page_total_media_view_unique": {
+    "2026-11-28": 198,
+    "2026-11-29": 172,
+    "2026-11-30": 3,
+    "2026-12-01": 2,
+    "2026-12-02": 0,
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 1,
+    "2026-12-06": 0
+   },
+   "page_post_engagements": {
+    "2026-11-28": 0,
+    "2026-11-29": 0,
+    "2026-11-30": 0,
+    "2026-12-01": 0,
+    "2026-12-02": 0,
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 0,
+    "2026-12-06": 0
+   },
+   "page_video_views": {
+    "2026-11-28": 36,
+    "2026-11-29": 27,
+    "2026-11-30": 0,
+    "2026-12-01": 0,
+    "2026-12-02": 0,
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 0,
+    "2026-12-06": 0
+   },
+   "page_follows": {
+    "2026-11-28": 1,
+    "2026-11-29": 1,
+    "2026-11-30": 1,
+    "2026-12-01": 1,
+    "2026-12-02": 1,
+    "2026-12-03": 1,
+    "2026-12-04": 1,
+    "2026-12-05": 1,
+    "2026-12-06": 1
+   },
+   "page_daily_follows_unique": {
+    "2026-11-28": 0,
+    "2026-11-29": 0,
+    "2026-11-30": 0,
+    "2026-12-01": 0,
+    "2026-12-02": 0,
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 0,
+    "2026-12-06": 0
+   },
+   "page_views_total": {
+    "2026-11-28": 0,
+    "2026-11-29": 0,
+    "2026-11-30": 0,
+    "2026-12-01": 0,
+    "2026-12-02": 0,
+    "2026-12-03": 0,
+    "2026-12-04": 0,
+    "2026-12-05": 0,
+    "2026-12-06": 0
+   }
   },
   "reels": [
    {
@@ -1073,10 +1149,44 @@
     "description": "I'm a shipyard welder in Japan. 3 kids. ¥8,000,000 in debt.\n\nThis is Episode 1 of my comeback. Every step, right here. 🔥",
     "likes": 0,
     "comments": 0,
-    "insights": {},
-    "errors": {
-     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
-    }
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 2988,
+     "post_video_social_actions": {},
+     "post_video_view_time": 11952,
+     "blue_reels_play_count": 4,
+     "fb_reels_total_plays": 7,
+     "fb_reels_replay_count": 3,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "24": 0
+     },
+     "post_video_followers": 0
+    },
+    "errors": {}
    },
    {
     "id": "28724410773907883",
@@ -1088,10 +1198,44 @@
     "description": "Tax. Health insurance. Pension. All overdue.\nIn Japan, these letters never stop.\n\nEpisode 2. Either I go down fighting, ",
     "likes": 0,
     "comments": 0,
-    "insights": {},
-    "errors": {
-     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
-    }
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 6469,
+     "post_video_social_actions": {},
+     "post_video_view_time": 19407,
+     "blue_reels_play_count": 3,
+     "fb_reels_total_plays": 3,
+     "fb_reels_replay_count": 0,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 0.5,
+      "9": 0.5,
+      "10": 0.5,
+      "11": 0.5,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "24": 0
+     },
+     "post_video_followers": 0
+    },
+    "errors": {}
    },
    {
     "id": "1744090550012767",
@@ -1103,10 +1247,18 @@
     "description": "I pay ¥200,000 a month. My debt goes down only ¥60,000.\nWorking more wasn't going to save me.\n\nEpisode 3. I needed a dif",
     "likes": 0,
     "comments": 0,
-    "insights": {},
-    "errors": {
-     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
-    }
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 1050,
+     "post_video_social_actions": {},
+     "post_video_view_time": 2100,
+     "blue_reels_play_count": 2,
+     "fb_reels_total_plays": 2,
+     "fb_reels_replay_count": 0,
+     "post_video_retention_graph": {},
+     "post_video_followers": 0
+    },
+    "errors": {}
    },
    {
     "id": "1140157578474041",
@@ -1118,10 +1270,48 @@
     "description": "\"Dad, you look so tired.\"\nMy kids say it almost every day.\n\nEpisode 4. 3 kids. 3 reasons I can't quit. ❤️\n\nPara sa mga m",
     "likes": 0,
     "comments": 0,
-    "insights": {},
-    "errors": {
-     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
-    }
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 4286,
+     "post_video_social_actions": {},
+     "post_video_view_time": 8573,
+     "blue_reels_play_count": 2,
+     "fb_reels_total_plays": 3,
+     "fb_reels_replay_count": 1,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "24": 0,
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0
+     },
+     "post_video_followers": 0
+    },
+    "errors": {}
    },
    {
     "id": "1148421704721249",
@@ -1133,10 +1323,40 @@
     "description": "Your Japanese senior says \"GATAGATA!\" 😬 Ano ang ibig sabihin niya sa bead mo?\nComment A, B, C or D 👇\n\nAnswer in the vide",
     "likes": 0,
     "comments": 0,
-    "insights": {},
-    "errors": {
-     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
-    }
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 10024,
+     "post_video_social_actions": {},
+     "post_video_view_time": 20049,
+     "blue_reels_play_count": 2,
+     "fb_reels_total_plays": 2,
+     "fb_reels_replay_count": 0,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 0.5,
+      "8": 0.5,
+      "9": 0.5,
+      "10": 0.5,
+      "11": 0.5,
+      "12": 0.5,
+      "13": 0.5,
+      "14": 0.5,
+      "15": 0.5,
+      "16": 0.5,
+      "17": 0.5,
+      "18": 0,
+      "19": 0,
+      "20": 0
+     },
+     "post_video_followers": 0
+    },
+    "errors": {}
    },
    {
     "id": "935255702851510",
@@ -1148,10 +1368,40 @@
     "description": "The foreman points at your weld and says \"CHIPPAA!\" 🔨 Ano ang kukunin mo?\nComment A, B, C or D 👇\n\nAnswer in the video! 1",
     "likes": 0,
     "comments": 0,
-    "insights": {},
-    "errors": {
-     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
-    }
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 8349,
+     "post_video_social_actions": {},
+     "post_video_view_time": 16699,
+     "blue_reels_play_count": 2,
+     "fb_reels_total_plays": 3,
+     "fb_reels_replay_count": 1,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 0.5,
+      "9": 0.5,
+      "10": 0.5,
+      "11": 0.5,
+      "12": 0.5,
+      "13": 0.5,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0
+     },
+     "post_video_followers": 0
+    },
+    "errors": {}
    },
    {
     "id": "2071016210247682",
@@ -1163,10 +1413,40 @@
     "description": "NEWS for OFWs in Japan 🇯🇵\nFrom April 2027, Japan replaces the Technical Intern Program (技能実習) with a new system: \"Ikusei",
     "likes": 0,
     "comments": 0,
-    "insights": {},
-    "errors": {
-     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
-    }
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 2323,
+     "post_video_social_actions": {},
+     "post_video_view_time": 6969,
+     "blue_reels_play_count": 3,
+     "fb_reels_total_plays": 3,
+     "fb_reels_replay_count": 0,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0
+     },
+     "post_video_followers": 0
+    },
+    "errors": {}
    },
    {
     "id": "2185090142409594",
@@ -1178,10 +1458,18 @@
     "description": "Japan's minimum wage is now ¥1,177/hour on average (up ¥56) 💴\nSome prefectures start later: Yamanashi, Kyoto and others ",
     "likes": 0,
     "comments": 0,
-    "insights": {},
-    "errors": {
-     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
-    }
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 975,
+     "post_video_social_actions": {},
+     "post_video_view_time": 1950,
+     "blue_reels_play_count": 2,
+     "fb_reels_total_plays": 2,
+     "fb_reels_replay_count": 0,
+     "post_video_retention_graph": {},
+     "post_video_followers": 0
+    },
+    "errors": {}
    },
    {
     "id": "2973845286326800",
@@ -1193,10 +1481,40 @@
     "description": "The king of AI just quit 😳\n• NVIDIA CEO Jensen Huang resigned as CEO and board member on Nov 11 (company statement)\n• CF",
     "likes": 0,
     "comments": 0,
-    "insights": {},
-    "errors": {
-     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
-    }
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 3017,
+     "post_video_social_actions": {},
+     "post_video_view_time": 15085,
+     "blue_reels_play_count": 5,
+     "fb_reels_total_plays": 5,
+     "fb_reels_replay_count": 0,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0
+     },
+     "post_video_followers": 0
+    },
+    "errors": {}
    },
    {
     "id": "2353876202020475",
@@ -1208,10 +1526,20 @@
     "description": "Work clothes getting expensive? 👷\n• Polyester yarn & fabric prices up 20%+ (Teijin Frontier, from April 2026)\n• Cause: o",
     "likes": 1,
     "comments": 0,
-    "insights": {},
-    "errors": {
-     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
-    }
+    "insights": {
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 1
+     },
+     "post_video_avg_time_watched": 1871,
+     "post_video_social_actions": {},
+     "post_video_view_time": 14970,
+     "blue_reels_play_count": 8,
+     "fb_reels_total_plays": 10,
+     "fb_reels_replay_count": 2,
+     "post_video_retention_graph": {},
+     "post_video_followers": 0
+    },
+    "errors": {}
    },
    {
     "id": "3847508825422834",
@@ -1223,10 +1551,44 @@
     "description": "Winter electric bill? A discount is coming ⚡\n• Electricity: ¥1 off per kWh in December, ¥4.5 off per kWh in January & Fe",
     "likes": 2,
     "comments": 3,
-    "insights": {},
-    "errors": {
-     "insights": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
-    }
+    "insights": {
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 2
+     },
+     "post_video_avg_time_watched": 7066,
+     "post_video_social_actions": {
+      "COMMENT": 3
+     },
+     "post_video_view_time": 42400,
+     "blue_reels_play_count": 6,
+     "fb_reels_total_plays": 14,
+     "fb_reels_replay_count": 8,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 0.75,
+      "6": 0.5,
+      "7": 0.5,
+      "8": 0.25,
+      "9": 0.25,
+      "10": 0.25,
+      "11": 0.25,
+      "12": 0.25,
+      "13": 0.25,
+      "14": 0.25,
+      "15": 0.25,
+      "16": 0.25,
+      "17": 0.25,
+      "18": 0.25,
+      "19": 0.25,
+      "20": 0.25
+     },
+     "post_video_followers": 1
+    },
+    "errors": {}
    },
    {
     "id": "2019070735719325",
@@ -1512,11 +1874,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 3635,
+     "post_video_avg_time_watched": 2766,
      "post_video_social_actions": {},
-     "post_video_view_time": 18179,
-     "blue_reels_play_count": 9,
-     "fb_reels_total_plays": 9,
+     "post_video_view_time": 24900,
+     "blue_reels_play_count": 16,
+     "fb_reels_total_plays": 16,
      "fb_reels_replay_count": 0,
      "post_video_retention_graph": {
       "0": 1,
