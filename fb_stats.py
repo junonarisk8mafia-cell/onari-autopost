@@ -33,9 +33,19 @@ def main():
     pt, _ = page_token(page, token)
     out = {"fetched_at": datetime.now(JST).isoformat(timespec="minutes")}
     out["page"] = get(page, pt, fields="name,followers_count,fan_count,link")
-    out["page_insights"] = get(f"{page}/insights", pt,
-                               metric="page_impressions_unique,page_post_engagements,page_video_views,page_follows,page_daily_follows_unique,page_views_total",
-                               period="day", since=(datetime.now(JST) - timedelta(days=10)).date().isoformat())
+    # 2025-11 に Meta が impressions 系を廃止（views 系へ）。1つでも無効だと全部失敗するので1個ずつ取る
+    since = (datetime.now(JST) - timedelta(days=10)).date().isoformat()
+    page_ins, page_err = {}, {}
+    for m in ("page_media_view", "page_total_media_view_unique", "page_post_engagements",
+              "page_video_views", "page_follows", "page_daily_follows_unique", "page_views_total"):
+        r = get(f"{page}/insights", pt, metric=m, period="day", since=since)
+        if isinstance(r, dict) and r.get("data"):
+            page_ins[m] = {v["end_time"][:10]: v.get("value") for v in r["data"][0].get("values", [])}
+        else:
+            page_err[m] = r.get("_error", "no data") if isinstance(r, dict) else "no data"
+    out["page_insights"] = page_ins
+    if page_err:
+        out["page_insights_errors"] = page_err
 
     # 投稿済みリール（botの記録＋ページにあるリール全部）
     ids = {}
