@@ -5,6 +5,7 @@ posts/queue/ にある「画像(.jpg) か 動画(.mp4)」＋「キャプショ�
 ファイル名順に1件だけ Instagram に投稿し、投稿済みは posts/done/ へ移動する。
   - 008.jpg + 008.txt → 画像投稿
   - 009.mp4 + 009.txt → リール投稿（フィードにも表示）
+  - 066/（中に 01.jpg, 02.jpg …）+ 066.txt → カルーセル投稿（2〜10枚、ファイル名順）
 
 必要な環境変数（GitHub の Secrets に登録）:
   IG_TOKEN    : Meta で発行したアクセストークン
@@ -37,13 +38,21 @@ VIDEO_EXT = (".mp4",)
 
 def find_next_post():
     """queue の中から、メディアとキャプションが揃っている一番若い番号を返す"""
-    media = sorted(p for p in QUEUE.glob("*") if p.suffix.lower() in IMAGE_EXT + VIDEO_EXT)
+    media = sorted(
+        p for p in QUEUE.glob("*")
+        if p.suffix.lower() in IMAGE_EXT + VIDEO_EXT or (p.is_dir() and carousel_images(p))
+    )
     for m in media:
         caption_file = m.with_suffix(".txt")
         if caption_file.exists():
             return m, caption_file
         print(f"⚠️ キャプションがないのでスキップ: {m.name}")
     return None, None
+
+
+def carousel_images(folder: Path):
+    """カルーセル用フォルダの中の画像（ファイル名順・最大10枚）"""
+    return sorted(p for p in folder.glob("*") if p.suffix.lower() in IMAGE_EXT)[:10]
 
 
 def public_url(path: Path) -> str:
@@ -61,6 +70,31 @@ def create_container(user_id, token, media: Path, caption):
     r = requests.post(f"{BASE}/{user_id}/media", data=data, timeout=60)
     if not r.ok:
         sys.exit(f"❌ 投稿の準備に失敗: {r.status_code} {r.text}")
+    return r.json()["id"]
+
+
+def create_carousel(user_id, token, folder: Path, caption):
+    """1枚ずつ箱を作ってから、まとめてカルーセルの箱を作る"""
+    children = []
+    for img in carousel_images(folder):
+        r = requests.post(
+            f"{BASE}/{user_id}/media",
+            data={"image_url": public_url(img), "is_carousel_item": "true", "access_token": token},
+            timeout=60,
+        )
+        if not r.ok:
+            sys.exit(f"❌ カルーセルの{img.name}の準備に失敗: {r.status_code} {r.text}")
+        cid = r.json()["id"]
+        wait_until_ready(cid, token, False)
+        children.append(cid)
+    r = requests.post(
+        f"{BASE}/{user_id}/media",
+        data={"media_type": "CAROUSEL", "children": ",".join(children),
+              "caption": caption, "access_token": token},
+        timeout=60,
+    )
+    if not r.ok:
+        sys.exit(f"❌ カルーセルの準備に失敗: {r.status_code} {r.text}")
     return r.json()["id"]
 
 
@@ -120,11 +154,16 @@ def main():
         print("📭 投稿待ちのネタがないので、今日は何もしない")
         return
 
+    is_carousel = media.is_dir()
     is_video = media.suffix.lower() in VIDEO_EXT
     caption = caption_file.read_text(encoding="utf-8").strip()
-    print(f"📤 投稿します（{'リール' if is_video else '画像'}）: {media.name}")
+    kind = "カルーセル" if is_carousel else ("リール" if is_video else "画像")
+    print(f"📤 投稿します（{kind}）: {media.name}")
 
-    container_id = create_container(user_id, token, media, caption)
+    if is_carousel:
+        container_id = create_carousel(user_id, token, media, caption)
+    else:
+        container_id = create_container(user_id, token, media, caption)
     wait_until_ready(container_id, token, is_video)
     media_id = publish(user_id, token, container_id)
     print(f"✅ 投稿完了！ media id: {media_id}")
