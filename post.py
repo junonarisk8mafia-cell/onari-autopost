@@ -5,7 +5,7 @@ posts/queue/ にある「画像(.jpg) か 動画(.mp4)」＋「キャプショ�
 ファイル名順に1件だけ Instagram に投稿し、投稿済みは posts/done/ へ移動する。
   - 008.jpg + 008.txt → 画像投稿
   - 009.mp4 + 009.txt → リール投稿（フィードにも表示）
-  - 066/（中に 01.jpg, 02.jpg …）+ 066.txt → カルーセル投稿（2〜10枚、ファイル名順）
+  - フォルダ（カルーセル）は投稿しない。2026-12-11 Jun決定：リールのみ
 
 必要な環境変数（GitHub の Secrets に登録）:
   IG_TOKEN    : Meta で発行したアクセストークン
@@ -40,8 +40,11 @@ def find_next_post():
     """queue の中から、メディアとキャプションが揃っている一番若い番号を返す"""
     media = sorted(
         p for p in QUEUE.glob("*")
-        if p.suffix.lower() in IMAGE_EXT + VIDEO_EXT or (p.is_dir() and carousel_images(p))
+        if p.suffix.lower() in IMAGE_EXT + VIDEO_EXT
     )
+    # 2026-12-11 Jun決定：カルーセルは投稿しない（リールのみ）。フォルダが置かれていても飛ばす
+    for d in sorted(p for p in QUEUE.glob("*") if p.is_dir()):
+        print(f"⚠️ カルーセル用フォルダ {d.name}/ は投稿しない（リールに変換してから queue に置くこと）")
     for m in media:
         caption_file = m.with_suffix(".txt")
         if caption_file.exists():
