@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T06:12+09:00",
+ "fetched_at": "2026-12-12T06:38+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796850741&until=1796937141",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797023543&until=1797109943"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796852342&until=1796938742",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797025144&until=1797111544"
    }
   },
   "posts": [
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-12T06:12+09:00",
+  "fetched_at": "2026-12-12T06:39+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 2,
@@ -2031,34 +2031,34 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 2058,
+     "post_video_avg_time_watched": 2110,
      "post_video_social_actions": {},
-     "post_video_view_time": 253142,
-     "blue_reels_play_count": 135,
-     "fb_reels_total_plays": 143,
+     "post_video_view_time": 295464,
+     "blue_reels_play_count": 141,
+     "fb_reels_total_plays": 149,
      "fb_reels_replay_count": 8,
      "post_video_retention_graph": {
-      "0": 1,
-      "1": 1,
-      "2": 1,
-      "3": 1,
-      "4": 0.6522,
-      "5": 0.5217,
-      "6": 0.3478,
-      "7": 0.2174,
-      "8": 0.1739,
-      "9": 0.087,
-      "10": 0.087,
-      "11": 0.087,
-      "12": 0.087,
-      "13": 0.087,
-      "14": 0.0435,
-      "15": 0.0435,
-      "16": 0.0435,
-      "17": 0.0435,
-      "18": 0.0435,
-      "19": 0.0435,
-      "20": 0.0435
+      "0": 0.9231,
+      "1": 0.9231,
+      "2": 0.9231,
+      "3": 0.9231,
+      "4": 0.6154,
+      "5": 0.5,
+      "6": 0.3462,
+      "7": 0.2308,
+      "8": 0.1538,
+      "9": 0.0769,
+      "10": 0.0769,
+      "11": 0.0769,
+      "12": 0.0769,
+      "13": 0.0769,
+      "14": 0.0385,
+      "15": 0.0385,
+      "16": 0.0385,
+      "17": 0.0385,
+      "18": 0.0385,
+      "19": 0.0385,
+      "20": 0.0385
      },
      "post_video_followers": 0
     },
