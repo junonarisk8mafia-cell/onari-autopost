@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T21:10+09:00",
+ "fetched_at": "2026-12-13T06:12+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -14,16 +14,16 @@
     "type": "VIDEO",
     "caption": "1〜6、直感で選んで。 何番だったかコメントで教えてね。 気になる人には、番号ごと送ってあげて。 #疲れてる大人 #今日",
     "permalink": "https://www.instagram.com/reel/Dg2EELFBTpk/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 10,
-     "reach": 9,
-     "likes": 0,
+     "views": 16,
+     "reach": 13,
+     "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 0
+     "total_interactions": 1
     }
    },
    {
@@ -341,8 +341,8 @@
     "likes": 16,
     "comments": 0,
     "insights": {
-     "views": 3527,
-     "reach": 2704,
+     "views": 3529,
+     "reach": 2707,
      "likes": 16,
      "comments": 0,
      "shares": 2,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-11T08:00:00+0000"
       },
       {
-       "value": 6,
+       "value": 15,
        "end_time": "2026-12-12T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796904667&until=1796991067",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797077469&until=1797163869"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796937146&until=1797023546",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797109948&until=1797196348"
    }
   },
   "posts": [
@@ -641,7 +641,7 @@
     "text": "仕事のケガで「健康保険で行って」と言われたら、労災かくしの可能性がある。 労災かくしは犯罪。相談は匿名でもできる。  黙",
     "permalink": "https://www.threads.com/@onaricreations/post/DgkB9XbFds2",
     "insights": {
-     "views": 85,
+     "views": 86,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -879,7 +879,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14190,
+     "views": 14192,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-12T21:11+09:00",
+  "fetched_at": "2026-12-13T06:12+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 2,
@@ -1040,7 +1040,6 @@
   },
   "page_insights": {
    "page_media_view": {
-    "2026-12-03": 0,
     "2026-12-04": 0,
     "2026-12-05": 1,
     "2026-12-06": 0,
@@ -1051,7 +1050,6 @@
     "2026-12-11": 5
    },
    "page_total_media_view_unique": {
-    "2026-12-03": 0,
     "2026-12-04": 0,
     "2026-12-05": 1,
     "2026-12-06": 0,
@@ -1062,7 +1060,6 @@
     "2026-12-11": 5
    },
    "page_post_engagements": {
-    "2026-12-03": 0,
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
@@ -1073,7 +1070,6 @@
     "2026-12-11": 0
    },
    "page_video_views": {
-    "2026-12-03": 0,
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
@@ -1084,7 +1080,6 @@
     "2026-12-11": 2
    },
    "page_follows": {
-    "2026-12-03": 1,
     "2026-12-04": 1,
     "2026-12-05": 1,
     "2026-12-06": 1,
@@ -1095,7 +1090,6 @@
     "2026-12-11": 2
    },
    "page_daily_follows_unique": {
-    "2026-12-03": 0,
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
@@ -1106,7 +1100,6 @@
     "2026-12-11": 0
    },
    "page_views_total": {
-    "2026-12-03": 0,
     "2026-12-04": 0,
     "2026-12-05": 0,
     "2026-12-06": 0,
@@ -2038,11 +2031,11 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 1
      },
-     "post_video_avg_time_watched": 2212,
+     "post_video_avg_time_watched": 2207,
      "post_video_social_actions": {},
-     "post_video_view_time": 311915,
-     "blue_reels_play_count": 141,
-     "fb_reels_total_plays": 149,
+     "post_video_view_time": 313500,
+     "blue_reels_play_count": 142,
+     "fb_reels_total_plays": 150,
      "fb_reels_replay_count": 8,
      "post_video_retention_graph": {
       "0": 1,
@@ -2083,11 +2076,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 0,
+     "post_video_avg_time_watched": 2325,
      "post_video_social_actions": {},
-     "post_video_view_time": 0,
-     "blue_reels_play_count": 0,
-     "fb_reels_total_plays": 0,
+     "post_video_view_time": 4650,
+     "blue_reels_play_count": 2,
+     "fb_reels_total_plays": 2,
      "fb_reels_replay_count": 0,
      "post_video_retention_graph": {},
      "post_video_followers": 0

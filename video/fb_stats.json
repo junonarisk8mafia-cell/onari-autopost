@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T21:11+09:00",
+  "fetched_at": "2026-12-13T06:12+09:00",
   "page": {
     "name": "Debt Welder Japan - Onari Creations",
     "followers_count": 2,
@@ -9,7 +9,6 @@
   },
   "page_insights": {
     "page_media_view": {
-      "2026-12-03": 0,
       "2026-12-04": 0,
       "2026-12-05": 1,
       "2026-12-06": 0,
@@ -20,7 +19,6 @@
       "2026-12-11": 5
     },
     "page_total_media_view_unique": {
-      "2026-12-03": 0,
       "2026-12-04": 0,
       "2026-12-05": 1,
       "2026-12-06": 0,
@@ -31,7 +29,6 @@
       "2026-12-11": 5
     },
     "page_post_engagements": {
-      "2026-12-03": 0,
       "2026-12-04": 0,
       "2026-12-05": 0,
       "2026-12-06": 0,
@@ -42,7 +39,6 @@
       "2026-12-11": 0
     },
     "page_video_views": {
-      "2026-12-03": 0,
       "2026-12-04": 0,
       "2026-12-05": 0,
       "2026-12-06": 0,
@@ -53,7 +49,6 @@
       "2026-12-11": 2
     },
     "page_follows": {
-      "2026-12-03": 1,
       "2026-12-04": 1,
       "2026-12-05": 1,
       "2026-12-06": 1,
@@ -64,7 +59,6 @@
       "2026-12-11": 2
     },
     "page_daily_follows_unique": {
-      "2026-12-03": 0,
       "2026-12-04": 0,
       "2026-12-05": 0,
       "2026-12-06": 0,
@@ -75,7 +69,6 @@
       "2026-12-11": 0
     },
     "page_views_total": {
-      "2026-12-03": 0,
       "2026-12-04": 0,
       "2026-12-05": 0,
       "2026-12-06": 0,
@@ -1007,11 +1000,11 @@
         "post_video_likes_by_reaction_type": {
           "REACTION_LIKE": 1
         },
-        "post_video_avg_time_watched": 2212,
+        "post_video_avg_time_watched": 2207,
         "post_video_social_actions": {},
-        "post_video_view_time": 311915,
-        "blue_reels_play_count": 141,
-        "fb_reels_total_plays": 149,
+        "post_video_view_time": 313500,
+        "blue_reels_play_count": 142,
+        "fb_reels_total_plays": 150,
         "fb_reels_replay_count": 8,
         "post_video_retention_graph": {
           "0": 1,
@@ -1052,11 +1045,11 @@
       "comments": 0,
       "insights": {
         "post_video_likes_by_reaction_type": {},
-        "post_video_avg_time_watched": 0,
+        "post_video_avg_time_watched": 2325,
         "post_video_social_actions": {},
-        "post_video_view_time": 0,
-        "blue_reels_play_count": 0,
-        "fb_reels_total_plays": 0,
+        "post_video_view_time": 4650,
+        "blue_reels_play_count": 2,
+        "fb_reels_total_plays": 2,
         "fb_reels_replay_count": 0,
         "post_video_retention_graph": {},
         "post_video_followers": 0
