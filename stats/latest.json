@@ -1,13 +1,31 @@
 {
- "fetched_at": "2026-12-13T06:12+09:00",
+ "fetched_at": "2026-12-13T21:10+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 17,
-   "media_count": 104,
+   "media_count": 105,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "17918301231564873",
+    "time": "2026-12-13T10:13:25+0000",
+    "type": "VIDEO",
+    "caption": "でかいコンテナ船、8割は中国で造られてる。  ・1万TEU超のコンテナ船、今年の発注は200隻超（記録的） ・そのうち約",
+    "permalink": "https://www.instagram.com/reel/Dg4owbJhjZ8/",
+    "likes": 2,
+    "comments": 0,
+    "insights": {
+     "views": 56,
+     "reach": 46,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 2
+    }
+   },
    {
     "id": "17958908310038450",
     "time": "2026-12-12T10:14:19+0000",
@@ -17,8 +35,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 16,
-     "reach": 13,
+     "views": 19,
+     "reach": 16,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -341,8 +359,8 @@
     "likes": 16,
     "comments": 0,
     "insights": {
-     "views": 3529,
-     "reach": 2707,
+     "views": 3530,
+     "reach": 2711,
      "likes": 16,
      "comments": 0,
      "shares": 2,
@@ -529,24 +547,6 @@
      "saved": 0,
      "total_interactions": 1
     }
-   },
-   {
-    "id": "18136369588597215",
-    "time": "2026-11-05T23:50:41+0000",
-    "type": "VIDEO",
-    "caption": "給料日まで残り14日。  所持金：400円 借金：800万  この前は、急な出張現場。 電車代が足りなかった。 帰りの切",
-    "permalink": "https://www.instagram.com/reel/DfYQE-ejOFk/",
-    "likes": 1,
-    "comments": 0,
-    "insights": {
-     "views": 174,
-     "reach": 137,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 1
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 18,
-       "end_time": "2026-12-11T08:00:00+0000"
+       "value": 20,
+       "end_time": "2026-12-12T08:00:00+0000"
       },
       {
-       "value": 15,
-       "end_time": "2026-12-12T08:00:00+0000"
+       "value": 1,
+       "end_time": "2026-12-13T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796937146&until=1797023546",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797109948&until=1797196348"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1796991065&until=1797077465",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797163867&until=1797250267"
    }
   },
   "posts": [
@@ -613,7 +613,7 @@
     "text": "もしもの時のために、録音アプリ KIROKU（記録）を作った。 録音は自分の端末に残る。日付・相手・メモで日誌にできる。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgpLtE4nB64",
     "insights": {
-     "views": 17,
+     "views": 18,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -879,7 +879,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14192,
+     "views": 14196,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -1019,7 +1019,7 @@
     "text": "借金800万が、794万になった。 1か月で減ったのは6万。  このペースやと、単純計算で完済まで11年。 長すぎて、笑",
     "permalink": "https://www.threads.com/@onaricreations/post/DfhBokkm2uF",
     "insights": {
-     "views": 5965,
+     "views": 5966,
      "likes": 66,
      "replies": 11,
      "reposts": 0,
