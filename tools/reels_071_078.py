@@ -12,6 +12,19 @@ TAG_G = "#借金溶接工の逆転日記 #溶接工 #値上げ #現場 #もの�
 TAG_F = "#借金溶接工の逆転日記 #造船 #造船所 #溶接工 #ものづくり"
 
 specs = [
+ dict(id="071", bg=BG/"062.png", label="みんなの造船ニュース", out=OUT/"071.mp4", scenes=[
+   dict(title="造船所に、\n**女性の寮が**\nできた。", dur=3),
+   dict(title="造船所に、\n**女性の寮ができた。**", size=96, dur=6.5, card=dict(
+     title="今治造船（12月3日発表）",
+     items=[("今治市内に、単身女性社員寮が完成", "34室"),
+            ("プライバシーに配慮した部屋", "最新のセキュリティ設備"),
+            ("職種をこえて交流できるラウンジ", ""),
+            ("若手社員中心のチームが企画から", "")],
+     source="出典：海事プレス（2026年12月4日）")),
+   dict(title="人が足りない造船所。\n安心して住める場所も、\n**大事な道具。**", size=96, dur=4),
+   dict(title="人が足りない造船所。\n安心して住める場所も、\n**大事な道具。**", size=96, dur=3.5,
+        q=["職場の寮、あったら助かる？", ["A 助かる", "B いらん", "C 家賃補助がいい"], "働く仲間に送って"]),
+ ], caption=Path(S/"posts/queue/071.txt").read_text(encoding="utf-8")),
  dict(id="072", bg=BG/"043.png", label=G, out=OUT/"072.mp4", scenes=[
    dict(title="作業着が高い。\n**道具まで**\n上がってきた。", dur=3),
    dict(title="作業着が高い。\n**道具まで上がる。**", size=96, dur=6.5, card=dict(
@@ -229,6 +242,11 @@ A 上がる　B 変わらん　C 下がる
 
 {TAG_F}"""),
 ]
+
+# BGM（tools/make_bgm.py で作った自作音源）を3種類で回す
+AUDIO = S / "tools" / "audio"
+for k, sp in enumerate(specs):
+    sp.setdefault("bgm", AUDIO / ["bgm_a.m4a", "bgm_b.m4a", "bgm_c.m4a"][k % 3])
 
 only = sys.argv[1:]
 for sp in specs:

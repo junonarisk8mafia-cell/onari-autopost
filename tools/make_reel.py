@@ -178,22 +178,34 @@ def build(spec, outdir):
         p = out / f"{spec['id']}_{i}.png"
         im.save(p)
         files.append((p, s["dur"]))
-    # ffmpeg: stills with crossfade
+    # ffmpeg: 各シーンをゆっくりズーム（動き）＋クロスフェード＋BGM（12/14〜 無音・静止をやめた）
+    total = sum(d for _, d in files) + 0.4
     args = ["ffmpeg", "-v", "error", "-y"]
     for p, dur in files:
         args += ["-loop", "1", "-t", str(dur + 0.4), "-framerate", "30", "-i", str(p)]
-    args += ["-f", "lavfi", "-t", str(sum(d for _, d in files) + 0.4), "-i", "anullsrc=r=48000:cl=stereo"]
-    fc, prev, off = [], "0:v", 0
+    bgm = spec.get("bgm")
+    if bgm:
+        args += ["-stream_loop", "-1", "-i", str(bgm)]
+    else:
+        args += ["-f", "lavfi", "-t", str(total), "-i", "anullsrc=r=48000:cl=stereo"]
+    fc = []
+    for i, (p, dur) in enumerate(files):
+        n = int(round((dur + 0.4) * 30))
+        z = "1+0.0010*on" if i % 2 == 0 else f"1.08-0.0010*on"  # 交互にズームイン/アウト
+        fc.append(f"[{i}:v]scale=2160:3840,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+                  f":d={n}:s={W}x{H}:fps=30,setsar=1[z{i}]")
+    prev, off = "z0", 0
     for i in range(1, len(files)):
         off += files[i - 1][1]
         lab = f"v{i}"
-        fc.append(f"[{prev}][{i}:v]xfade=transition=fade:duration=0.4:offset={off:.2f}[{lab}]")
+        fc.append(f"[{prev}][z{i}]xfade=transition=fade:duration=0.4:offset={off:.2f}[{lab}]")
         prev = lab
     fc.append(f"[{prev}]format=yuv420p[vout]")
+    fc.append(f"[{len(files)}:a]atrim=0:{total:.2f},afade=t=out:st={total-1.2:.2f}:d=1.2,volume=0.9[aout]")
     mp4 = Path(spec["out"])
-    args += ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", f"{len(files)}:a",
-             "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30",
-             "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", str(mp4)]
+    args += ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", "30",
+             "-c:a", "aac", "-b:a", "128k", "-t", f"{total:.2f}", "-movflags", "+faststart", str(mp4)]
     subprocess.run(args, check=True)
     Path(spec["out"]).with_suffix(".txt").write_text(spec["caption"].strip() + "\n", encoding="utf-8")
     return [str(p) for p, _ in files]
