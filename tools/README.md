@@ -5,6 +5,6 @@
   - 背景: 過去のリールの1秒目を書き出す → `ffmpeg -ss 1 -i posts/done/043.mp4 -frames:v 1 tools/bg/043.png`
   - 実行: `python3 tools/reels_071_078.py [番号...]` → `tools/out/` に mp4 と txt ができる → `posts/queue/` にコピー
 - 作る前に `stats/PLAYBOOK.md` の「方針（2026-12-13）」を読む。軸は「ニュースかお金 × 溶接工の目線」。
-- `make_bgm.py` … 自作のオリジナルBGM（著作権の心配なし）を3種類作る → `tools/audio/bgm_a〜c.m4a`。リールはこれを順番に使う。
+- `make_bgm.py` … 自作のオリジナルBGM（著作権の心配なし）を3種類作る → `tools/audio/bgm_a〜c.m4a`。リールはこれを順番に使う。**BGMあり・動きありが標準**（spec に bgm を書かなくても自動で付く）。
   - 12/14 再生11を受けて、無音・静止の作りをやめた（当たり3本はBGMあり・ずっと動いていた）。
   - インスタのトレンド音源はAPIでは付けられない。付けるならアプリから手で投稿する。

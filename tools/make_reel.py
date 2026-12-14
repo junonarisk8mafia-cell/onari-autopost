@@ -183,8 +183,13 @@ def build(spec, outdir):
     args = ["ffmpeg", "-v", "error", "-y"]
     for p, dur in files:
         args += ["-loop", "1", "-t", str(dur + 0.4), "-framerate", "30", "-i", str(p)]
+    # 標準はBGMあり（2026-12-14 Jun決定）。指定がなければ自作BGM3曲から番号で選ぶ
     bgm = spec.get("bgm")
-    if bgm:
+    if bgm is None:
+        audio = Path(__file__).resolve().parent / "audio"
+        num = int(re.sub(r"\D", "", str(spec["id"])) or 0)
+        bgm = audio / ["bgm_a.m4a", "bgm_b.m4a", "bgm_c.m4a"][num % 3]
+    if bgm and spec.get("silent") is not True:
         args += ["-stream_loop", "-1", "-i", str(bgm)]
     else:
         args += ["-f", "lavfi", "-t", str(total), "-i", "anullsrc=r=48000:cl=stereo"]
