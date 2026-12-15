@@ -1,29 +1,47 @@
 {
- "fetched_at": "2026-12-15T06:12+09:00",
+ "fetched_at": "2026-12-15T21:11+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 17,
-   "media_count": 106,
+   "media_count": 107,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "18116067140624675",
+    "time": "2026-12-15T10:14:49+0000",
+    "type": "VIDEO",
+    "caption": "造船所に、女性の寮ができた。  ・今治造船が、今治市内に単身女性社員寮（34室）を完成 ・プライバシーに配慮した部屋と、",
+    "permalink": "https://www.instagram.com/reel/Dg9ygcDha03/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 47,
+     "reach": 41,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18109345370644003",
     "time": "2026-12-14T10:14:17+0000",
     "type": "VIDEO",
     "caption": "国が、造船を2倍にする。  ・12月1日の日本成長戦略会議で、首相が計画の具体化を指示 ・2035年に国内の建造量を2倍",
     "permalink": "https://www.instagram.com/reel/Dg7NpsUPkjR/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 18,
-     "reach": 14,
-     "likes": 0,
+     "views": 89,
+     "reach": 72,
+     "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 0
+     "total_interactions": 1
     }
    },
    {
@@ -53,8 +71,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 20,
-     "reach": 16,
+     "views": 22,
+     "reach": 18,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -71,7 +89,7 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 8,
+     "views": 9,
      "reach": 4,
      "likes": 1,
      "comments": 0,
@@ -143,8 +161,8 @@
     "likes": 3,
     "comments": 0,
     "insights": {
-     "views": 257,
-     "reach": 218,
+     "views": 259,
+     "reach": 219,
      "likes": 3,
      "comments": 0,
      "shares": 0,
@@ -377,7 +395,7 @@
     "likes": 16,
     "comments": 0,
     "insights": {
-     "views": 3536,
+     "views": 3539,
      "reach": 2711,
      "likes": 16,
      "comments": 0,
@@ -529,24 +547,6 @@
      "saved": 0,
      "total_interactions": 5
     }
-   },
-   {
-    "id": "18117609311034818",
-    "time": "2026-11-08T13:14:26+0000",
-    "type": "VIDEO",
-    "caption": "日曜の夜、今週をふり返る。  借金800万。 毎月20万返して、元本は6万。 子どもには、また心配された。  それでも、",
-    "permalink": "https://www.instagram.com/reel/Dfe1qEKDchv/",
-    "likes": 3,
-    "comments": 0,
-    "insights": {
-     "views": 238,
-     "reach": 200,
-     "likes": 3,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 3
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 12,
-       "end_time": "2026-12-13T08:00:00+0000"
+       "value": 29,
+       "end_time": "2026-12-14T08:00:00+0000"
       },
       {
        "value": 10,
-       "end_time": "2026-12-14T08:00:00+0000"
+       "end_time": "2026-12-15T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797109956&until=1797196356",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797282758&until=1797369158"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797163898&until=1797250298",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797336700&until=1797423100"
    }
   },
   "posts": [
@@ -613,7 +613,7 @@
     "text": "もしもの時のために、録音アプリ KIROKU（記録）を作った。 録音は自分の端末に残る。日付・相手・メモで日誌にできる。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgpLtE4nB64",
     "insights": {
-     "views": 18,
+     "views": 19,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -627,7 +627,7 @@
     "text": "日曜。今週はお金と労災の話をしてきた。 ケガして泣き寝入りした俺が、知ったことを置いていく。  今週の話、役に立った？ ",
     "permalink": "https://www.threads.com/@onaricreations/post/DgmmucWFcbZ",
     "insights": {
-     "views": 41,
+     "views": 42,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -641,7 +641,7 @@
     "text": "仕事のケガで「健康保険で行って」と言われたら、労災かくしの可能性がある。 労災かくしは犯罪。相談は匿名でもできる。  黙",
     "permalink": "https://www.threads.com/@onaricreations/post/DgkB9XbFds2",
     "insights": {
-     "views": 88,
+     "views": 90,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -865,7 +865,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7325,
+     "views": 7327,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -879,7 +879,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14202,
+     "views": 14210,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -949,7 +949,7 @@
     "text": "20万で殴っても、6万しか効かない。  毎月の返済20万のうち、14万は利息と延滞金に吸われる。 借金のHPは、ほとんど",
     "permalink": "https://www.threads.com/@onaricreations/post/DfmfGLumLTh",
     "insights": {
-     "views": 127,
+     "views": 128,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -1019,7 +1019,7 @@
     "text": "借金800万が、794万になった。 1か月で減ったのは6万。  このペースやと、単純計算で完済まで11年。 長すぎて、笑",
     "permalink": "https://www.threads.com/@onaricreations/post/DfhBokkm2uF",
     "insights": {
-     "views": 5966,
+     "views": 5967,
      "likes": 66,
      "replies": 11,
      "reposts": 0,
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-15T06:12+09:00",
+  "fetched_at": "2026-12-15T21:11+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 2,
@@ -1047,7 +1047,8 @@
     "2026-12-10": 187,
     "2026-12-11": 5,
     "2026-12-12": 150,
-    "2026-12-13": 8
+    "2026-12-13": 8,
+    "2026-12-14": 20
    },
    "page_total_media_view_unique": {
     "2026-12-06": 0,
@@ -1057,7 +1058,8 @@
     "2026-12-10": 179,
     "2026-12-11": 5,
     "2026-12-12": 142,
-    "2026-12-13": 4
+    "2026-12-13": 4,
+    "2026-12-14": 5
    },
    "page_post_engagements": {
     "2026-12-06": 0,
@@ -1067,7 +1069,8 @@
     "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 1,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-14": 7
    },
    "page_video_views": {
     "2026-12-06": 0,
@@ -1077,7 +1080,8 @@
     "2026-12-10": 16,
     "2026-12-11": 2,
     "2026-12-12": 27,
-    "2026-12-13": 1
+    "2026-12-13": 1,
+    "2026-12-14": 1
    },
    "page_follows": {
     "2026-12-06": 1,
@@ -1087,7 +1091,8 @@
     "2026-12-10": 2,
     "2026-12-11": 2,
     "2026-12-12": 2,
-    "2026-12-13": 2
+    "2026-12-13": 2,
+    "2026-12-14": 2
    },
    "page_daily_follows_unique": {
     "2026-12-06": 0,
@@ -1097,7 +1102,8 @@
     "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 0,
-    "2026-12-13": 0
+    "2026-12-13": 0,
+    "2026-12-14": 0
    },
    "page_views_total": {
     "2026-12-06": 0,
@@ -1107,7 +1113,8 @@
     "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 0,
-    "2026-12-13": 6
+    "2026-12-13": 6,
+    "2026-12-14": 9
    }
   },
   "reels": [
@@ -1640,34 +1647,34 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 2662,
+     "post_video_avg_time_watched": 2664,
      "post_video_social_actions": {},
-     "post_video_view_time": 556540,
-     "blue_reels_play_count": 209,
-     "fb_reels_total_plays": 223,
+     "post_video_view_time": 559608,
+     "blue_reels_play_count": 210,
+     "fb_reels_total_plays": 224,
      "fb_reels_replay_count": 14,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.918,
-      "5": 0.6066,
-      "6": 0.3607,
-      "7": 0.2459,
-      "8": 0.1803,
-      "9": 0.1475,
-      "10": 0.1475,
-      "11": 0.1148,
-      "12": 0.0984,
-      "13": 0.0984,
-      "14": 0.082,
-      "15": 0.082,
-      "16": 0.0656,
-      "17": 0.0656,
-      "18": 0.0492,
-      "19": 0.0328,
-      "20": 0.0328
+      "4": 0.9032,
+      "5": 0.5968,
+      "6": 0.3548,
+      "7": 0.2419,
+      "8": 0.1774,
+      "9": 0.1452,
+      "10": 0.1452,
+      "11": 0.1129,
+      "12": 0.0968,
+      "13": 0.0968,
+      "14": 0.0806,
+      "15": 0.0806,
+      "16": 0.0645,
+      "17": 0.0645,
+      "18": 0.0484,
+      "19": 0.0323,
+      "20": 0.0323
      },
      "post_video_followers": 0
     },
@@ -2121,11 +2128,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 2224,
+     "post_video_avg_time_watched": 2738,
      "post_video_social_actions": {},
-     "post_video_view_time": 11124,
-     "blue_reels_play_count": 5,
-     "fb_reels_total_plays": 5,
+     "post_video_view_time": 19167,
+     "blue_reels_play_count": 7,
+     "fb_reels_total_plays": 7,
      "fb_reels_replay_count": 0,
      "post_video_retention_graph": {
       "0": 1,
@@ -2133,10 +2140,10 @@
       "2": 1,
       "3": 1,
       "4": 1,
-      "5": 0.5,
-      "6": 0,
-      "7": 0,
-      "8": 0,
+      "5": 0.6667,
+      "6": 0.3333,
+      "7": 0.3333,
+      "8": 0.3333,
       "9": 0,
       "10": 0,
       "11": 0,
@@ -2162,6 +2169,31 @@
     "length": 18,
     "permalink": "/reel/1015942131570816/",
     "description": "December paycheck bigger? Here's why.\n\nDid you get money back last year? 👇\n\n📲 Free app: WELDON'S FORGE\nhttps://play.goog",
+    "likes": 1,
+    "comments": 0,
+    "insights": {
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 1
+     },
+     "post_video_avg_time_watched": 1912,
+     "post_video_social_actions": {},
+     "post_video_view_time": 5738,
+     "blue_reels_play_count": 3,
+     "fb_reels_total_plays": 3,
+     "fb_reels_replay_count": 0,
+     "post_video_retention_graph": {},
+     "post_video_followers": 0
+    },
+    "errors": {}
+   },
+   {
+    "id": "1734584561516378",
+    "date": "2026-12-15",
+    "file": "fb2_n2_care.mp4",
+    "created_time": "2026-12-15T10:14:30+0000",
+    "length": 18,
+    "permalink": "/reel/1734584561516378/",
+    "description": "Nurse or caregiver? Japan & the Philippines talked about you.\n\nTag a kabayan who wants to work in Japan 👇\n\n📲 Free app: W",
     "likes": 0,
     "comments": 0,
     "insights": {
