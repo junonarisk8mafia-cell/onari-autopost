@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T21:11+09:00",
+ "fetched_at": "2026-12-16T06:12+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -14,16 +14,16 @@
     "type": "VIDEO",
     "caption": "造船所に、女性の寮ができた。  ・今治造船が、今治市内に単身女性社員寮（34室）を完成 ・プライバシーに配慮した部屋と、",
     "permalink": "https://www.instagram.com/reel/Dg9ygcDha03/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 47,
-     "reach": 41,
-     "likes": 0,
+     "views": 119,
+     "reach": 110,
+     "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 0
+     "total_interactions": 1
     }
    },
    {
@@ -35,8 +35,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 89,
-     "reach": 72,
+     "views": 90,
+     "reach": 73,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -53,8 +53,8 @@
     "likes": 2,
     "comments": 0,
     "insights": {
-     "views": 138,
-     "reach": 125,
+     "views": 139,
+     "reach": 126,
      "likes": 2,
      "comments": 0,
      "shares": 0,
@@ -71,8 +71,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 22,
-     "reach": 18,
+     "views": 23,
+     "reach": 19,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -107,8 +107,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 47,
-     "reach": 42,
+     "views": 48,
+     "reach": 43,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -125,8 +125,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 117,
-     "reach": 103,
+     "views": 118,
+     "reach": 104,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -395,8 +395,8 @@
     "likes": 16,
     "comments": 0,
     "insights": {
-     "views": 3539,
-     "reach": 2711,
+     "views": 3540,
+     "reach": 2715,
      "likes": 16,
      "comments": 0,
      "shares": 2,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-14T08:00:00+0000"
       },
       {
-       "value": 10,
+       "value": 13,
        "end_time": "2026-12-15T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797163898&until=1797250298",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797336700&until=1797423100"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797196354&until=1797282754",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797369156&until=1797455556"
    }
   },
   "posts": [
@@ -865,7 +865,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7327,
+     "views": 7328,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -879,7 +879,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14210,
+     "views": 14211,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-15T21:11+09:00",
+  "fetched_at": "2026-12-16T06:12+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 2,
@@ -1040,7 +1040,6 @@
   },
   "page_insights": {
    "page_media_view": {
-    "2026-12-06": 0,
     "2026-12-07": 16,
     "2026-12-08": 168,
     "2026-12-09": 238,
@@ -1051,7 +1050,6 @@
     "2026-12-14": 20
    },
    "page_total_media_view_unique": {
-    "2026-12-06": 0,
     "2026-12-07": 2,
     "2026-12-08": 157,
     "2026-12-09": 223,
@@ -1062,7 +1060,6 @@
     "2026-12-14": 5
    },
    "page_post_engagements": {
-    "2026-12-06": 0,
     "2026-12-07": 3,
     "2026-12-08": 2,
     "2026-12-09": 0,
@@ -1073,7 +1070,6 @@
     "2026-12-14": 7
    },
    "page_video_views": {
-    "2026-12-06": 0,
     "2026-12-07": 4,
     "2026-12-08": 55,
     "2026-12-09": 42,
@@ -1084,7 +1080,6 @@
     "2026-12-14": 1
    },
    "page_follows": {
-    "2026-12-06": 1,
     "2026-12-07": 2,
     "2026-12-08": 2,
     "2026-12-09": 2,
@@ -1095,7 +1090,6 @@
     "2026-12-14": 2
    },
    "page_daily_follows_unique": {
-    "2026-12-06": 0,
     "2026-12-07": 1,
     "2026-12-08": 0,
     "2026-12-09": 0,
@@ -1106,7 +1100,6 @@
     "2026-12-14": 0
    },
    "page_views_total": {
-    "2026-12-06": 0,
     "2026-12-07": 3,
     "2026-12-08": 0,
     "2026-12-09": 0,
