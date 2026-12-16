@@ -35,6 +35,33 @@ def load_post(today):
     return next((p for p in posts if p["date"] == today), None)
 
 
+IG_DONE = Path("posts/done")
+FALLBACK_TAG = "#借金溶接工の逆転日記"
+
+
+def fallback_from_instagram(posted):
+    """threads/posts.json に今日の予定がない日の予備。
+    Instagram に出し終わった文章（posts/done/*.txt）のうち、いちばん新しくて
+    まだ Threads に使っていないものを、ハッシュタグを1つにして出す。
+    （12/8〜12/16 に予定切れで黙って止まっていたので、その再発防止）"""
+    used = {v.get("source") for v in posted.values() if isinstance(v, dict)}
+    for f in sorted(IG_DONE.glob("*.txt"), reverse=True):
+        source = f"ig:{f.stem}"
+        if source in used:
+            # 新しい順に見ているので、使用済みに当たったらそれより古いものは出さない
+            return None
+        lines = [l for l in f.read_text(encoding="utf-8").splitlines() if not l.strip().startswith("#")]
+        body = "\n".join(lines).strip()
+        if not body:
+            continue
+        text = f"{body}\n\n{FALLBACK_TAG}"
+        if len(text) > MAX_CHARS:
+            print(f"⚠️ {f.name} は{len(text)}文字で長すぎるので使わない")
+            continue
+        return {"title": lines[0].strip()[:40], "text": text, "source": source}
+    return None
+
+
 def publish_text(token, user_id, text, topic=None):
     data = {"media_type": "TEXT", "text": text, "access_token": token}
     if topic:  # トピックを付けると伸びやすい（Meta公式）。1投稿に1つだけ
@@ -82,8 +109,11 @@ def main():
 
     post = load_post(today)
     if post is None:
-        print(f"📭 {today} の Threads の予定はないので、今日は休み")
-        return
+        post = fallback_from_instagram(posted)
+        if post is None:
+            print(f"::warning::{today} の Threads の予定も、使える Instagram の文章もないので、今日は休み")
+            return
+        print(f"📭 {today} の Threads の予定はないので、Instagram の {post['source']} の文章を使う")
     text = post["text"].strip()
     if len(text) > MAX_CHARS:
         sys.exit(f"❌ {today} の文章が{len(text)}文字。Threads は{MAX_CHARS}文字まで")
@@ -101,6 +131,8 @@ def main():
     print(f"📤 Threads に投稿します: {post.get('title', '')}")
     pid = publish_text(token, user_id, text, post.get("topic"))
     posted[today] = {"id": pid, "title": post.get("title", "")}
+    if post.get("source"):
+        posted[today]["source"] = post["source"]
     POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"✅ Threads に投稿完了！ id: {pid}")
 
