@@ -1,29 +1,47 @@
 {
- "fetched_at": "2026-12-17T06:13+09:00",
+ "fetched_at": "2026-12-17T21:11+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 18,
-   "media_count": 108,
+   "media_count": 109,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "18095422124701395",
+    "time": "2026-12-17T10:13:30+0000",
+    "type": "VIDEO",
+    "caption": "外国人の仲間の制度が、変わる。  ・2027年4月から、今の「技能実習」に代わって「育成就労」が始まる ・目的は「人を育",
+    "permalink": "https://www.instagram.com/reel/DhC79w4BGiH/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 84,
+     "reach": 75,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18100509620507941",
     "time": "2026-12-16T10:15:51+0000",
     "type": "VIDEO",
     "caption": "作業着が高い。 最近は、道具まで上がってきた。  ・溶接材料（神戸製鋼）2026年10月納入分から5〜7%値上げ。202",
     "permalink": "https://www.instagram.com/reel/DhAXaqGhtet/",
-    "likes": 2,
+    "likes": 3,
     "comments": 0,
     "insights": {
-     "views": 148,
-     "reach": 126,
-     "likes": 2,
+     "views": 552,
+     "reach": 490,
+     "likes": 3,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 2
+     "total_interactions": 3
     }
    },
    {
@@ -35,8 +53,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 119,
-     "reach": 110,
+     "views": 123,
+     "reach": 114,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -53,8 +71,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 90,
-     "reach": 73,
+     "views": 91,
+     "reach": 74,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -71,8 +89,8 @@
     "likes": 2,
     "comments": 0,
     "insights": {
-     "views": 139,
-     "reach": 126,
+     "views": 140,
+     "reach": 127,
      "likes": 2,
      "comments": 0,
      "shares": 0,
@@ -89,8 +107,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 23,
-     "reach": 19,
+     "views": 24,
+     "reach": 20,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -125,8 +143,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 48,
-     "reach": 43,
+     "views": 49,
+     "reach": 44,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -143,8 +161,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 118,
-     "reach": 104,
+     "views": 119,
+     "reach": 105,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -161,8 +179,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 132,
-     "reach": 113,
+     "views": 133,
+     "reach": 114,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -179,8 +197,8 @@
     "likes": 3,
     "comments": 0,
     "insights": {
-     "views": 259,
-     "reach": 219,
+     "views": 260,
+     "reach": 220,
      "likes": 3,
      "comments": 0,
      "shares": 0,
@@ -197,8 +215,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 121,
-     "reach": 110,
+     "views": 122,
+     "reach": 111,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -215,8 +233,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 141,
-     "reach": 128,
+     "views": 142,
+     "reach": 129,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -233,8 +251,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 125,
-     "reach": 112,
+     "views": 126,
+     "reach": 113,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -529,24 +547,6 @@
      "saved": 1,
      "total_interactions": 10
     }
-   },
-   {
-    "id": "18115558556124631",
-    "time": "2026-11-10T10:11:15+0000",
-    "type": "VIDEO",
-    "caption": "20万で殴っても、6万しか効かない。  毎月の返済20万のうち、14万は利息と延滞金に吸われる。 借金のHPは、ほとんど",
-    "permalink": "https://www.instagram.com/reel/DfjqS8nmWV7/",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 136,
-     "reach": 122,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 0
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 13,
-       "end_time": "2026-12-15T08:00:00+0000"
+       "value": 54,
+       "end_time": "2026-12-16T08:00:00+0000"
       },
       {
-       "value": 28,
-       "end_time": "2026-12-16T08:00:00+0000"
+       "value": 57,
+       "end_time": "2026-12-17T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -577,7 +577,7 @@
      "title": "likes",
      "description": "The number of likes on your posts.",
      "total_value": {
-      "value": 0
+      "value": 2
      }
     },
     {
@@ -587,7 +587,7 @@
      "title": "replies",
      "description": "The number of replies on your posts.",
      "total_value": {
-      "value": 0
+      "value": 1
      }
     },
     {
@@ -602,18 +602,32 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797282817&until=1797369217",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797455619&until=1797542019"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797336687&until=1797423087",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797509489&until=1797595889"
    }
   },
   "posts": [
+   {
+    "id": "18125128042989959",
+    "time": "2026-12-17T10:13:10+0000",
+    "text": "作業着が高い。 最近は、道具まで上がってきた。  ・溶接材料（神戸製鋼）2026年10月納入分から5〜7%値上げ。202",
+    "permalink": "https://www.threads.com/@onaricreations/post/DhC79FIHIMK",
+    "insights": {
+     "views": 51,
+     "likes": 0,
+     "replies": 1,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "17917031004489197",
     "time": "2026-12-07T10:10:32+0000",
     "text": "もしもの時のために、録音アプリ KIROKU（記録）を作った。 録音は自分の端末に残る。日付・相手・メモで日誌にできる。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgpLtE4nB64",
     "insights": {
-     "views": 19,
+     "views": 21,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -627,7 +641,7 @@
     "text": "日曜。今週はお金と労災の話をしてきた。 ケガして泣き寝入りした俺が、知ったことを置いていく。  今週の話、役に立った？ ",
     "permalink": "https://www.threads.com/@onaricreations/post/DgmmucWFcbZ",
     "insights": {
-     "views": 42,
+     "views": 44,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -641,7 +655,7 @@
     "text": "仕事のケガで「健康保険で行って」と言われたら、労災かくしの可能性がある。 労災かくしは犯罪。相談は匿名でもできる。  黙",
     "permalink": "https://www.threads.com/@onaricreations/post/DgkB9XbFds2",
     "insights": {
-     "views": 90,
+     "views": 93,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -655,7 +669,7 @@
     "text": "今日から第64回技能五輪全国大会（愛知）。 12月4日〜7日、42職種991人が出場予定。 電気溶接も構造物鉄工もある。",
     "permalink": "https://www.threads.com/@onaricreations/post/DghdMq0lptZ",
     "insights": {
-     "views": 155,
+     "views": 156,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -669,7 +683,7 @@
     "text": "「自業自得」と言われても、労災は基本的に出る。 例外は「故意」と「重大な過失」で、範囲はせまい。 出すか決めるのは会社じ",
     "permalink": "https://www.threads.com/@onaricreations/post/Dge4cojoKig",
     "insights": {
-     "views": 98,
+     "views": 99,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -683,7 +697,7 @@
     "text": "ケガした日、最初に言われたのは「大丈夫か」だけ。 そのあと「なぜそんな仕事をしたのか」「自業自得」「お金は出せない」。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DgcTnybG1Q_",
     "insights": {
-     "views": 37,
+     "views": 38,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -697,7 +711,7 @@
     "text": "今日12月1日から、所得税の控除が変わる。  基礎控除が最大104万円に（合計所得489万円以下）。 給与所得控除の最低",
     "permalink": "https://www.threads.com/@onaricreations/post/DgZu9BLoPCM",
     "insights": {
-     "views": 484,
+     "views": 485,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -865,7 +879,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7331,
+     "views": 7333,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -879,7 +893,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14223,
+     "views": 14232,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -1012,25 +1026,11 @@
      "quotes": 0,
      "shares": 0
     }
-   },
-   {
-    "id": "17971481294963873",
-    "time": "2026-11-09T09:37:10+0000",
-    "text": "借金800万が、794万になった。 1か月で減ったのは6万。  このペースやと、単純計算で完済まで11年。 長すぎて、笑",
-    "permalink": "https://www.threads.com/@onaricreations/post/DfhBokkm2uF",
-    "insights": {
-     "views": 5969,
-     "likes": 66,
-     "replies": 11,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
    }
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-17T06:13+09:00",
+  "fetched_at": "2026-12-17T21:11+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 2,
@@ -1047,7 +1047,8 @@
     "2026-12-12": 150,
     "2026-12-13": 8,
     "2026-12-14": 20,
-    "2026-12-15": 8
+    "2026-12-15": 8,
+    "2026-12-16": 4
    },
    "page_total_media_view_unique": {
     "2026-12-08": 157,
@@ -1057,7 +1058,8 @@
     "2026-12-12": 142,
     "2026-12-13": 4,
     "2026-12-14": 5,
-    "2026-12-15": 5
+    "2026-12-15": 5,
+    "2026-12-16": 3
    },
    "page_post_engagements": {
     "2026-12-08": 2,
@@ -1067,7 +1069,8 @@
     "2026-12-12": 1,
     "2026-12-13": 1,
     "2026-12-14": 7,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-16": 0
    },
    "page_video_views": {
     "2026-12-08": 55,
@@ -1077,7 +1080,8 @@
     "2026-12-12": 27,
     "2026-12-13": 1,
     "2026-12-14": 1,
-    "2026-12-15": 4
+    "2026-12-15": 4,
+    "2026-12-16": 0
    },
    "page_follows": {
     "2026-12-08": 2,
@@ -1087,7 +1091,8 @@
     "2026-12-12": 2,
     "2026-12-13": 2,
     "2026-12-14": 2,
-    "2026-12-15": 2
+    "2026-12-15": 2,
+    "2026-12-16": 2
    },
    "page_daily_follows_unique": {
     "2026-12-08": 0,
@@ -1097,7 +1102,8 @@
     "2026-12-12": 0,
     "2026-12-13": 0,
     "2026-12-14": 0,
-    "2026-12-15": 0
+    "2026-12-15": 0,
+    "2026-12-16": 0
    },
    "page_views_total": {
     "2026-12-08": 0,
@@ -1107,7 +1113,8 @@
     "2026-12-12": 0,
     "2026-12-13": 6,
     "2026-12-14": 9,
-    "2026-12-15": 0
+    "2026-12-15": 0,
+    "2026-12-16": 0
    }
   },
   "reels": [
@@ -2219,6 +2226,29 @@
      "post_video_view_time": 0,
      "blue_reels_play_count": 0,
      "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_retention_graph": {},
+     "post_video_followers": 0
+    },
+    "errors": {}
+   },
+   {
+    "id": "1856614145487268",
+    "date": "2026-12-17",
+    "file": "fb2_t6_tsukin.mp4",
+    "created_time": "2026-12-17T10:13:06+0000",
+    "length": 18,
+    "permalink": "/reel/1856614145487268/",
+    "description": "Accident on the way to work. Covered?\n\nShare with a kabayan who bikes to work 👇\n\n📲 Free app: WELDON'S FORGE\nhttps://play",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 663,
+     "post_video_social_actions": {},
+     "post_video_view_time": 663,
+     "blue_reels_play_count": 1,
+     "fb_reels_total_plays": 1,
      "fb_reels_replay_count": 0,
      "post_video_retention_graph": {},
      "post_video_followers": 0
