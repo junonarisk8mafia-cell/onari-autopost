@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T06:12+09:00",
+  "fetched_at": "2026-12-18T21:12+09:00",
   "page": {
     "name": "Debt Welder Japan - Onari Creations",
     "followers_count": 2,
@@ -16,7 +16,8 @@
       "2026-12-13": 8,
       "2026-12-14": 20,
       "2026-12-15": 8,
-      "2026-12-16": 4
+      "2026-12-16": 4,
+      "2026-12-17": 1
     },
     "page_total_media_view_unique": {
       "2026-12-09": 223,
@@ -26,7 +27,8 @@
       "2026-12-13": 4,
       "2026-12-14": 5,
       "2026-12-15": 5,
-      "2026-12-16": 3
+      "2026-12-16": 3,
+      "2026-12-17": 1
     },
     "page_post_engagements": {
       "2026-12-09": 0,
@@ -36,7 +38,8 @@
       "2026-12-13": 1,
       "2026-12-14": 7,
       "2026-12-15": 1,
-      "2026-12-16": 0
+      "2026-12-16": 0,
+      "2026-12-17": 0
     },
     "page_video_views": {
       "2026-12-09": 42,
@@ -46,7 +49,8 @@
       "2026-12-13": 1,
       "2026-12-14": 1,
       "2026-12-15": 4,
-      "2026-12-16": 0
+      "2026-12-16": 0,
+      "2026-12-17": 0
     },
     "page_follows": {
       "2026-12-09": 2,
@@ -56,7 +60,8 @@
       "2026-12-13": 2,
       "2026-12-14": 2,
       "2026-12-15": 2,
-      "2026-12-16": 2
+      "2026-12-16": 2,
+      "2026-12-17": 2
     },
     "page_daily_follows_unique": {
       "2026-12-09": 0,
@@ -66,7 +71,8 @@
       "2026-12-13": 0,
       "2026-12-14": 0,
       "2026-12-15": 0,
-      "2026-12-16": 0
+      "2026-12-16": 0,
+      "2026-12-17": 0
     },
     "page_views_total": {
       "2026-12-09": 0,
@@ -76,7 +82,8 @@
       "2026-12-13": 6,
       "2026-12-14": 9,
       "2026-12-15": 0,
-      "2026-12-16": 0
+      "2026-12-16": 0,
+      "2026-12-17": 0
     }
   },
   "reels": [
@@ -1183,11 +1190,11 @@
       "comments": 0,
       "insights": {
         "post_video_likes_by_reaction_type": {},
-        "post_video_avg_time_watched": 0,
+        "post_video_avg_time_watched": 588,
         "post_video_social_actions": {},
-        "post_video_view_time": 0,
-        "blue_reels_play_count": 0,
-        "fb_reels_total_plays": 0,
+        "post_video_view_time": 588,
+        "blue_reels_play_count": 1,
+        "fb_reels_total_plays": 1,
         "fb_reels_replay_count": 0,
         "post_video_retention_graph": {},
         "post_video_followers": 0
@@ -1236,6 +1243,51 @@
           "18": 0,
           "19": 0,
           "20": 0
+        },
+        "post_video_followers": 0
+      },
+      "errors": {}
+    },
+    {
+      "id": "1218406571122728",
+      "date": "2026-12-18",
+      "file": "fb2_t4_ky.mp4",
+      "created_time": "2026-12-18T10:13:08+0000",
+      "length": 18,
+      "permalink": "/reel/1218406571122728/",
+      "description": "Morning meeting: \"KY!\" Not \"can't read the air\"!\n\nWhat danger did you spot today? 👇\n\n📲 Free app: WELDON'S FORGE\nhttps://",
+      "likes": 0,
+      "comments": 0,
+      "insights": {
+        "post_video_likes_by_reaction_type": {},
+        "post_video_avg_time_watched": 3567,
+        "post_video_social_actions": {},
+        "post_video_view_time": 46374,
+        "blue_reels_play_count": 20,
+        "fb_reels_total_plays": 23,
+        "fb_reels_replay_count": 3,
+        "post_video_retention_graph": {
+          "0": 0.3333,
+          "1": 0.3333,
+          "2": 0.3333,
+          "3": 0.3333,
+          "4": 0.3333,
+          "5": 0.3333,
+          "6": 0.3333,
+          "7": 0.3333,
+          "8": 0.3333,
+          "9": 0.3333,
+          "10": 0.3333,
+          "11": 0.3333,
+          "12": 0.3333,
+          "13": 0.3333,
+          "14": 0.3333,
+          "15": 0.3333,
+          "16": 0.3333,
+          "17": 0.3333,
+          "18": 0.3333,
+          "19": 0.3333,
+          "20": 0.3333
         },
         "post_video_followers": 0
       },
