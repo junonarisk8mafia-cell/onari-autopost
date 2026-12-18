@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T21:11+09:00",
+ "fetched_at": "2026-12-19T06:12+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -17,8 +17,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 63,
-     "reach": 59,
+     "views": 112,
+     "reach": 103,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-17T08:00:00+0000"
       },
       {
-       "value": 9,
+       "value": 61,
        "end_time": "2026-12-18T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797423123&until=1797509523",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797595925&until=1797682325"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797455538&until=1797541938",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797628340&until=1797714740"
    }
   },
   "posts": [
@@ -613,7 +613,7 @@
     "text": "外国人の仲間の制度が、変わる。  ・2027年4月から、今の「技能実習」に代わって「育成就労」が始まる ・目的は「人を育",
     "permalink": "https://www.threads.com/@onaricreations/post/DhFgwjXoM4O",
     "insights": {
-     "views": 8,
+     "views": 11,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -627,7 +627,7 @@
     "text": "作業着が高い。 最近は、道具まで上がってきた。  ・溶接材料（神戸製鋼）2026年10月納入分から5〜7%値上げ。202",
     "permalink": "https://www.threads.com/@onaricreations/post/DhC79FIHIMK",
     "insights": {
-     "views": 63,
+     "views": 64,
      "likes": 0,
      "replies": 1,
      "reposts": 0,
@@ -641,7 +641,7 @@
     "text": "もしもの時のために、録音アプリ KIROKU（記録）を作った。 録音は自分の端末に残る。日付・相手・メモで日誌にできる。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgpLtE4nB64",
     "insights": {
-     "views": 21,
+     "views": 22,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -655,7 +655,7 @@
     "text": "日曜。今週はお金と労災の話をしてきた。 ケガして泣き寝入りした俺が、知ったことを置いていく。  今週の話、役に立った？ ",
     "permalink": "https://www.threads.com/@onaricreations/post/DgmmucWFcbZ",
     "insights": {
-     "views": 44,
+     "views": 45,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -669,7 +669,7 @@
     "text": "仕事のケガで「健康保険で行って」と言われたら、労災かくしの可能性がある。 労災かくしは犯罪。相談は匿名でもできる。  黙",
     "permalink": "https://www.threads.com/@onaricreations/post/DgkB9XbFds2",
     "insights": {
-     "views": 93,
+     "views": 94,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -683,7 +683,7 @@
     "text": "今日から第64回技能五輪全国大会（愛知）。 12月4日〜7日、42職種991人が出場予定。 電気溶接も構造物鉄工もある。",
     "permalink": "https://www.threads.com/@onaricreations/post/DghdMq0lptZ",
     "insights": {
-     "views": 156,
+     "views": 157,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -697,7 +697,7 @@
     "text": "「自業自得」と言われても、労災は基本的に出る。 例外は「故意」と「重大な過失」で、範囲はせまい。 出すか決めるのは会社じ",
     "permalink": "https://www.threads.com/@onaricreations/post/Dge4cojoKig",
     "insights": {
-     "views": 99,
+     "views": 100,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -711,7 +711,7 @@
     "text": "ケガした日、最初に言われたのは「大丈夫か」だけ。 そのあと「なぜそんな仕事をしたのか」「自業自得」「お金は出せない」。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DgcTnybG1Q_",
     "insights": {
-     "views": 38,
+     "views": 39,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -725,7 +725,7 @@
     "text": "今日12月1日から、所得税の控除が変わる。  基礎控除が最大104万円に（合計所得489万円以下）。 給与所得控除の最低",
     "permalink": "https://www.threads.com/@onaricreations/post/DgZu9BLoPCM",
     "insights": {
-     "views": 485,
+     "views": 486,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -739,7 +739,7 @@
     "text": "日曜。今週もなんとか終わった。  インスタとアプリ、手を広げすぎてた。 だから、やることを絞った。  来週も、溶接とアプ",
     "permalink": "https://www.threads.com/@onaricreations/post/DgUlOq_oHpd",
     "insights": {
-     "views": 28,
+     "views": 29,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -753,7 +753,7 @@
     "text": "税務署に行ってきた。 屋号は「Onari Creations」。  昼は造船所で溶接。 夜はAIを相棒に、アプリを作って",
     "permalink": "https://www.threads.com/@onaricreations/post/DgSAYtXFmqV",
     "insights": {
-     "views": 142,
+     "views": 143,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -767,7 +767,7 @@
     "text": "本屋のビジネス書ランキングを見てきた。 上位10冊のうち、AIの本が2冊。 溶接の本は、0冊。  AIで株、AIで仕事。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgPbqxDlCXU",
     "insights": {
-     "views": 52,
+     "views": 53,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -781,7 +781,7 @@
     "text": "リフォーム会社の倒産が、今年1〜9月で96件。過去最多。 資材は高い、値引きは求められる。  仕事は続くって言われてる。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgM237PFl6a",
     "insights": {
-     "views": 598,
+     "views": 599,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -795,7 +795,7 @@
     "text": "SOSを出さずに、突然辞める「びっくり退職」が増えてるらしい。 辞めた人の54%は、本当の理由を会社に言わなかった。  ",
     "permalink": "https://www.threads.com/@onaricreations/post/DgKSDjlkQnz",
     "insights": {
-     "views": 73,
+     "views": 74,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -809,7 +809,7 @@
     "text": "勤労感謝の日、作業着で行けばラーメン70円の店があったらしい。 毎年10円ずつ下げて、2032年には10円を目指すとか。",
     "permalink": "https://www.threads.com/@onaricreations/post/DgHtaIsHNy0",
     "insights": {
-     "views": 143,
+     "views": 144,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -823,7 +823,7 @@
     "text": "今、俺が払ってるサブスクは、AIだけ。  その分、AIを相棒にして、溶接の仕事終わりにアプリを作ってる。 溶接の知識をク",
     "permalink": "https://www.threads.com/@onaricreations/post/DgCj6XxFsTX",
     "insights": {
-     "views": 89,
+     "views": 90,
      "likes": 1,
      "replies": 1,
      "reposts": 0,
@@ -837,7 +837,7 @@
     "text": "スペースXが、宇宙船を巨大なクレーンの腕で空中キャッチしたらしい。  それで思い出した。 イーロン・マスクが去年、ジョー",
     "permalink": "https://www.threads.com/@onaricreations/post/Df_-xqyoalB",
     "insights": {
-     "views": 85,
+     "views": 86,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -851,7 +851,7 @@
     "text": "正直、家はほしい。 でも買うと、あとあと面倒やから考えてる。  子育て世帯が中古の家を買う時、フラット35の金利が優遇さ",
     "permalink": "https://www.threads.com/@onaricreations/post/Df9Z-CGFjU1",
     "insights": {
-     "views": 183,
+     "views": 184,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -865,7 +865,7 @@
     "text": "造船所で一番すごいと思うのは、クレーンの運転士。  ブロックを反転する時や、壁で見えへん所は、 玉掛けの指示だけを頼りに",
     "permalink": "https://www.threads.com/@onaricreations/post/Df61MRMEQP3",
     "insights": {
-     "views": 264,
+     "views": 265,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -879,7 +879,7 @@
     "text": "俺の現場は、30〜40代が多い。  せやから「現場に40〜50代がいない」って話が回ってきて、ちょっと驚いた。 このまま",
     "permalink": "https://www.threads.com/@onaricreations/post/Df4QXwYIJnp",
     "insights": {
-     "views": 364,
+     "views": 365,
      "likes": 0,
      "replies": 1,
      "reposts": 0,
@@ -893,7 +893,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7335,
+     "views": 7336,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -907,7 +907,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14238,
+     "views": 14241,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -921,7 +921,7 @@
     "text": "日曜。今週もなんとか終わった。  6日働いて、腰にきてる。  日曜の回復法、ひとつだけ教えて。",
     "permalink": "https://www.threads.com/@onaricreations/post/Dfwh-t0lmMW",
     "insights": {
-     "views": 201,
+     "views": 202,
      "likes": 1,
      "replies": 2,
      "reposts": 0,
@@ -935,7 +935,7 @@
     "text": "しんどい時でも、聞かれたら「大丈夫っす」。  アメリカの調査で、10人に7人が 職場で「大丈夫なフリ」をしてるらしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/Dft9LuJmz-x",
     "insights": {
-     "views": 384,
+     "views": 385,
      "likes": 5,
      "replies": 0,
      "reposts": 0,
@@ -949,7 +949,7 @@
     "text": "AIの王様みたいな会社、NVIDIAのトップが急に辞めた。 株価も急落してるらしい。  報道では、中国のスパイと疑われる",
     "permalink": "https://www.threads.com/@onaricreations/post/DfqKgTZmAV0",
     "insights": {
-     "views": 252,
+     "views": 253,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -963,7 +963,7 @@
     "text": "学校説明会にコーヒー持っていくのはアリかナシか、で揉めてるらしい。  現場やと、朝の缶コーヒーは儀式みたいなもん。 あれ",
     "permalink": "https://www.threads.com/@onaricreations/post/Dfozr9elQ69",
     "insights": {
-     "views": 271,
+     "views": 272,
      "likes": 0,
      "replies": 7,
      "reposts": 0,
@@ -977,7 +977,7 @@
     "text": "20万で殴っても、6万しか効かない。  毎月の返済20万のうち、14万は利息と延滞金に吸われる。 借金のHPは、ほとんど",
     "permalink": "https://www.threads.com/@onaricreations/post/DfmfGLumLTh",
     "insights": {
-     "views": 128,
+     "views": 129,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -991,7 +991,7 @@
     "text": "鳥取の食フェス、5万人の見込みで、来たのは約500人らしい。  出店者さん、他人事と思えん。 見込みと現実の差、俺も知っ",
     "permalink": "https://www.threads.com/@onaricreations/post/Dfk9vDyn4sU",
     "insights": {
-     "views": 325,
+     "views": 326,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -1005,7 +1005,7 @@
     "text": "しまむらのセールが話題になってる。  作業着、前みたいに買えなくなった。 溶接の火花で、すぐ穴があく。 なのに値段は上が",
     "permalink": "https://www.threads.com/@onaricreations/post/Dfj3MClnIfB",
     "insights": {
-     "views": 529,
+     "views": 530,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -1019,7 +1019,7 @@
     "text": "実習生に、現場用語が伝わらない。  「開先とって」 「仮付けしといて」 「ケガキ線どこ？」  日本人の新人でも最初わから",
     "permalink": "https://www.threads.com/@onaricreations/post/DfjqO8OlYkH",
     "insights": {
-     "views": 331,
+     "views": 332,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -1030,17 +1030,16 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-18T21:12+09:00",
+  "fetched_at": "2026-12-19T06:12+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
-   "followers_count": 2,
-   "fan_count": 2,
+   "followers_count": 3,
+   "fan_count": 3,
    "link": "https://www.facebook.com/1342658825601783",
    "id": "1342658825601783"
   },
   "page_insights": {
    "page_media_view": {
-    "2026-12-09": 238,
     "2026-12-10": 187,
     "2026-12-11": 5,
     "2026-12-12": 150,
@@ -1051,7 +1050,6 @@
     "2026-12-17": 1
    },
    "page_total_media_view_unique": {
-    "2026-12-09": 223,
     "2026-12-10": 179,
     "2026-12-11": 5,
     "2026-12-12": 142,
@@ -1062,7 +1060,6 @@
     "2026-12-17": 1
    },
    "page_post_engagements": {
-    "2026-12-09": 0,
     "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 1,
@@ -1073,7 +1070,6 @@
     "2026-12-17": 0
    },
    "page_video_views": {
-    "2026-12-09": 42,
     "2026-12-10": 16,
     "2026-12-11": 2,
     "2026-12-12": 27,
@@ -1084,7 +1080,6 @@
     "2026-12-17": 0
    },
    "page_follows": {
-    "2026-12-09": 2,
     "2026-12-10": 2,
     "2026-12-11": 2,
     "2026-12-12": 2,
@@ -1095,7 +1090,6 @@
     "2026-12-17": 2
    },
    "page_daily_follows_unique": {
-    "2026-12-09": 0,
     "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 0,
@@ -1106,7 +1100,6 @@
     "2026-12-17": 0
    },
    "page_views_total": {
-    "2026-12-09": 0,
     "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 0,
@@ -2217,18 +2210,44 @@
     "length": 18,
     "permalink": "/reel/27746200361744438/",
     "description": "\"Hiyari-hatto\" Do you know it?\n\nYour scariest near-miss? 👇\n\n📲 Free app: WELDON'S FORGE\nhttps://play.google.com/store/app",
-    "likes": 0,
+    "likes": 2,
     "comments": 0,
     "insights": {
-     "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 588,
-     "post_video_social_actions": {},
-     "post_video_view_time": 588,
-     "blue_reels_play_count": 1,
-     "fb_reels_total_plays": 1,
-     "fb_reels_replay_count": 0,
-     "post_video_retention_graph": {},
-     "post_video_followers": 0
+     "post_video_likes_by_reaction_type": {
+      "REACTION_LIKE": 2
+     },
+     "post_video_avg_time_watched": 4775,
+     "post_video_social_actions": {
+      "SHARE": 1
+     },
+     "post_video_view_time": 42976,
+     "blue_reels_play_count": 9,
+     "fb_reels_total_plays": 11,
+     "fb_reels_replay_count": 2,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 0.6667,
+      "8": 0.6667,
+      "9": 0.6667,
+      "10": 0.3333,
+      "11": 0.3333,
+      "12": 0.3333,
+      "13": 0.3333,
+      "14": 0.3333,
+      "15": 0.3333,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0
+     },
+     "post_video_followers": 1
     },
     "errors": {}
    },
@@ -2291,34 +2310,34 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 3567,
+     "post_video_avg_time_watched": 2512,
      "post_video_social_actions": {},
-     "post_video_view_time": 46374,
-     "blue_reels_play_count": 20,
-     "fb_reels_total_plays": 23,
-     "fb_reels_replay_count": 3,
+     "post_video_view_time": 502526,
+     "blue_reels_play_count": 200,
+     "fb_reels_total_plays": 209,
+     "fb_reels_replay_count": 9,
      "post_video_retention_graph": {
-      "0": 0.3333,
-      "1": 0.3333,
-      "2": 0.3333,
-      "3": 0.3333,
-      "4": 0.3333,
-      "5": 0.3333,
-      "6": 0.3333,
-      "7": 0.3333,
-      "8": 0.3333,
-      "9": 0.3333,
-      "10": 0.3333,
-      "11": 0.3333,
-      "12": 0.3333,
-      "13": 0.3333,
-      "14": 0.3333,
-      "15": 0.3333,
-      "16": 0.3333,
-      "17": 0.3333,
-      "18": 0.3333,
-      "19": 0.3333,
-      "20": 0.3333
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0.8649,
+      "5": 0.5676,
+      "6": 0.4595,
+      "7": 0.3514,
+      "8": 0.2703,
+      "9": 0.2703,
+      "10": 0.2162,
+      "11": 0.2162,
+      "12": 0.1622,
+      "13": 0.1622,
+      "14": 0.1622,
+      "15": 0.1622,
+      "16": 0.1351,
+      "17": 0.1081,
+      "18": 0.0811,
+      "19": 0.0811,
+      "20": 0.0811
      },
      "post_video_followers": 0
     },
