@@ -1,13 +1,31 @@
 {
- "fetched_at": "2026-12-19T06:12+09:00",
+ "fetched_at": "2026-12-19T21:11+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 18,
-   "media_count": 110,
+   "media_count": 111,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "18032335511954679",
+    "time": "2026-12-19T10:14:01+0000",
+    "type": "VIDEO",
+    "caption": "クイズ。年末の建設現場、法令違反は何割？ A 2割　B 4割　C 5割超  答えは C。56.3%。  ・山口労働局が2",
+    "permalink": "https://www.instagram.com/reel/DhIFmHFuHsa/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 85,
+     "reach": 74,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18658789522047745",
     "time": "2026-12-18T10:13:40+0000",
@@ -17,8 +35,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 112,
-     "reach": 103,
+     "views": 119,
+     "reach": 110,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -36,7 +54,7 @@
     "comments": 0,
     "insights": {
      "views": 113,
-     "reach": 108,
+     "reach": 109,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -71,8 +89,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 123,
-     "reach": 114,
+     "views": 129,
+     "reach": 116,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -449,8 +467,8 @@
     "likes": 16,
     "comments": 0,
     "insights": {
-     "views": 3541,
-     "reach": 2723,
+     "views": 3543,
+     "reach": 2726,
      "likes": 16,
      "comments": 0,
      "shares": 2,
@@ -529,24 +547,6 @@
      "saved": 0,
      "total_interactions": 0
     }
-   },
-   {
-    "id": "18647247973055459",
-    "time": "2026-11-12T10:09:46+0000",
-    "type": "VIDEO",
-    "caption": "冬の電気代、補助が戻ってくる。  ・電気：12月は1kWhあたり1円引き、1月・2月は4.5円引き ・政府は「標準的な家",
-    "permalink": "https://www.instagram.com/reel/DfozsvZnDF5/",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 126,
-     "reach": 113,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 0
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 77,
-       "end_time": "2026-12-17T08:00:00+0000"
+       "value": 65,
+       "end_time": "2026-12-18T08:00:00+0000"
       },
       {
-       "value": 61,
-       "end_time": "2026-12-18T08:00:00+0000"
+       "value": 11,
+       "end_time": "2026-12-19T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -602,11 +602,25 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797455538&until=1797541938",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797628340&until=1797714740"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797509473&until=1797595873",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797682275&until=1797768675"
    }
   },
   "posts": [
+   {
+    "id": "18119387276608280",
+    "time": "2026-12-19T10:13:17+0000",
+    "text": "「上から払われてないから」 それ、払わん理由にならん。  国の相談窓口（フリーランス・トラブル110番）に来た実例。 ・",
+    "permalink": "https://www.threads.com/@onaricreations/post/DhIFjmqFq-9",
+    "insights": {
+     "views": 7,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "18129205165721991",
     "time": "2026-12-18T10:13:15+0000",
@@ -669,7 +683,7 @@
     "text": "仕事のケガで「健康保険で行って」と言われたら、労災かくしの可能性がある。 労災かくしは犯罪。相談は匿名でもできる。  黙",
     "permalink": "https://www.threads.com/@onaricreations/post/DgkB9XbFds2",
     "insights": {
-     "views": 94,
+     "views": 95,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -725,7 +739,7 @@
     "text": "今日12月1日から、所得税の控除が変わる。  基礎控除が最大104万円に（合計所得489万円以下）。 給与所得控除の最低",
     "permalink": "https://www.threads.com/@onaricreations/post/DgZu9BLoPCM",
     "insights": {
-     "views": 486,
+     "views": 487,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -893,7 +907,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7336,
+     "views": 7339,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -907,7 +921,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14241,
+     "views": 14243,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -1012,25 +1026,11 @@
      "quotes": 0,
      "shares": 0
     }
-   },
-   {
-    "id": "18131102602852554",
-    "time": "2026-11-10T10:10:29+0000",
-    "text": "実習生に、現場用語が伝わらない。  「開先とって」 「仮付けしといて」 「ケガキ線どこ？」  日本人の新人でも最初わから",
-    "permalink": "https://www.threads.com/@onaricreations/post/DfjqO8OlYkH",
-    "insights": {
-     "views": 332,
-     "likes": 2,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
    }
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-19T06:12+09:00",
+  "fetched_at": "2026-12-19T21:11+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 3,
@@ -1047,7 +1047,8 @@
     "2026-12-14": 20,
     "2026-12-15": 8,
     "2026-12-16": 4,
-    "2026-12-17": 1
+    "2026-12-17": 1,
+    "2026-12-18": 202
    },
    "page_total_media_view_unique": {
     "2026-12-10": 179,
@@ -1057,7 +1058,8 @@
     "2026-12-14": 5,
     "2026-12-15": 5,
     "2026-12-16": 3,
-    "2026-12-17": 1
+    "2026-12-17": 1,
+    "2026-12-18": 195
    },
    "page_post_engagements": {
     "2026-12-10": 0,
@@ -1067,7 +1069,8 @@
     "2026-12-14": 7,
     "2026-12-15": 1,
     "2026-12-16": 0,
-    "2026-12-17": 0
+    "2026-12-17": 0,
+    "2026-12-18": 1
    },
    "page_video_views": {
     "2026-12-10": 16,
@@ -1077,7 +1080,8 @@
     "2026-12-14": 1,
     "2026-12-15": 4,
     "2026-12-16": 0,
-    "2026-12-17": 0
+    "2026-12-17": 0,
+    "2026-12-18": 16
    },
    "page_follows": {
     "2026-12-10": 2,
@@ -1087,7 +1091,8 @@
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 2,
-    "2026-12-17": 2
+    "2026-12-17": 2,
+    "2026-12-18": 2
    },
    "page_daily_follows_unique": {
     "2026-12-10": 0,
@@ -1097,7 +1102,8 @@
     "2026-12-14": 0,
     "2026-12-15": 0,
     "2026-12-16": 0,
-    "2026-12-17": 0
+    "2026-12-17": 0,
+    "2026-12-18": 0
    },
    "page_views_total": {
     "2026-12-10": 0,
@@ -1107,7 +1113,8 @@
     "2026-12-14": 9,
     "2026-12-15": 0,
     "2026-12-16": 0,
-    "2026-12-17": 0
+    "2026-12-17": 0,
+    "2026-12-18": 0
    }
   },
   "reels": [
@@ -2191,11 +2198,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 0,
+     "post_video_avg_time_watched": 850,
      "post_video_social_actions": {},
-     "post_video_view_time": 0,
-     "blue_reels_play_count": 0,
-     "fb_reels_total_plays": 0,
+     "post_video_view_time": 850,
+     "blue_reels_play_count": 1,
+     "fb_reels_total_plays": 1,
      "fb_reels_replay_count": 0,
      "post_video_retention_graph": {},
      "post_video_followers": 0
@@ -2216,13 +2223,13 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 4775,
+     "post_video_avg_time_watched": 4455,
      "post_video_social_actions": {
       "SHARE": 1
      },
-     "post_video_view_time": 42976,
-     "blue_reels_play_count": 9,
-     "fb_reels_total_plays": 11,
+     "post_video_view_time": 44556,
+     "blue_reels_play_count": 10,
+     "fb_reels_total_plays": 12,
      "fb_reels_replay_count": 2,
      "post_video_retention_graph": {
       "0": 1,
@@ -2310,35 +2317,58 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 2512,
+     "post_video_avg_time_watched": 2562,
      "post_video_social_actions": {},
-     "post_video_view_time": 502526,
-     "blue_reels_play_count": 200,
-     "fb_reels_total_plays": 209,
+     "post_video_view_time": 517655,
+     "blue_reels_play_count": 202,
+     "fb_reels_total_plays": 211,
      "fb_reels_replay_count": 9,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.8649,
-      "5": 0.5676,
-      "6": 0.4595,
-      "7": 0.3514,
-      "8": 0.2703,
-      "9": 0.2703,
-      "10": 0.2162,
-      "11": 0.2162,
-      "12": 0.1622,
-      "13": 0.1622,
-      "14": 0.1622,
-      "15": 0.1622,
-      "16": 0.1351,
-      "17": 0.1081,
-      "18": 0.0811,
-      "19": 0.0811,
-      "20": 0.0811
+      "4": 0.8684,
+      "5": 0.5789,
+      "6": 0.4737,
+      "7": 0.3684,
+      "8": 0.2895,
+      "9": 0.2895,
+      "10": 0.2368,
+      "11": 0.2368,
+      "12": 0.1842,
+      "13": 0.1842,
+      "14": 0.1842,
+      "15": 0.1842,
+      "16": 0.1316,
+      "17": 0.1053,
+      "18": 0.0789,
+      "19": 0.0789,
+      "20": 0.0789
      },
+     "post_video_followers": 0
+    },
+    "errors": {}
+   },
+   {
+    "id": "1205691368474302",
+    "date": "2026-12-19",
+    "file": "fb2_t7_gaikokujin.mp4",
+    "created_time": "2026-12-19T10:13:54+0000",
+    "length": 18,
+    "permalink": "/reel/1205691368474302/",
+    "description": "Foreigner? Part-timer? Can you still get Rosai?\n\nTag someone who needs this 👇\n\n📲 Free app: WELDON'S FORGE\nhttps://play.g",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 0,
+     "post_video_social_actions": {},
+     "post_video_view_time": 0,
+     "blue_reels_play_count": 0,
+     "fb_reels_total_plays": 0,
+     "fb_reels_replay_count": 0,
+     "post_video_retention_graph": {},
      "post_video_followers": 0
     },
     "errors": {}
