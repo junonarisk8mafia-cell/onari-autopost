@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T21:11+09:00",
+ "fetched_at": "2026-12-20T06:12+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -17,8 +17,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 85,
-     "reach": 74,
+     "views": 112,
+     "reach": 104,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -36,7 +36,7 @@
     "comments": 0,
     "insights": {
      "views": 119,
-     "reach": 110,
+     "reach": 111,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-18T08:00:00+0000"
       },
       {
-       "value": 11,
+       "value": 17,
        "end_time": "2026-12-19T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797509473&until=1797595873",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797682275&until=1797768675"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797541940&until=1797628340",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797714742&until=1797801142"
    }
   },
   "posts": [
@@ -613,7 +613,7 @@
     "text": "「上から払われてないから」 それ、払わん理由にならん。  国の相談窓口（フリーランス・トラブル110番）に来た実例。 ・",
     "permalink": "https://www.threads.com/@onaricreations/post/DhIFjmqFq-9",
     "insights": {
-     "views": 7,
+     "views": 10,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -907,7 +907,7 @@
     "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
-     "views": 7339,
+     "views": 7340,
      "likes": 36,
      "replies": 15,
      "reposts": 0,
@@ -921,7 +921,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14243,
+     "views": 14245,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-19T21:11+09:00",
+  "fetched_at": "2026-12-20T06:12+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 3,
@@ -1040,7 +1040,6 @@
   },
   "page_insights": {
    "page_media_view": {
-    "2026-12-10": 187,
     "2026-12-11": 5,
     "2026-12-12": 150,
     "2026-12-13": 8,
@@ -1051,7 +1050,6 @@
     "2026-12-18": 202
    },
    "page_total_media_view_unique": {
-    "2026-12-10": 179,
     "2026-12-11": 5,
     "2026-12-12": 142,
     "2026-12-13": 4,
@@ -1062,7 +1060,6 @@
     "2026-12-18": 195
    },
    "page_post_engagements": {
-    "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 1,
     "2026-12-13": 1,
@@ -1073,7 +1070,6 @@
     "2026-12-18": 1
    },
    "page_video_views": {
-    "2026-12-10": 16,
     "2026-12-11": 2,
     "2026-12-12": 27,
     "2026-12-13": 1,
@@ -1084,7 +1080,6 @@
     "2026-12-18": 16
    },
    "page_follows": {
-    "2026-12-10": 2,
     "2026-12-11": 2,
     "2026-12-12": 2,
     "2026-12-13": 2,
@@ -1095,7 +1090,6 @@
     "2026-12-18": 2
    },
    "page_daily_follows_unique": {
-    "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 0,
     "2026-12-13": 0,
@@ -1106,7 +1100,6 @@
     "2026-12-18": 0
    },
    "page_views_total": {
-    "2026-12-10": 0,
     "2026-12-11": 0,
     "2026-12-12": 0,
     "2026-12-13": 6,
@@ -2362,11 +2355,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 0,
+     "post_video_avg_time_watched": 1038,
      "post_video_social_actions": {},
-     "post_video_view_time": 0,
-     "blue_reels_play_count": 0,
-     "fb_reels_total_plays": 0,
+     "post_video_view_time": 1038,
+     "blue_reels_play_count": 1,
+     "fb_reels_total_plays": 1,
      "fb_reels_replay_count": 0,
      "post_video_retention_graph": {},
      "post_video_followers": 0

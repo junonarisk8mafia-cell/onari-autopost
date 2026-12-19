@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T21:11+09:00",
+  "fetched_at": "2026-12-20T06:12+09:00",
   "page": {
     "name": "Debt Welder Japan - Onari Creations",
     "followers_count": 3,
@@ -9,7 +9,6 @@
   },
   "page_insights": {
     "page_media_view": {
-      "2026-12-10": 187,
       "2026-12-11": 5,
       "2026-12-12": 150,
       "2026-12-13": 8,
@@ -20,7 +19,6 @@
       "2026-12-18": 202
     },
     "page_total_media_view_unique": {
-      "2026-12-10": 179,
       "2026-12-11": 5,
       "2026-12-12": 142,
       "2026-12-13": 4,
@@ -31,7 +29,6 @@
       "2026-12-18": 195
     },
     "page_post_engagements": {
-      "2026-12-10": 0,
       "2026-12-11": 0,
       "2026-12-12": 1,
       "2026-12-13": 1,
@@ -42,7 +39,6 @@
       "2026-12-18": 1
     },
     "page_video_views": {
-      "2026-12-10": 16,
       "2026-12-11": 2,
       "2026-12-12": 27,
       "2026-12-13": 1,
@@ -53,7 +49,6 @@
       "2026-12-18": 16
     },
     "page_follows": {
-      "2026-12-10": 2,
       "2026-12-11": 2,
       "2026-12-12": 2,
       "2026-12-13": 2,
@@ -64,7 +59,6 @@
       "2026-12-18": 2
     },
     "page_daily_follows_unique": {
-      "2026-12-10": 0,
       "2026-12-11": 0,
       "2026-12-12": 0,
       "2026-12-13": 0,
@@ -75,7 +69,6 @@
       "2026-12-18": 0
     },
     "page_views_total": {
-      "2026-12-10": 0,
       "2026-12-11": 0,
       "2026-12-12": 0,
       "2026-12-13": 6,
@@ -1331,11 +1324,11 @@
       "comments": 0,
       "insights": {
         "post_video_likes_by_reaction_type": {},
-        "post_video_avg_time_watched": 0,
+        "post_video_avg_time_watched": 1038,
         "post_video_social_actions": {},
-        "post_video_view_time": 0,
-        "blue_reels_play_count": 0,
-        "fb_reels_total_plays": 0,
+        "post_video_view_time": 1038,
+        "blue_reels_play_count": 1,
+        "fb_reels_total_plays": 1,
         "fb_reels_replay_count": 0,
         "post_video_retention_graph": {},
         "post_video_followers": 0
