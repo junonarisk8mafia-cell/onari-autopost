@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T06:12+09:00",
+  "fetched_at": "2026-12-20T21:11+09:00",
   "page": {
     "name": "Debt Welder Japan - Onari Creations",
     "followers_count": 3,
@@ -16,7 +16,8 @@
       "2026-12-15": 8,
       "2026-12-16": 4,
       "2026-12-17": 1,
-      "2026-12-18": 202
+      "2026-12-18": 202,
+      "2026-12-19": 223
     },
     "page_total_media_view_unique": {
       "2026-12-11": 5,
@@ -26,7 +27,8 @@
       "2026-12-15": 5,
       "2026-12-16": 3,
       "2026-12-17": 1,
-      "2026-12-18": 195
+      "2026-12-18": 195,
+      "2026-12-19": 209
     },
     "page_post_engagements": {
       "2026-12-11": 0,
@@ -36,7 +38,8 @@
       "2026-12-15": 1,
       "2026-12-16": 0,
       "2026-12-17": 0,
-      "2026-12-18": 1
+      "2026-12-18": 1,
+      "2026-12-19": 3
     },
     "page_video_views": {
       "2026-12-11": 2,
@@ -46,7 +49,8 @@
       "2026-12-15": 4,
       "2026-12-16": 0,
       "2026-12-17": 0,
-      "2026-12-18": 16
+      "2026-12-18": 16,
+      "2026-12-19": 41
     },
     "page_follows": {
       "2026-12-11": 2,
@@ -56,7 +60,8 @@
       "2026-12-15": 2,
       "2026-12-16": 2,
       "2026-12-17": 2,
-      "2026-12-18": 2
+      "2026-12-18": 2,
+      "2026-12-19": 3
     },
     "page_daily_follows_unique": {
       "2026-12-11": 0,
@@ -66,7 +71,8 @@
       "2026-12-15": 0,
       "2026-12-16": 0,
       "2026-12-17": 0,
-      "2026-12-18": 0
+      "2026-12-18": 0,
+      "2026-12-19": 1
     },
     "page_views_total": {
       "2026-12-11": 0,
@@ -76,7 +82,8 @@
       "2026-12-15": 0,
       "2026-12-16": 0,
       "2026-12-17": 0,
-      "2026-12-18": 0
+      "2026-12-18": 0,
+      "2026-12-19": 0
     }
   },
   "reels": [
@@ -1279,11 +1286,11 @@
       "comments": 0,
       "insights": {
         "post_video_likes_by_reaction_type": {},
-        "post_video_avg_time_watched": 2562,
+        "post_video_avg_time_watched": 2553,
         "post_video_social_actions": {},
-        "post_video_view_time": 517655,
-        "blue_reels_play_count": 202,
-        "fb_reels_total_plays": 211,
+        "post_video_view_time": 518407,
+        "blue_reels_play_count": 203,
+        "fb_reels_total_plays": 212,
         "fb_reels_replay_count": 9,
         "post_video_retention_graph": {
           "0": 1,
@@ -1324,13 +1331,80 @@
       "comments": 0,
       "insights": {
         "post_video_likes_by_reaction_type": {},
-        "post_video_avg_time_watched": 1038,
+        "post_video_avg_time_watched": 2875,
         "post_video_social_actions": {},
-        "post_video_view_time": 1038,
-        "blue_reels_play_count": 1,
-        "fb_reels_total_plays": 1,
+        "post_video_view_time": 5751,
+        "blue_reels_play_count": 2,
+        "fb_reels_total_plays": 2,
         "fb_reels_replay_count": 0,
-        "post_video_retention_graph": {},
+        "post_video_retention_graph": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0
+        },
+        "post_video_followers": 0
+      },
+      "errors": {}
+    },
+    {
+      "id": "2422619928544896",
+      "date": "2026-12-20",
+      "file": "fb2_t9_anzen.mp4",
+      "created_time": "2026-12-20T10:13:31+0000",
+      "length": 18,
+      "permalink": "/reel/2422619928544896/",
+      "description": "\"Safety First\" Which country started it?\n\nDid you guess right? A, B or C 👇\n\n📲 Free app: WELDON'S FORGE\nhttps://play.goog",
+      "likes": 0,
+      "comments": 0,
+      "insights": {
+        "post_video_likes_by_reaction_type": {},
+        "post_video_avg_time_watched": 2020,
+        "post_video_social_actions": {},
+        "post_video_view_time": 64652,
+        "blue_reels_play_count": 53,
+        "fb_reels_total_plays": 56,
+        "fb_reels_replay_count": 3,
+        "post_video_retention_graph": {
+          "0": 0.5,
+          "1": 0.5,
+          "2": 0.5,
+          "3": 0.5,
+          "4": 0.5,
+          "5": 0.125,
+          "6": 0.125,
+          "7": 0.125,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0,
+          "18": 0,
+          "19": 0,
+          "20": 0
+        },
         "post_video_followers": 0
       },
       "errors": {}

@@ -1,13 +1,31 @@
 {
- "fetched_at": "2026-12-20T06:12+09:00",
+ "fetched_at": "2026-12-20T21:10+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 18,
-   "media_count": 111,
+   "media_count": 112,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "18449884288195984",
+    "time": "2026-12-20T10:13:27+0000",
+    "type": "VIDEO",
+    "caption": "中国は、古い造船所を壊して造り直す。  ・中国・山東省が、動いていない造船所3か所の設備を解体 ・約1,700億円（80",
+    "permalink": "https://www.instagram.com/reel/DhKqWDbAYMm/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 106,
+     "reach": 99,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18032335511954679",
     "time": "2026-12-19T10:14:01+0000",
@@ -17,8 +35,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 112,
-     "reach": 104,
+     "views": 116,
+     "reach": 108,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -71,7 +89,7 @@
     "likes": 3,
     "comments": 0,
     "insights": {
-     "views": 554,
+     "views": 555,
      "reach": 493,
      "likes": 3,
      "comments": 0,
@@ -529,24 +547,6 @@
      "saved": 0,
      "total_interactions": 1
     }
-   },
-   {
-    "id": "18117346682024356",
-    "time": "2026-11-12T22:53:51+0000",
-    "type": "VIDEO",
-    "caption": "AIの王様が、突然の辞任。  NVIDIAのジェンスン・フアンCEOが、11月11日付でCEOと取締役を辞任（会社の発表",
-    "permalink": "https://www.instagram.com/reel/DfqLJAcGd9R/",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 123,
-     "reach": 117,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 0
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 65,
-       "end_time": "2026-12-18T08:00:00+0000"
+       "value": 24,
+       "end_time": "2026-12-19T08:00:00+0000"
       },
       {
-       "value": 17,
-       "end_time": "2026-12-19T08:00:00+0000"
+       "value": 18,
+       "end_time": "2026-12-20T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -602,18 +602,32 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797541940&until=1797628340",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797714742&until=1797801142"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797595865&until=1797682265",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797768667&until=1797855067"
    }
   },
   "posts": [
+   {
+    "id": "18113518865360634",
+    "time": "2026-12-20T10:13:17+0000",
+    "text": "クイズ。年末の建設現場、法令違反は何割？ A 2割　B 4割　C 5割超  答えは C。56.3%。  ・山口労働局が2",
+    "permalink": "https://www.threads.com/@onaricreations/post/DhKqVl3G5fK",
+    "insights": {
+     "views": 17,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "18119387276608280",
     "time": "2026-12-19T10:13:17+0000",
     "text": "「上から払われてないから」 それ、払わん理由にならん。  国の相談窓口（フリーランス・トラブル110番）に来た実例。 ・",
     "permalink": "https://www.threads.com/@onaricreations/post/DhIFjmqFq-9",
     "insights": {
-     "views": 10,
+     "views": 14,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -683,7 +697,7 @@
     "text": "仕事のケガで「健康保険で行って」と言われたら、労災かくしの可能性がある。 労災かくしは犯罪。相談は匿名でもできる。  黙",
     "permalink": "https://www.threads.com/@onaricreations/post/DgkB9XbFds2",
     "insights": {
-     "views": 95,
+     "views": 96,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -921,7 +935,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14245,
+     "views": 14247,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -1012,25 +1026,11 @@
      "quotes": 0,
      "shares": 0
     }
-   },
-   {
-    "id": "18089811731295230",
-    "time": "2026-11-10T12:03:40+0000",
-    "text": "しまむらのセールが話題になってる。  作業着、前みたいに買えなくなった。 溶接の火花で、すぐ穴があく。 なのに値段は上が",
-    "permalink": "https://www.threads.com/@onaricreations/post/Dfj3MClnIfB",
-    "insights": {
-     "views": 530,
-     "likes": 1,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
    }
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-20T06:12+09:00",
+  "fetched_at": "2026-12-20T21:11+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 3,
@@ -1047,7 +1047,8 @@
     "2026-12-15": 8,
     "2026-12-16": 4,
     "2026-12-17": 1,
-    "2026-12-18": 202
+    "2026-12-18": 202,
+    "2026-12-19": 223
    },
    "page_total_media_view_unique": {
     "2026-12-11": 5,
@@ -1057,7 +1058,8 @@
     "2026-12-15": 5,
     "2026-12-16": 3,
     "2026-12-17": 1,
-    "2026-12-18": 195
+    "2026-12-18": 195,
+    "2026-12-19": 209
    },
    "page_post_engagements": {
     "2026-12-11": 0,
@@ -1067,7 +1069,8 @@
     "2026-12-15": 1,
     "2026-12-16": 0,
     "2026-12-17": 0,
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-19": 3
    },
    "page_video_views": {
     "2026-12-11": 2,
@@ -1077,7 +1080,8 @@
     "2026-12-15": 4,
     "2026-12-16": 0,
     "2026-12-17": 0,
-    "2026-12-18": 16
+    "2026-12-18": 16,
+    "2026-12-19": 41
    },
    "page_follows": {
     "2026-12-11": 2,
@@ -1087,7 +1091,8 @@
     "2026-12-15": 2,
     "2026-12-16": 2,
     "2026-12-17": 2,
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 3
    },
    "page_daily_follows_unique": {
     "2026-12-11": 0,
@@ -1097,7 +1102,8 @@
     "2026-12-15": 0,
     "2026-12-16": 0,
     "2026-12-17": 0,
-    "2026-12-18": 0
+    "2026-12-18": 0,
+    "2026-12-19": 1
    },
    "page_views_total": {
     "2026-12-11": 0,
@@ -1107,7 +1113,8 @@
     "2026-12-15": 0,
     "2026-12-16": 0,
     "2026-12-17": 0,
-    "2026-12-18": 0
+    "2026-12-18": 0,
+    "2026-12-19": 0
    }
   },
   "reels": [
@@ -2310,11 +2317,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 2562,
+     "post_video_avg_time_watched": 2553,
      "post_video_social_actions": {},
-     "post_video_view_time": 517655,
-     "blue_reels_play_count": 202,
-     "fb_reels_total_plays": 211,
+     "post_video_view_time": 518407,
+     "blue_reels_play_count": 203,
+     "fb_reels_total_plays": 212,
      "fb_reels_replay_count": 9,
      "post_video_retention_graph": {
       "0": 1,
@@ -2355,13 +2362,80 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 1038,
+     "post_video_avg_time_watched": 2875,
      "post_video_social_actions": {},
-     "post_video_view_time": 1038,
-     "blue_reels_play_count": 1,
-     "fb_reels_total_plays": 1,
+     "post_video_view_time": 5751,
+     "blue_reels_play_count": 2,
+     "fb_reels_total_plays": 2,
      "fb_reels_replay_count": 0,
-     "post_video_retention_graph": {},
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0
+     },
+     "post_video_followers": 0
+    },
+    "errors": {}
+   },
+   {
+    "id": "2422619928544896",
+    "date": "2026-12-20",
+    "file": "fb2_t9_anzen.mp4",
+    "created_time": "2026-12-20T10:13:31+0000",
+    "length": 18,
+    "permalink": "/reel/2422619928544896/",
+    "description": "\"Safety First\" Which country started it?\n\nDid you guess right? A, B or C 👇\n\n📲 Free app: WELDON'S FORGE\nhttps://play.goog",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "post_video_likes_by_reaction_type": {},
+     "post_video_avg_time_watched": 2020,
+     "post_video_social_actions": {},
+     "post_video_view_time": 64652,
+     "blue_reels_play_count": 53,
+     "fb_reels_total_plays": 56,
+     "fb_reels_replay_count": 3,
+     "post_video_retention_graph": {
+      "0": 0.5,
+      "1": 0.5,
+      "2": 0.5,
+      "3": 0.5,
+      "4": 0.5,
+      "5": 0.125,
+      "6": 0.125,
+      "7": 0.125,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0
+     },
      "post_video_followers": 0
     },
     "errors": {}
