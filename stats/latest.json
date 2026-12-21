@@ -1,13 +1,31 @@
 {
- "fetched_at": "2026-12-21T06:13+09:00",
+ "fetched_at": "2026-12-21T21:11+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 18,
-   "media_count": 112,
+   "media_count": 113,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "18045838592884614",
+    "time": "2026-12-21T10:13:44+0000",
+    "type": "VIDEO",
+    "caption": "手形で、150日待ち。  国（下請Gメン）が聞いた、下請けの声。 ・「手形払いで、150日サイト」（電機の下請け） ・「",
+    "permalink": "https://www.instagram.com/reel/DhNPKIdCGS6/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 114,
+     "reach": 96,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18449884288195984",
     "time": "2026-12-20T10:13:27+0000",
@@ -17,8 +35,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 111,
-     "reach": 104,
+     "views": 115,
+     "reach": 107,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -485,7 +503,7 @@
     "likes": 16,
     "comments": 0,
     "insights": {
-     "views": 3544,
+     "views": 3547,
      "reach": 2726,
      "likes": 16,
      "comments": 0,
@@ -529,24 +547,6 @@
      "saved": 0,
      "total_interactions": 1
     }
-   },
-   {
-    "id": "18100037003411789",
-    "time": "2026-11-13T10:10:27+0000",
-    "type": "VIDEO",
-    "caption": "Scratchでちょっと遊んだだけの溶接工が、AIでアプリを作り始めた。  「次に何をすべきかわからない」42.0%（2",
-    "permalink": "https://www.instagram.com/reel/DfrYla5DpnH/",
-    "likes": 1,
-    "comments": 0,
-    "insights": {
-     "views": 54,
-     "reach": 49,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 1
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 24,
-       "end_time": "2026-12-19T08:00:00+0000"
+       "value": 29,
+       "end_time": "2026-12-20T08:00:00+0000"
       },
       {
-       "value": 27,
-       "end_time": "2026-12-20T08:00:00+0000"
+       "value": 59,
+       "end_time": "2026-12-21T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -602,18 +602,32 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797628416&until=1797714816",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797801218&until=1797887618"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797682280&until=1797768680",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797855082&until=1797941482"
    }
   },
   "posts": [
+   {
+    "id": "18182699437452165",
+    "time": "2026-12-21T10:13:52+0000",
+    "text": "中国は、古い造船所を壊して造り直す。  ・中国・山東省が、動いていない造船所3か所の設備を解体 ・約1,700億円（80",
+    "permalink": "https://www.threads.com/@onaricreations/post/DhNPM0qG_3q",
+    "insights": {
+     "views": 56,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "18113518865360634",
     "time": "2026-12-20T10:13:17+0000",
     "text": "クイズ。年末の建設現場、法令違反は何割？ A 2割　B 4割　C 5割超  答えは C。56.3%。  ・山口労働局が2",
     "permalink": "https://www.threads.com/@onaricreations/post/DhKqVl3G5fK",
     "insights": {
-     "views": 19,
+     "views": 20,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -935,7 +949,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14250,
+     "views": 14251,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -1012,25 +1026,11 @@
      "quotes": 0,
      "shares": 0
     }
-   },
-   {
-    "id": "18099676544396171",
-    "time": "2026-11-10T22:20:07+0000",
-    "text": "鳥取の食フェス、5万人の見込みで、来たのは約500人らしい。  出店者さん、他人事と思えん。 見込みと現実の差、俺も知っ",
-    "permalink": "https://www.threads.com/@onaricreations/post/Dfk9vDyn4sU",
-    "insights": {
-     "views": 326,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
    }
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-21T06:13+09:00",
+  "fetched_at": "2026-12-21T21:11+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 3,
@@ -1047,7 +1047,8 @@
     "2026-12-16": 4,
     "2026-12-17": 1,
     "2026-12-18": 202,
-    "2026-12-19": 223
+    "2026-12-19": 223,
+    "2026-12-20": 4
    },
    "page_total_media_view_unique": {
     "2026-12-12": 142,
@@ -1057,7 +1058,8 @@
     "2026-12-16": 3,
     "2026-12-17": 1,
     "2026-12-18": 195,
-    "2026-12-19": 209
+    "2026-12-19": 209,
+    "2026-12-20": 3
    },
    "page_post_engagements": {
     "2026-12-12": 1,
@@ -1067,7 +1069,8 @@
     "2026-12-16": 0,
     "2026-12-17": 0,
     "2026-12-18": 1,
-    "2026-12-19": 3
+    "2026-12-19": 3,
+    "2026-12-20": 0
    },
    "page_video_views": {
     "2026-12-12": 27,
@@ -1077,7 +1080,8 @@
     "2026-12-16": 0,
     "2026-12-17": 0,
     "2026-12-18": 16,
-    "2026-12-19": 41
+    "2026-12-19": 41,
+    "2026-12-20": 1
    },
    "page_follows": {
     "2026-12-12": 2,
@@ -1087,7 +1091,8 @@
     "2026-12-16": 2,
     "2026-12-17": 2,
     "2026-12-18": 2,
-    "2026-12-19": 3
+    "2026-12-19": 3,
+    "2026-12-20": 3
    },
    "page_daily_follows_unique": {
     "2026-12-12": 0,
@@ -1097,7 +1102,8 @@
     "2026-12-16": 0,
     "2026-12-17": 0,
     "2026-12-18": 0,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 0
    },
    "page_views_total": {
     "2026-12-12": 0,
@@ -1107,7 +1113,8 @@
     "2026-12-16": 0,
     "2026-12-17": 0,
     "2026-12-18": 0,
-    "2026-12-19": 0
+    "2026-12-19": 0,
+    "2026-12-20": 0
    }
   },
   "reels": [
@@ -2216,13 +2223,13 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 4455,
+     "post_video_avg_time_watched": 4214,
      "post_video_social_actions": {
       "SHARE": 1
      },
-     "post_video_view_time": 44556,
-     "blue_reels_play_count": 10,
-     "fb_reels_total_plays": 12,
+     "post_video_view_time": 46361,
+     "blue_reels_play_count": 11,
+     "fb_reels_total_plays": 13,
      "fb_reels_replay_count": 2,
      "post_video_retention_graph": {
       "0": 1,
@@ -2355,11 +2362,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 2875,
+     "post_video_avg_time_watched": 2024,
      "post_video_social_actions": {},
-     "post_video_view_time": 5751,
-     "blue_reels_play_count": 2,
-     "fb_reels_total_plays": 2,
+     "post_video_view_time": 6073,
+     "blue_reels_play_count": 3,
+     "fb_reels_total_plays": 3,
      "fb_reels_replay_count": 0,
      "post_video_retention_graph": {
       "0": 1,
@@ -2400,11 +2407,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 2886,
+     "post_video_avg_time_watched": 2879,
      "post_video_social_actions": {},
-     "post_video_view_time": 557172,
-     "blue_reels_play_count": 193,
-     "fb_reels_total_plays": 207,
+     "post_video_view_time": 558637,
+     "blue_reels_play_count": 194,
+     "fb_reels_total_plays": 208,
      "fb_reels_replay_count": 14,
      "post_video_retention_graph": {
       "0": 1,
