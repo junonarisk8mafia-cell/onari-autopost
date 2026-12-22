@@ -1,29 +1,47 @@
 {
- "fetched_at": "2026-12-22T06:12+09:00",
+ "fetched_at": "2026-12-22T21:11+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 18,
-   "media_count": 113,
+   "media_count": 114,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "17993328242878255",
+    "time": "2026-12-22T10:14:31+0000",
+    "type": "VIDEO",
+    "caption": "日本で造る船、値段が上がってる。  ・日本で造るばら積み船の値段が、秋からもう一段上がった（従来燃料の船） ・国は12月",
+    "permalink": "https://www.instagram.com/reel/DhP0DoBB45b/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 124,
+     "reach": 103,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18045838592884614",
     "time": "2026-12-21T10:13:44+0000",
     "type": "VIDEO",
     "caption": "手形で、150日待ち。  国（下請Gメン）が聞いた、下請けの声。 ・「手形払いで、150日サイト」（電機の下請け） ・「",
     "permalink": "https://www.instagram.com/reel/DhNPKIdCGS6/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 134,
-     "reach": 120,
-     "likes": 0,
+     "views": 188,
+     "reach": 169,
+     "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 0
+     "total_interactions": 1
     }
    },
    {
@@ -54,7 +72,7 @@
     "comments": 0,
     "insights": {
      "views": 116,
-     "reach": 108,
+     "reach": 109,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -71,7 +89,7 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 119,
+     "views": 120,
      "reach": 111,
      "likes": 0,
      "comments": 0,
@@ -125,8 +143,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 129,
-     "reach": 116,
+     "views": 131,
+     "reach": 117,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -503,8 +521,8 @@
     "likes": 16,
     "comments": 0,
     "insights": {
-     "views": 3547,
-     "reach": 2726,
+     "views": 3552,
+     "reach": 2730,
      "likes": 16,
      "comments": 0,
      "shares": 2,
@@ -529,24 +547,6 @@
      "saved": 0,
      "total_interactions": 1
     }
-   },
-   {
-    "id": "18013275567005942",
-    "time": "2026-11-14T10:08:53+0000",
-    "type": "VIDEO",
-    "caption": "子どもに「しんどそう」って言われる。  ・「1年後も物価は上がる」と答えた人は約9割で過去最高（日銀・6月の調査） ・家",
-    "permalink": "https://www.instagram.com/reel/Dft9MHQDfMt/",
-    "likes": 1,
-    "comments": 0,
-    "insights": {
-     "views": 125,
-     "reach": 116,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 1
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 29,
-       "end_time": "2026-12-20T08:00:00+0000"
+       "value": 87,
+       "end_time": "2026-12-21T08:00:00+0000"
       },
       {
-       "value": 86,
-       "end_time": "2026-12-21T08:00:00+0000"
+       "value": 17,
+       "end_time": "2026-12-22T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -577,7 +577,7 @@
      "title": "likes",
      "description": "The number of likes on your posts.",
      "total_value": {
-      "value": 0
+      "value": 2
      }
     },
     {
@@ -602,18 +602,32 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797714777&until=1797801177",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797887579&until=1797973979"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797768685&until=1797855085",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797941487&until=1798027887"
    }
   },
   "posts": [
+   {
+    "id": "18136728781684106",
+    "time": "2026-12-22T10:14:15+0000",
+    "text": "手形で、150日待ち。  国（下請Gメン）が聞いた、下請けの声。 ・「手形払いで、150日サイト」（電機の下請け） ・「",
+    "permalink": "https://www.threads.com/@onaricreations/post/DhP0DXCoE7h",
+    "insights": {
+     "views": 15,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "18182699437452165",
     "time": "2026-12-21T10:13:52+0000",
     "text": "中国は、古い造船所を壊して造り直す。  ・中国・山東省が、動いていない造船所3か所の設備を解体 ・約1,700億円（80",
     "permalink": "https://www.threads.com/@onaricreations/post/DhNPM0qG_3q",
     "insights": {
-     "views": 74,
+     "views": 77,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -1012,25 +1026,11 @@
      "quotes": 0,
      "shares": 0
     }
-   },
-   {
-    "id": "18070807262781701",
-    "time": "2026-11-11T12:31:50+0000",
-    "text": "20万で殴っても、6万しか効かない。  毎月の返済20万のうち、14万は利息と延滞金に吸われる。 借金のHPは、ほとんど",
-    "permalink": "https://www.threads.com/@onaricreations/post/DfmfGLumLTh",
-    "insights": {
-     "views": 129,
-     "likes": 1,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
    }
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-22T06:13+09:00",
+  "fetched_at": "2026-12-22T21:11+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 3,
@@ -1047,7 +1047,8 @@
     "2026-12-17": 1,
     "2026-12-18": 202,
     "2026-12-19": 223,
-    "2026-12-20": 4
+    "2026-12-20": 4,
+    "2026-12-21": 209
    },
    "page_total_media_view_unique": {
     "2026-12-13": 4,
@@ -1057,7 +1058,8 @@
     "2026-12-17": 1,
     "2026-12-18": 195,
     "2026-12-19": 209,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-21": 195
    },
    "page_post_engagements": {
     "2026-12-13": 1,
@@ -1067,7 +1069,8 @@
     "2026-12-17": 0,
     "2026-12-18": 1,
     "2026-12-19": 3,
-    "2026-12-20": 0
+    "2026-12-20": 0,
+    "2026-12-21": 0
    },
    "page_video_views": {
     "2026-12-13": 1,
@@ -1077,7 +1080,8 @@
     "2026-12-17": 0,
     "2026-12-18": 16,
     "2026-12-19": 41,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-21": 52
    },
    "page_follows": {
     "2026-12-13": 2,
@@ -1087,7 +1091,8 @@
     "2026-12-17": 2,
     "2026-12-18": 2,
     "2026-12-19": 3,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-21": 3
    },
    "page_daily_follows_unique": {
     "2026-12-13": 0,
@@ -1097,7 +1102,8 @@
     "2026-12-17": 0,
     "2026-12-18": 0,
     "2026-12-19": 1,
-    "2026-12-20": 0
+    "2026-12-20": 0,
+    "2026-12-21": 0
    },
    "page_views_total": {
     "2026-12-13": 6,
@@ -1107,7 +1113,8 @@
     "2026-12-17": 0,
     "2026-12-18": 0,
     "2026-12-19": 0,
-    "2026-12-20": 0
+    "2026-12-20": 0,
+    "2026-12-21": 0
    }
   },
   "reels": [
