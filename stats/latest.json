@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T21:11+09:00",
+ "fetched_at": "2026-12-23T06:14+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -17,8 +17,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 124,
-     "reach": 103,
+     "views": 189,
+     "reach": 165,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -521,8 +521,8 @@
     "likes": 16,
     "comments": 0,
     "insights": {
-     "views": 3552,
-     "reach": 2730,
+     "views": 3558,
+     "reach": 2734,
      "likes": 16,
      "comments": 0,
      "shares": 2,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-21T08:00:00+0000"
       },
       {
-       "value": 17,
+       "value": 24,
        "end_time": "2026-12-22T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797768685&until=1797855085",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797941487&until=1798027887"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797801285&until=1797887685",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797974087&until=1798060487"
    }
   },
   "posts": [
@@ -613,7 +613,7 @@
     "text": "手形で、150日待ち。  国（下請Gメン）が聞いた、下請けの声。 ・「手形払いで、150日サイト」（電機の下請け） ・「",
     "permalink": "https://www.threads.com/@onaricreations/post/DhP0DXCoE7h",
     "insights": {
-     "views": 15,
+     "views": 18,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -627,7 +627,7 @@
     "text": "中国は、古い造船所を壊して造り直す。  ・中国・山東省が、動いていない造船所3か所の設備を解体 ・約1,700億円（80",
     "permalink": "https://www.threads.com/@onaricreations/post/DhNPM0qG_3q",
     "insights": {
-     "views": 77,
+     "views": 78,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-22T21:11+09:00",
+  "fetched_at": "2026-12-23T06:14+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 3,
@@ -1040,7 +1040,6 @@
   },
   "page_insights": {
    "page_media_view": {
-    "2026-12-13": 8,
     "2026-12-14": 20,
     "2026-12-15": 8,
     "2026-12-16": 4,
@@ -1051,7 +1050,6 @@
     "2026-12-21": 209
    },
    "page_total_media_view_unique": {
-    "2026-12-13": 4,
     "2026-12-14": 5,
     "2026-12-15": 5,
     "2026-12-16": 3,
@@ -1062,7 +1060,6 @@
     "2026-12-21": 195
    },
    "page_post_engagements": {
-    "2026-12-13": 1,
     "2026-12-14": 7,
     "2026-12-15": 1,
     "2026-12-16": 0,
@@ -1073,7 +1070,6 @@
     "2026-12-21": 0
    },
    "page_video_views": {
-    "2026-12-13": 1,
     "2026-12-14": 1,
     "2026-12-15": 4,
     "2026-12-16": 0,
@@ -1084,7 +1080,6 @@
     "2026-12-21": 52
    },
    "page_follows": {
-    "2026-12-13": 2,
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 2,
@@ -1095,7 +1090,6 @@
     "2026-12-21": 3
    },
    "page_daily_follows_unique": {
-    "2026-12-13": 0,
     "2026-12-14": 0,
     "2026-12-15": 0,
     "2026-12-16": 0,
@@ -1106,7 +1100,6 @@
     "2026-12-21": 0
    },
    "page_views_total": {
-    "2026-12-13": 6,
     "2026-12-14": 9,
     "2026-12-15": 0,
     "2026-12-16": 0,
@@ -2223,13 +2216,13 @@
      "post_video_likes_by_reaction_type": {
       "REACTION_LIKE": 2
      },
-     "post_video_avg_time_watched": 4214,
+     "post_video_avg_time_watched": 3867,
      "post_video_social_actions": {
       "SHARE": 1
      },
-     "post_video_view_time": 46361,
-     "blue_reels_play_count": 11,
-     "fb_reels_total_plays": 13,
+     "post_video_view_time": 46408,
+     "blue_reels_play_count": 12,
+     "fb_reels_total_plays": 14,
      "fb_reels_replay_count": 2,
      "post_video_retention_graph": {
       "0": 1,
