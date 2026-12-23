@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T21:11+09:00",
+ "fetched_at": "2026-12-24T06:12+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -17,8 +17,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 5,
-     "reach": 4,
+     "views": 17,
+     "reach": 13,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -35,8 +35,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 261,
-     "reach": 227,
+     "views": 262,
+     "reach": 229,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-22T08:00:00+0000"
       },
       {
-       "value": 16,
+       "value": 30,
        "end_time": "2026-12-23T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797855081&until=1797941481",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798027883&until=1798114283"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797887558&until=1797973958",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798060360&until=1798146760"
    }
   },
   "posts": [
@@ -613,7 +613,7 @@
     "text": "日本で造る船、値段が上がってる。  ・日本で造るばら積み船の値段が、秋からもう一段上がった（従来燃料の船） ・国は12月",
     "permalink": "https://www.threads.com/@onaricreations/post/DhSY3YiFaLw",
     "insights": {
-     "views": 16,
+     "views": 19,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -977,7 +977,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14253,
+     "views": 14256,
      "likes": 55,
      "replies": 16,
      "reposts": 0,
@@ -991,7 +991,7 @@
     "text": "日曜。今週もなんとか終わった。  6日働いて、腰にきてる。  日曜の回復法、ひとつだけ教えて。",
     "permalink": "https://www.threads.com/@onaricreations/post/Dfwh-t0lmMW",
     "insights": {
-     "views": 202,
+     "views": 203,
      "likes": 1,
      "replies": 2,
      "reposts": 0,
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-23T21:11+09:00",
+  "fetched_at": "2026-12-24T06:12+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 3,
@@ -1040,7 +1040,6 @@
   },
   "page_insights": {
    "page_media_view": {
-    "2026-12-14": 20,
     "2026-12-15": 8,
     "2026-12-16": 4,
     "2026-12-17": 1,
@@ -1051,7 +1050,6 @@
     "2026-12-22": 1
    },
    "page_total_media_view_unique": {
-    "2026-12-14": 5,
     "2026-12-15": 5,
     "2026-12-16": 3,
     "2026-12-17": 1,
@@ -1062,7 +1060,6 @@
     "2026-12-22": 1
    },
    "page_post_engagements": {
-    "2026-12-14": 7,
     "2026-12-15": 1,
     "2026-12-16": 0,
     "2026-12-17": 0,
@@ -1073,7 +1070,6 @@
     "2026-12-22": 0
    },
    "page_video_views": {
-    "2026-12-14": 1,
     "2026-12-15": 4,
     "2026-12-16": 0,
     "2026-12-17": 0,
@@ -1084,7 +1080,6 @@
     "2026-12-22": 0
    },
    "page_follows": {
-    "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 2,
     "2026-12-17": 2,
@@ -1095,7 +1090,6 @@
     "2026-12-22": 3
    },
    "page_daily_follows_unique": {
-    "2026-12-14": 0,
     "2026-12-15": 0,
     "2026-12-16": 0,
     "2026-12-17": 0,
@@ -1106,7 +1100,6 @@
     "2026-12-22": 0
    },
    "page_views_total": {
-    "2026-12-14": 9,
     "2026-12-15": 0,
     "2026-12-16": 0,
     "2026-12-17": 0,
