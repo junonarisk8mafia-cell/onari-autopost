@@ -51,6 +51,8 @@ def main():
     ids = {}
     posted = json.loads((ROOT / "video/posted_facebook.json").read_text(encoding="utf-8"))
     for day, v in posted.items():
+        if "video_id" not in v:  # 画像の投稿（photo_id）はリールの集計に入れない
+            continue
         ids[v["video_id"]] = {"date": day, "file": v.get("file")}
     reels = get(f"{page}/video_reels", pt, fields="id,description,created_time,length,permalink_url", limit=50)
     for v in reels.get("data", []) if isinstance(reels, dict) else []:

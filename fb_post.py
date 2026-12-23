@@ -1,5 +1,5 @@
 """
-Facebook ページにリールを投稿する係。
+Facebook ページにリールを投稿する係（file が .png / .jpg なら画像の投稿にする）。
 
 video/schedule.json の今日（日本時間）の分を、Facebook ページのリールとして出す。
 必要な鍵（GitHub の Secrets）:
@@ -79,12 +79,25 @@ def main():
     desc = p.get("fb_description") or p.get("description", "")
     if not video.exists():
         fail(f"動画がない: {video}")
+    is_photo = video.suffix.lower() in (".png", ".jpg", ".jpeg")
     if os.environ.get("DRY_RUN") == "1":
-        print(f"🧪 [DRY RUN] {day} Facebook リール: {video.name} ({video.stat().st_size//1024} KB)\n{desc}"); return
+        print(f"🧪 [DRY RUN] {day} Facebook {'画像' if is_photo else 'リール'}: {video.name} ({video.stat().st_size//1024} KB)\n{desc}"); return
     page, token = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
     if not page or not token:
         print("ℹ️ FB_PAGE_ID / FB_PAGE_TOKEN がまだ登録されていないので何もしない"); return
     token, _ = page_token(page, token)
+
+    if is_photo:
+        # 画像の投稿（2026-12-23 追加。固定する自己紹介の画像など）。固定（ピン留め）は手で
+        with video.open("rb") as f:
+            r = requests.post(f"{GRAPH}/{page}/photos", timeout=120, files={"source": (video.name, f)},
+                              data={"access_token": token, "message": desc, "published": "true"})
+        j = r.json() if r.headers.get("content-type", "").startswith(("application/json", "text/javascript")) else {}
+        if r.status_code != 200 or not j.get("id"): fail(f"画像の投稿に失敗 {r.status_code} {r.text}")
+        posted[day] = {"photo_id": j["id"], "post_id": j.get("post_id"), "file": p["file"]}
+        POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"✅ Facebook に画像を投稿: post_id={j.get('post_id')}")
+        return
 
     r = requests.post(f"{GRAPH}/{page}/video_reels", json={"upload_phase": "start", "access_token": token}, timeout=60)
     if r.status_code != 200: fail(f"開始に失敗 {r.status_code} {r.text}")
