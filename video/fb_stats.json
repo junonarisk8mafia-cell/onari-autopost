@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T21:11+09:00",
+  "fetched_at": "2026-12-25T06:13+09:00",
   "page": {
     "name": "Debt Welder Japan - Onari Creations",
     "followers_count": 3,
@@ -9,7 +9,6 @@
   },
   "page_insights": {
     "page_media_view": {
-      "2026-12-15": 8,
       "2026-12-16": 4,
       "2026-12-17": 1,
       "2026-12-18": 202,
@@ -20,7 +19,6 @@
       "2026-12-23": 1
     },
     "page_total_media_view_unique": {
-      "2026-12-15": 5,
       "2026-12-16": 3,
       "2026-12-17": 1,
       "2026-12-18": 195,
@@ -31,7 +29,6 @@
       "2026-12-23": 1
     },
     "page_post_engagements": {
-      "2026-12-15": 1,
       "2026-12-16": 0,
       "2026-12-17": 0,
       "2026-12-18": 1,
@@ -42,7 +39,6 @@
       "2026-12-23": 0
     },
     "page_video_views": {
-      "2026-12-15": 4,
       "2026-12-16": 0,
       "2026-12-17": 0,
       "2026-12-18": 16,
@@ -53,7 +49,6 @@
       "2026-12-23": 0
     },
     "page_follows": {
-      "2026-12-15": 2,
       "2026-12-16": 2,
       "2026-12-17": 2,
       "2026-12-18": 2,
@@ -64,7 +59,6 @@
       "2026-12-23": 3
     },
     "page_daily_follows_unique": {
-      "2026-12-15": 0,
       "2026-12-16": 0,
       "2026-12-17": 0,
       "2026-12-18": 0,
@@ -75,7 +69,6 @@
       "2026-12-23": 0
     },
     "page_views_total": {
-      "2026-12-15": 0,
       "2026-12-16": 0,
       "2026-12-17": 0,
       "2026-12-18": 0,
@@ -95,10 +88,18 @@
       "description": "本屋にはAIの本が山ほどあった。\nClaude、ChatGPT、Gemini…\n\nでも「溶接×AI」の本は、1冊もなかった。\n\nだから、自分で作る。\n外国人の仲間が溶接や玉掛けを楽しく覚えられるアプリ「FORGE」シリーズ。\n\n現場の知識は",
       "likes": 0,
       "comments": 0,
-      "insights": {},
-      "errors": {
-        "insights": "Page Insights is temporarily rate limited. Please try again later."
-      }
+      "insights": {
+        "post_video_likes_by_reaction_type": {},
+        "post_video_avg_time_watched": 2230,
+        "post_video_social_actions": {},
+        "post_video_view_time": 17847,
+        "blue_reels_play_count": 8,
+        "fb_reels_total_plays": 13,
+        "fb_reels_replay_count": 5,
+        "post_video_retention_graph": {},
+        "post_video_followers": 0
+      },
+      "errors": {}
     },
     {
       "id": "1763962504715548",
@@ -112,11 +113,11 @@
       "comments": 0,
       "insights": {
         "post_video_likes_by_reaction_type": {},
-        "post_video_avg_time_watched": 3220,
+        "post_video_avg_time_watched": 2711,
         "post_video_social_actions": {},
-        "post_video_view_time": 16103,
-        "blue_reels_play_count": 5,
-        "fb_reels_total_plays": 8,
+        "post_video_view_time": 16266,
+        "blue_reels_play_count": 6,
+        "fb_reels_total_plays": 9,
         "fb_reels_replay_count": 3,
         "post_video_retention_graph": {
           "0": 1,
@@ -161,12 +162,12 @@
       "comments": 0,
       "insights": {
         "post_video_likes_by_reaction_type": {},
-        "post_video_avg_time_watched": 6469,
+        "post_video_avg_time_watched": 5415,
         "post_video_social_actions": {},
-        "post_video_view_time": 19407,
-        "blue_reels_play_count": 3,
-        "fb_reels_total_plays": 3,
-        "fb_reels_replay_count": 0,
+        "post_video_view_time": 21663,
+        "blue_reels_play_count": 4,
+        "fb_reels_total_plays": 5,
+        "fb_reels_replay_count": 1,
         "post_video_retention_graph": {
           "0": 1,
           "1": 1,
@@ -1089,11 +1090,11 @@
       "comments": 0,
       "insights": {
         "post_video_likes_by_reaction_type": {},
-        "post_video_avg_time_watched": 2478,
+        "post_video_avg_time_watched": 2443,
         "post_video_social_actions": {},
-        "post_video_view_time": 19829,
-        "blue_reels_play_count": 8,
-        "fb_reels_total_plays": 8,
+        "post_video_view_time": 21990,
+        "blue_reels_play_count": 9,
+        "fb_reels_total_plays": 9,
         "fb_reels_replay_count": 0,
         "post_video_retention_graph": {
           "0": 1,
@@ -1323,11 +1324,11 @@
       "comments": 0,
       "insights": {
         "post_video_likes_by_reaction_type": {},
-        "post_video_avg_time_watched": 2024,
+        "post_video_avg_time_watched": 1788,
         "post_video_social_actions": {},
-        "post_video_view_time": 6073,
-        "blue_reels_play_count": 3,
-        "fb_reels_total_plays": 3,
+        "post_video_view_time": 7155,
+        "blue_reels_play_count": 4,
+        "fb_reels_total_plays": 4,
         "fb_reels_replay_count": 0,
         "post_video_retention_graph": {
           "0": 1,
