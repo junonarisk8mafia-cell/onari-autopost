@@ -1,13 +1,31 @@
 {
- "fetched_at": "2026-12-24T06:12+09:00",
+ "fetched_at": "2026-12-24T21:11+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 18,
-   "media_count": 115,
+   "media_count": 116,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "17925395664537905",
+    "time": "2026-12-24T10:14:13+0000",
+    "type": "VIDEO",
+    "caption": "仕事はある。人がいない。  ・新来島どっくの社長が、日本海事新聞のインタビューで「グループの受注残は約90隻、約3年分。",
+    "permalink": "https://www.instagram.com/reel/DhU9mjYNYTe/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 49,
+     "reach": 34,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18084984524395570",
     "time": "2026-12-23T10:15:23+0000",
@@ -17,8 +35,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 17,
-     "reach": 13,
+     "views": 27,
+     "reach": 24,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -35,8 +53,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 262,
-     "reach": 229,
+     "views": 263,
+     "reach": 230,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -53,8 +71,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 188,
-     "reach": 169,
+     "views": 189,
+     "reach": 170,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -71,8 +89,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 115,
-     "reach": 107,
+     "views": 116,
+     "reach": 108,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -529,508 +547,18 @@
      "saved": 0,
      "total_interactions": 2
     }
-   },
-   {
-    "id": "18022120130945979",
-    "time": "2026-11-16T10:09:06+0000",
-    "type": "VIDEO",
-    "caption": "造船所が、また撤退していく。  ・日本の造船の世界シェアは約13%。かつては世界1位だった ・造船で働く人は、2016年",
-    "permalink": "https://www.instagram.com/reel/DfzGzUlmSS6/",
-    "likes": 16,
-    "comments": 0,
-    "insights": {
-     "views": 3560,
-     "reach": 2741,
-     "likes": 16,
-     "comments": 0,
-     "shares": 2,
-     "saved": 2,
-     "total_interactions": 21
-    }
    }
   ]
  },
  "threads": {
   "account": {
-   "data": [
-    {
-     "id": "17841416095292156/insights/views/day",
-     "name": "views",
-     "period": "day",
-     "values": [
-      {
-       "value": 27,
-       "end_time": "2026-12-22T08:00:00+0000"
-      },
-      {
-       "value": 30,
-       "end_time": "2026-12-23T08:00:00+0000"
-      }
-     ],
-     "title": "views",
-     "description": "The number of times your profile was viewed."
-    },
-    {
-     "id": "17841416095292156/insights/likes/day",
-     "name": "likes",
-     "period": "day",
-     "title": "likes",
-     "description": "The number of likes on your posts.",
-     "total_value": {
-      "value": 0
-     }
-    },
-    {
-     "id": "17841416095292156/insights/replies/day",
-     "name": "replies",
-     "period": "day",
-     "title": "replies",
-     "description": "The number of replies on your posts.",
-     "total_value": {
-      "value": 0
-     }
-    },
-    {
-     "id": "17841416095292156/insights/followers_count/day",
-     "name": "followers_count",
-     "period": "day",
-     "title": "followers_count",
-     "description": "This is your total number of followers on Threads.",
-     "total_value": {
-      "value": 17
-     }
-    }
-   ],
-   "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1797887558&until=1797973958",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlp3d2VkOXZAETS1fODlrd25jbDU1VVhTSWhDVzd1R0FyNnBZAMFNBdjFmR3pGRnBqUTg1NS1LbGxQS0FRcUlOZAHIzX1BLTWZAkYW1iZA2RmTllrZA2cxNEltdGs5bTRsT2RremNDTE9xYWVDMjlrMndZAaTRxa21NZADRJRklCQ2x4eV90dDNleFkZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798060360&until=1798146760"
-   }
+   "_error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 23:17:55 PST. The current time is Thursday, 24-Dec-26 04:11:22 PST."
   },
-  "posts": [
-   {
-    "id": "17964152292014329",
-    "time": "2026-12-23T10:14:25+0000",
-    "text": "日本で造る船、値段が上がってる。  ・日本で造るばら積み船の値段が、秋からもう一段上がった（従来燃料の船） ・国は12月",
-    "permalink": "https://www.threads.com/@onaricreations/post/DhSY3YiFaLw",
-    "insights": {
-     "views": 19,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18136728781684106",
-    "time": "2026-12-22T10:14:15+0000",
-    "text": "手形で、150日待ち。  国（下請Gメン）が聞いた、下請けの声。 ・「手形払いで、150日サイト」（電機の下請け） ・「",
-    "permalink": "https://www.threads.com/@onaricreations/post/DhP0DXCoE7h",
-    "insights": {
-     "views": 18,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18182699437452165",
-    "time": "2026-12-21T10:13:52+0000",
-    "text": "中国は、古い造船所を壊して造り直す。  ・中国・山東省が、動いていない造船所3か所の設備を解体 ・約1,700億円（80",
-    "permalink": "https://www.threads.com/@onaricreations/post/DhNPM0qG_3q",
-    "insights": {
-     "views": 78,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18113518865360634",
-    "time": "2026-12-20T10:13:17+0000",
-    "text": "クイズ。年末の建設現場、法令違反は何割？ A 2割　B 4割　C 5割超  答えは C。56.3%。  ・山口労働局が2",
-    "permalink": "https://www.threads.com/@onaricreations/post/DhKqVl3G5fK",
-    "insights": {
-     "views": 21,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18119387276608280",
-    "time": "2026-12-19T10:13:17+0000",
-    "text": "「上から払われてないから」 それ、払わん理由にならん。  国の相談窓口（フリーランス・トラブル110番）に来た実例。 ・",
-    "permalink": "https://www.threads.com/@onaricreations/post/DhIFjmqFq-9",
-    "insights": {
-     "views": 16,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18129205165721991",
-    "time": "2026-12-18T10:13:15+0000",
-    "text": "外国人の仲間の制度が、変わる。  ・2027年4月から、今の「技能実習」に代わって「育成就労」が始まる ・目的は「人を育",
-    "permalink": "https://www.threads.com/@onaricreations/post/DhFgwjXoM4O",
-    "insights": {
-     "views": 12,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18125128042989959",
-    "time": "2026-12-17T10:13:10+0000",
-    "text": "作業着が高い。 最近は、道具まで上がってきた。  ・溶接材料（神戸製鋼）2026年10月納入分から5〜7%値上げ。202",
-    "permalink": "https://www.threads.com/@onaricreations/post/DhC79FIHIMK",
-    "insights": {
-     "views": 65,
-     "likes": 0,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "17917031004489197",
-    "time": "2026-12-07T10:10:32+0000",
-    "text": "もしもの時のために、録音アプリ KIROKU（記録）を作った。 録音は自分の端末に残る。日付・相手・メモで日誌にできる。",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgpLtE4nB64",
-    "insights": {
-     "views": 23,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18256249978309773",
-    "time": "2026-12-06T10:08:53+0000",
-    "text": "日曜。今週はお金と労災の話をしてきた。 ケガして泣き寝入りした俺が、知ったことを置いていく。  今週の話、役に立った？ ",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgmmucWFcbZ",
-    "insights": {
-     "views": 46,
-     "likes": 1,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18030567890928583",
-    "time": "2026-12-05T10:09:11+0000",
-    "text": "仕事のケガで「健康保険で行って」と言われたら、労災かくしの可能性がある。 労災かくしは犯罪。相談は匿名でもできる。  黙",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgkB9XbFds2",
-    "insights": {
-     "views": 99,
-     "likes": 2,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18226407418352998",
-    "time": "2026-12-04T10:09:28+0000",
-    "text": "今日から第64回技能五輪全国大会（愛知）。 12月4日〜7日、42職種991人が出場予定。 電気溶接も構造物鉄工もある。",
-    "permalink": "https://www.threads.com/@onaricreations/post/DghdMq0lptZ",
-    "insights": {
-     "views": 158,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18116098067150862",
-    "time": "2026-12-03T10:09:51+0000",
-    "text": "「自業自得」と言われても、労災は基本的に出る。 例外は「故意」と「重大な過失」で、範囲はせまい。 出すか決めるのは会社じ",
-    "permalink": "https://www.threads.com/@onaricreations/post/Dge4cojoKig",
-    "insights": {
-     "views": 101,
-     "likes": 1,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "17996730285025463",
-    "time": "2026-12-02T10:09:42+0000",
-    "text": "ケガした日、最初に言われたのは「大丈夫か」だけ。 そのあと「なぜそんな仕事をしたのか」「自業自得」「お金は出せない」。 ",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgcTnybG1Q_",
-    "insights": {
-     "views": 39,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18179434405454534",
-    "time": "2026-12-01T10:10:42+0000",
-    "text": "今日12月1日から、所得税の控除が変わる。  基礎控除が最大104万円に（合計所得489万円以下）。 給与所得控除の最低",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgZu9BLoPCM",
-    "insights": {
-     "views": 487,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18147622777519765",
-    "time": "2026-11-29T10:09:31+0000",
-    "text": "日曜。今週もなんとか終わった。  インスタとアプリ、手を広げすぎてた。 だから、やることを絞った。  来週も、溶接とアプ",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgUlOq_oHpd",
-    "insights": {
-     "views": 29,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18111129911569364",
-    "time": "2026-11-28T10:09:06+0000",
-    "text": "税務署に行ってきた。 屋号は「Onari Creations」。  昼は造船所で溶接。 夜はAIを相棒に、アプリを作って",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgSAYtXFmqV",
-    "insights": {
-     "views": 143,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18207649069378446",
-    "time": "2026-11-27T10:09:46+0000",
-    "text": "本屋のビジネス書ランキングを見てきた。 上位10冊のうち、AIの本が2冊。 溶接の本は、0冊。  AIで株、AIで仕事。",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgPbqxDlCXU",
-    "insights": {
-     "views": 53,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18041383175903075",
-    "time": "2026-11-26T10:09:46+0000",
-    "text": "リフォーム会社の倒産が、今年1〜9月で96件。過去最多。 資材は高い、値引きは求められる。  仕事は続くって言われてる。",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgM237PFl6a",
-    "insights": {
-     "views": 601,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "17969137100980355",
-    "time": "2026-11-25T10:09:34+0000",
-    "text": "SOSを出さずに、突然辞める「びっくり退職」が増えてるらしい。 辞めた人の54%は、本当の理由を会社に言わなかった。  ",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgKSDjlkQnz",
-    "insights": {
-     "views": 74,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18127184914705095",
-    "time": "2026-11-24T10:10:53+0000",
-    "text": "勤労感謝の日、作業着で行けばラーメン70円の店があったらしい。 毎年10円ずつ下げて、2032年には10円を目指すとか。",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgHtaIsHNy0",
-    "insights": {
-     "views": 144,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18022726961956377",
-    "time": "2026-11-22T10:11:37+0000",
-    "text": "今、俺が払ってるサブスクは、AIだけ。  その分、AIを相棒にして、溶接の仕事終わりにアプリを作ってる。 溶接の知識をク",
-    "permalink": "https://www.threads.com/@onaricreations/post/DgCj6XxFsTX",
-    "insights": {
-     "views": 90,
-     "likes": 1,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "17920082403518998",
-    "time": "2026-11-21T10:08:42+0000",
-    "text": "スペースXが、宇宙船を巨大なクレーンの腕で空中キャッチしたらしい。  それで思い出した。 イーロン・マスクが去年、ジョー",
-    "permalink": "https://www.threads.com/@onaricreations/post/Df_-xqyoalB",
-    "insights": {
-     "views": 86,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "17950230285349253",
-    "time": "2026-11-20T10:08:36+0000",
-    "text": "正直、家はほしい。 でも買うと、あとあと面倒やから考えてる。  子育て世帯が中古の家を買う時、フラット35の金利が優遇さ",
-    "permalink": "https://www.threads.com/@onaricreations/post/Df9Z-CGFjU1",
-    "insights": {
-     "views": 184,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "17977526106160318",
-    "time": "2026-11-19T10:08:42+0000",
-    "text": "造船所で一番すごいと思うのは、クレーンの運転士。  ブロックを反転する時や、壁で見えへん所は、 玉掛けの指示だけを頼りに",
-    "permalink": "https://www.threads.com/@onaricreations/post/Df61MRMEQP3",
-    "insights": {
-     "views": 265,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18083536949379462",
-    "time": "2026-11-18T10:08:31+0000",
-    "text": "俺の現場は、30〜40代が多い。  せやから「現場に40〜50代がいない」って話が回ってきて、ちょっと驚いた。 このまま",
-    "permalink": "https://www.threads.com/@onaricreations/post/Df4QXwYIJnp",
-    "insights": {
-     "views": 365,
-     "likes": 0,
-     "replies": 1,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "17945047464381875",
-    "time": "2026-11-17T10:09:07+0000",
-    "text": "冬のボーナス、6年連続で増えるらしい。  フリーランスの俺には、ボーナスは無い。  ボーナスある人は、何に使う？ ない人",
-    "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
-    "insights": {
-     "views": 7341,
-     "likes": 36,
-     "replies": 15,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18102252059415938",
-    "time": "2026-11-16T10:08:46+0000",
-    "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
-    "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
-    "insights": {
-     "views": 14256,
-     "likes": 55,
-     "replies": 16,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18150700525634608",
-    "time": "2026-11-15T10:08:28+0000",
-    "text": "日曜。今週もなんとか終わった。  6日働いて、腰にきてる。  日曜の回復法、ひとつだけ教えて。",
-    "permalink": "https://www.threads.com/@onaricreations/post/Dfwh-t0lmMW",
-    "insights": {
-     "views": 203,
-     "likes": 1,
-     "replies": 2,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18079702868761897",
-    "time": "2026-11-14T10:08:24+0000",
-    "text": "しんどい時でも、聞かれたら「大丈夫っす」。  アメリカの調査で、10人に7人が 職場で「大丈夫なフリ」をしてるらしい。 ",
-    "permalink": "https://www.threads.com/@onaricreations/post/Dft9LuJmz-x",
-    "insights": {
-     "views": 385,
-     "likes": 5,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18029135657917032",
-    "time": "2026-11-12T22:48:01+0000",
-    "text": "AIの王様みたいな会社、NVIDIAのトップが急に辞めた。 株価も急落してるらしい。  報道では、中国のスパイと疑われる",
-    "permalink": "https://www.threads.com/@onaricreations/post/DfqKgTZmAV0",
-    "insights": {
-     "views": 253,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   }
-  ]
+  "posts_error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 23:17:55 PST. The current time is Thursday, 24-Dec-26 04:11:23 PST.",
+  "posts": []
  },
  "facebook": {
-  "fetched_at": "2026-12-24T06:12+09:00",
+  "fetched_at": "2026-12-24T21:11+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 3,
@@ -1047,7 +575,8 @@
     "2026-12-19": 223,
     "2026-12-20": 4,
     "2026-12-21": 209,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 1
    },
    "page_total_media_view_unique": {
     "2026-12-15": 5,
@@ -1057,7 +586,8 @@
     "2026-12-19": 209,
     "2026-12-20": 3,
     "2026-12-21": 195,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 1
    },
    "page_post_engagements": {
     "2026-12-15": 1,
@@ -1067,7 +597,8 @@
     "2026-12-19": 3,
     "2026-12-20": 0,
     "2026-12-21": 0,
-    "2026-12-22": 0
+    "2026-12-22": 0,
+    "2026-12-23": 0
    },
    "page_video_views": {
     "2026-12-15": 4,
@@ -1077,7 +608,8 @@
     "2026-12-19": 41,
     "2026-12-20": 1,
     "2026-12-21": 52,
-    "2026-12-22": 0
+    "2026-12-22": 0,
+    "2026-12-23": 0
    },
    "page_follows": {
     "2026-12-15": 2,
@@ -1087,7 +619,8 @@
     "2026-12-19": 3,
     "2026-12-20": 3,
     "2026-12-21": 3,
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-23": 3
    },
    "page_daily_follows_unique": {
     "2026-12-15": 0,
@@ -1097,7 +630,8 @@
     "2026-12-19": 1,
     "2026-12-20": 0,
     "2026-12-21": 0,
-    "2026-12-22": 0
+    "2026-12-22": 0,
+    "2026-12-23": 0
    },
    "page_views_total": {
     "2026-12-15": 0,
@@ -1107,7 +641,8 @@
     "2026-12-19": 0,
     "2026-12-20": 0,
     "2026-12-21": 0,
-    "2026-12-22": 0
+    "2026-12-22": 0,
+    "2026-12-23": 0
    }
   },
   "reels": [
@@ -1119,18 +654,10 @@
     "description": "本屋にはAIの本が山ほどあった。\nClaude、ChatGPT、Gemini…\n\nでも「溶接×AI」の本は、1冊もなかった。\n\nだから、自分で作る。\n外国人の仲間が溶接や玉掛けを楽しく覚えられるアプリ「FORGE」シリーズ。\n\n現場の知識は",
     "likes": 0,
     "comments": 0,
-    "insights": {
-     "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 2230,
-     "post_video_social_actions": {},
-     "post_video_view_time": 17847,
-     "blue_reels_play_count": 8,
-     "fb_reels_total_plays": 13,
-     "fb_reels_replay_count": 5,
-     "post_video_retention_graph": {},
-     "post_video_followers": 0
-    },
-    "errors": {}
+    "insights": {},
+    "errors": {
+     "insights": "Page Insights is temporarily rate limited. Please try again later."
+    }
    },
    {
     "id": "1763962504715548",
