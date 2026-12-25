@@ -1,0 +1,57 @@
+name: Threads Token Refresh
+
+# Threads のトークン（THREADS_TOKEN）は60日で切れる。週1回延長して、切れないようにする。
+# （12/24 に期限切れで Threads だけ止まったので、その再発防止。Instagram の延長と同じ仕組み）
+# 必要な鍵:
+#   THREADS_TOKEN     : Threads のトークン（今使っているもの）
+#   GH_SECRETS_TOKEN  : GitHub の個人トークン（このリポジトリの Secrets を Read and write できるもの）
+# 延長できるのは「発行から24時間以上たっていて、まだ切れていない」トークンだけ。
+#   - 発行したばかり（24時間以内）で延長できないときは、鍵がまだ使えれば失敗にしない（翌週延長される）
+#   - 鍵そのものが切れていたら失敗にする → GitHub からメールが届くので、手で発行し直す
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 毎週水曜 日本時間 12:41（cron は UTC 表記）。投稿（18時以降）とぶつからない時間
+    - cron: "41 3 * * 3"
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh THREADS_TOKEN
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${THREADS_TOKEN}" ]; then
+            echo "❌ THREADS_TOKEN が未登録"; exit 1
+          fi
+          if [ -z "${GH_TOKEN}" ]; then
+            echo "❌ GH_SECRETS_TOKEN が未登録。Secrets に追加して"; exit 1
+          fi
+          res=$(curl -sS -G "https://graph.threads.net/refresh_access_token" \
+            --data-urlencode "grant_type=th_refresh_token" \
+            --data-urlencode "access_token=${THREADS_TOKEN}")
+          new=$(echo "$res" | jq -r '.access_token // empty')
+          if [ -z "$new" ]; then
+            echo "⚠️ 延長できなかった: $(echo "$res" | jq -c '.error.message // .error // .')"
+            # 鍵がまだ使えるか確かめる（発行から24時間以内だと延長できないため）
+            me=$(curl -sS -G "https://graph.threads.net/v1.0/me" \
+              --data-urlencode "fields=id" \
+              --data-urlencode "access_token=${THREADS_TOKEN}")
+            if echo "$me" | jq -e '.id' >/dev/null; then
+              echo "ℹ️ 鍵はまだ使える（発行したばかりの可能性）。来週また延長する"
+              exit 0
+            fi
+            echo "❌ 鍵が切れている。Meta で発行し直して THREADS_TOKEN を更新して"
+            exit 1
+          fi
+          echo "::add-mask::$new"
+          days=$(( $(echo "$res" | jq -r '.expires_in') / 86400 ))
+          gh secret set THREADS_TOKEN --repo "${{ github.repository }}" --body "$new"
+          echo "✅ 延長できた。あと約${days}日有効"
