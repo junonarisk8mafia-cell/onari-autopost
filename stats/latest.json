@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T21:11+09:00",
+ "fetched_at": "2026-12-27T06:12+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -14,16 +14,16 @@
     "type": "VIDEO",
     "caption": "クイズ。造船で働く人、今は何人？ A 約5万人　B 約7.6万人　C 約12万人  答えは B。約7.6万人。  ・20",
     "permalink": "https://www.instagram.com/reel/DhaHIZKutNo/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 14,
-     "reach": 10,
-     "likes": 0,
+     "views": 71,
+     "reach": 62,
+     "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 0
+     "total_interactions": 1
     }
    },
    {
@@ -35,8 +35,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 116,
-     "reach": 106,
+     "views": 117,
+     "reach": 107,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -53,8 +53,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 124,
-     "reach": 110,
+     "views": 126,
+     "reach": 111,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -89,8 +89,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 264,
-     "reach": 231,
+     "views": 266,
+     "reach": 232,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -161,7 +161,7 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 122,
+     "views": 123,
      "reach": 113,
      "likes": 0,
      "comments": 0,
@@ -552,13 +552,13 @@
  },
  "threads": {
   "account": {
-   "_error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 23:17:55 PST. The current time is Saturday, 26-Dec-26 04:11:29 PST."
+   "_error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 23:17:55 PST. The current time is Saturday, 26-Dec-26 13:13:12 PST."
   },
-  "posts_error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 23:17:55 PST. The current time is Saturday, 26-Dec-26 04:11:29 PST.",
+  "posts_error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 23:17:55 PST. The current time is Saturday, 26-Dec-26 13:13:12 PST.",
   "posts": []
  },
  "facebook": {
-  "fetched_at": "2026-12-26T21:11+09:00",
+  "fetched_at": "2026-12-27T06:13+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 3,
@@ -568,7 +568,6 @@
   },
   "page_insights": {
    "page_media_view": {
-    "2026-12-17": 1,
     "2026-12-18": 202,
     "2026-12-19": 223,
     "2026-12-20": 4,
@@ -579,7 +578,6 @@
     "2026-12-25": 7
    },
    "page_total_media_view_unique": {
-    "2026-12-17": 1,
     "2026-12-18": 195,
     "2026-12-19": 209,
     "2026-12-20": 3,
@@ -590,7 +588,6 @@
     "2026-12-25": 1
    },
    "page_post_engagements": {
-    "2026-12-17": 0,
     "2026-12-18": 1,
     "2026-12-19": 3,
     "2026-12-20": 0,
@@ -601,7 +598,6 @@
     "2026-12-25": 0
    },
    "page_video_views": {
-    "2026-12-17": 0,
     "2026-12-18": 16,
     "2026-12-19": 41,
     "2026-12-20": 1,
@@ -612,7 +608,6 @@
     "2026-12-25": 0
    },
    "page_follows": {
-    "2026-12-17": 3,
     "2026-12-18": 3,
     "2026-12-19": 4,
     "2026-12-20": 4,
@@ -623,7 +618,6 @@
     "2026-12-25": 4
    },
    "page_daily_follows_unique": {
-    "2026-12-17": 0,
     "2026-12-18": 0,
     "2026-12-19": 1,
     "2026-12-20": 0,
@@ -634,7 +628,6 @@
     "2026-12-25": 0
    },
    "page_views_total": {
-    "2026-12-17": 0,
     "2026-12-18": 0,
     "2026-12-19": 0,
     "2026-12-20": 0,
@@ -1980,11 +1973,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 2181,
+     "post_video_avg_time_watched": 2174,
      "post_video_social_actions": {},
-     "post_video_view_time": 436399,
-     "blue_reels_play_count": 200,
-     "fb_reels_total_plays": 211,
+     "post_video_view_time": 437008,
+     "blue_reels_play_count": 201,
+     "fb_reels_total_plays": 212,
      "fb_reels_replay_count": 11,
      "post_video_retention_graph": {
       "0": 1,
