@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T21:11+09:00",
+ "fetched_at": "2026-12-28T06:12+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -17,8 +17,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 119,
-     "reach": 103,
+     "views": 133,
+     "reach": 116,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-26T08:00:00+0000"
       },
       {
-       "value": 17,
+       "value": 26,
        "end_time": "2026-12-27T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798200711&until=1798287111",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798373513&until=1798459913"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798233146&until=1798319546",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798405948&until=1798492348"
    }
   },
   "posts": [
@@ -627,7 +627,7 @@
     "text": "首相が「来年も賃上げを」。現場には届く？  12月21日、首相官邸で政府・経営者・労働組合の会議（政労使会議）。 ・首相",
     "permalink": "https://www.threads.com/@onaricreations/post/Dhct1ScFTKg",
     "insights": {
-     "views": 9,
+     "views": 10,
      "likes": 0,
      "replies": 1,
      "reposts": 0,
@@ -767,7 +767,7 @@
     "text": "仕事のケガで「健康保険で行って」と言われたら、労災かくしの可能性がある。 労災かくしは犯罪。相談は匿名でもできる。  黙",
     "permalink": "https://www.threads.com/@onaricreations/post/DgkB9XbFds2",
     "insights": {
-     "views": 104,
+     "views": 105,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -1005,7 +1005,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14272,
+     "views": 14274,
      "likes": 56,
      "replies": 16,
      "reposts": 0,
@@ -1030,17 +1030,16 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-27T21:12+09:00",
+  "fetched_at": "2026-12-28T06:12+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
-   "followers_count": 3,
-   "fan_count": 3,
+   "followers_count": 5,
+   "fan_count": 5,
    "link": "https://www.facebook.com/1342658825601783",
    "id": "1342658825601783"
   },
   "page_insights": {
    "page_media_view": {
-    "2026-12-18": 202,
     "2026-12-19": 223,
     "2026-12-20": 4,
     "2026-12-21": 209,
@@ -1051,7 +1050,6 @@
     "2026-12-26": 210
    },
    "page_total_media_view_unique": {
-    "2026-12-18": 195,
     "2026-12-19": 209,
     "2026-12-20": 3,
     "2026-12-21": 195,
@@ -1062,7 +1060,6 @@
     "2026-12-26": 199
    },
    "page_post_engagements": {
-    "2026-12-18": 1,
     "2026-12-19": 3,
     "2026-12-20": 0,
     "2026-12-21": 0,
@@ -1073,7 +1070,6 @@
     "2026-12-26": 0
    },
    "page_video_views": {
-    "2026-12-18": 16,
     "2026-12-19": 41,
     "2026-12-20": 1,
     "2026-12-21": 52,
@@ -1084,7 +1080,6 @@
     "2026-12-26": 29
    },
    "page_follows": {
-    "2026-12-18": 3,
     "2026-12-19": 4,
     "2026-12-20": 4,
     "2026-12-21": 4,
@@ -1095,7 +1090,6 @@
     "2026-12-26": 3
    },
    "page_daily_follows_unique": {
-    "2026-12-18": 0,
     "2026-12-19": 1,
     "2026-12-20": 0,
     "2026-12-21": 0,
@@ -1106,7 +1100,6 @@
     "2026-12-26": 0
    },
    "page_views_total": {
-    "2026-12-18": 0,
     "2026-12-19": 0,
     "2026-12-20": 0,
     "2026-12-21": 0,
@@ -1128,11 +1121,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 2230,
+     "post_video_avg_time_watched": 2131,
      "post_video_social_actions": {},
-     "post_video_view_time": 17847,
-     "blue_reels_play_count": 8,
-     "fb_reels_total_plays": 13,
+     "post_video_view_time": 19185,
+     "blue_reels_play_count": 9,
+     "fb_reels_total_plays": 14,
      "fb_reels_replay_count": 5,
      "post_video_retention_graph": {},
      "post_video_followers": 0
@@ -2497,14 +2490,36 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 0,
+     "post_video_avg_time_watched": 4237,
      "post_video_social_actions": {},
-     "post_video_view_time": 0,
-     "blue_reels_play_count": 0,
-     "fb_reels_total_plays": 0,
-     "fb_reels_replay_count": 0,
-     "post_video_retention_graph": {},
-     "post_video_followers": 0
+     "post_video_view_time": 805180,
+     "blue_reels_play_count": 190,
+     "fb_reels_total_plays": 208,
+     "fb_reels_replay_count": 18,
+     "post_video_retention_graph": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0.873,
+      "5": 0.746,
+      "6": 0.619,
+      "7": 0.5873,
+      "8": 0.5238,
+      "9": 0.4921,
+      "10": 0.4921,
+      "11": 0.4444,
+      "12": 0.4127,
+      "13": 0.3016,
+      "14": 0.254,
+      "15": 0.2063,
+      "16": 0.1587,
+      "17": 0.1587,
+      "18": 0.1111,
+      "19": 0.0952,
+      "20": 0.0952
+     },
+     "post_video_followers": 2
     },
     "errors": {}
    }
