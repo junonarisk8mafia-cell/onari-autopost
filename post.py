@@ -2,7 +2,7 @@
 Onari Auto Post - Instagram 自動投稿ボット（画像＋リール対応版）
 
 posts/queue/ にある「画像(.jpg) か 動画(.mp4)」＋「キャプション(.txt)」のペアを
-ファイル名順に1件だけ Instagram に投稿し、投稿済みは posts/done/ へ移動する。
+ファイル名順に1件ずつ、1日3回の枠（SLOTS）で Instagram に投稿し、投稿済みは posts/done/ へ移動する。
   - 008.jpg + 008.txt → 画像投稿
   - 009.mp4 + 009.txt → リール投稿（フィードにも表示）
   - フォルダ（カルーセル）は投稿しない。2026-12-11 Jun決定：リールのみ
@@ -30,7 +30,10 @@ QUEUE = Path("posts/queue")
 DONE = Path("posts/done")
 LAST = Path("posts/last_posted.txt")
 JST = timezone(timedelta(hours=9))
-EARLIEST_HOUR = 18  # 夕方6時より前は投稿しない（見られてるのは18〜21時）
+# 1日3本（2026-12 Jun決定）。投稿する時間（日本時間）。ここを書き換えれば時間が変わる
+SLOTS = ["07:00", "12:00", "19:00"]  # 枠の始まり。起動は各 :07 ごろなので、出るのは 7:1x / 12:1x / 19:1x
+LATE_LIMIT = timedelta(hours=3)  # 枠の時間から3時間を過ぎたら、その枠は飛ばす（遅れて変な時間に出さない）
+SLOT_LOG = Path("posts/posted_slots.txt")  # 1行に「2026-12-30 07:00」。出した枠の記録
 
 IMAGE_EXT = (".jpg", ".jpeg")
 VIDEO_EXT = (".mp4",)
@@ -130,26 +133,40 @@ def publish(user_id, token, container_id):
     return r.json()["id"]
 
 
+def current_slot(now):
+    """今の時刻で出すべき枠（"HH:MM"）を返す。まだ枠の時間前か、3時間以上過ぎていれば None"""
+    reached = None
+    for hhmm in SLOTS:
+        h, m = map(int, hhmm.split(":"))
+        start = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        if start <= now < start + LATE_LIMIT:
+            reached = hhmm  # 一番新しく来た枠を使う（取りこぼした古い枠は出さない）
+    return reached
+
+
+def posted_slots():
+    return set(SLOT_LOG.read_text().split("\n")) if SLOT_LOG.exists() else set()
+
+
 def main():
     token = os.environ["IG_TOKEN"]
     user_id = os.environ["IG_USER_ID"]
 
-    # 手動実行（Run workflow）のときは、時間と1日1本のチェックを飛ばす
-    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
     now = datetime.now(JST)
     today = now.strftime("%Y-%m-%d")
-    if not manual and now.hour < EARLIEST_HOUR:
-        print(f"🌙 まだ{now:%H:%M}。{EARLIEST_HOUR}時までは待つ")
+    force = os.environ.get("FORCE") == "1"  # どうしても今すぐ1本出したい時だけ
+    slot = "force" if force else current_slot(now)
+    if slot is None:
+        print(f"🌙 いまは{now:%H:%M}。投稿の枠（{' / '.join(SLOTS)}、各3時間以内）の外なので何もしない")
         return
-    # 1日1本のチェックは、手動実行でも守る（夜の自動起動で二重に出ないように）。
-    # どうしても2本目を出したい時だけ FORCE=1 で動かす。
-    if os.environ.get("FORCE") != "1":
+    key = f"{today} {slot}"
+    if not force:
         skip = Path("posts/skip_dates.txt")
         if skip.exists() and today in skip.read_text().split():
             print(f"✋ {today} は Jun が手で投稿する日なので、botは休み")
             return
-        if LAST.exists() and LAST.read_text().strip() == today:
-            print("✅ 今日はもう投稿済みなので、何もしない")
+        if key in posted_slots():
+            print(f"✅ {key} の枠はもう投稿済みなので、何もしない")
             return
 
     media, caption_file = find_next_post()
@@ -180,6 +197,8 @@ def main():
     # queue フォルダが空になって消えないように目印を置いておく
     (QUEUE / ".gitkeep").touch()
     LAST.write_text(today)
+    with SLOT_LOG.open("a") as f:
+        f.write(key + "\n")
 
 
 if __name__ == "__main__":

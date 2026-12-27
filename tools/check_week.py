@@ -1,8 +1,8 @@
 """
 1週間分の投稿予定を、実際には投稿せずにチェックする。
 
-使い方:  python tools/check_week.py 2026-11-02 7
-  - Instagram: キューの順番で1日1本ずつ。メディアとキャプションの組、文字数、タグ数、動画の形式
+使い方:  python tools/check_week.py 2026-12-30 7
+  - Instagram: キューの順番で、post.py の SLOTS（朝7時・昼12時・夜19時）に1本ずつ。メディアとキャプションの組、文字数、タグ数、動画の形式
   - Threads  : threads/posts.json の日付ごと。500文字以内、タグは1つまで
   - X        : x/posts.json の日付ごと。本文・ツリーとも280（日本語は1文字2）以内、画像の有無
 問題があれば最後に一覧で出して、終了コード1で終わる。
@@ -42,15 +42,24 @@ def probe(path):
     return json.loads(out.stdout or "{}")
 
 
+def ig_slots():
+    """post.py の SLOTS をそのまま読む（時間を変えたらここも自動で合う）"""
+    m = re.search(r'^SLOTS = (\[.*?\])', (ROOT / "post.py").read_text(encoding="utf-8"), re.M)
+    return json.loads(m.group(1)) if m else ["19:00"]
+
+
 def check_instagram(days):
+    slots = ig_slots()
     media = sorted(p for p in QUEUE.glob("*") if p.suffix.lower() in (".jpg", ".jpeg", ".mp4"))
     captions = sorted(QUEUE.glob("*.txt"))
     ready = [m for m in media if m.with_suffix(".txt").exists()]
     waiting = [c for c in captions if not any(c.with_suffix(e).exists() for e in (".jpg", ".jpeg", ".mp4"))]
     # 今日の分（1本）がまだ queue にあるなら、それは今日出る
-    print("\n=== Instagram（キューの順番で1日1本） ===")
+    print(f"\n=== Instagram（キューの順番で1日{len(slots)}本：{' / '.join(slots)}） ===")
     order = ready + []
-    for i, d in enumerate(days):
+    log = ROOT / "posts/posted_slots.txt"  # もう出した枠・飛ばす枠は数えない
+    done = set(log.read_text().split("\n")) if log.exists() else set()
+    for i, d in enumerate(k for k in (f"{day} {t}" for day in days for t in slots) if k not in done):
         if i < len(order):
             m = order[i]
             cap = m.with_suffix(".txt").read_text(encoding="utf-8")
