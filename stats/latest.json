@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T21:11+09:00",
+ "fetched_at": "2026-12-29T06:12+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -17,8 +17,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 28,
-     "reach": 23,
+     "views": 124,
+     "reach": 107,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-27T08:00:00+0000"
       },
       {
-       "value": 2,
+       "value": 4,
        "end_time": "2026-12-28T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798287089&until=1798373489",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798459891&until=1798546291"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798319588&until=1798405988",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798492390&until=1798578790"
    }
   },
   "posts": [
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-28T21:11+09:00",
+  "fetched_at": "2026-12-29T06:13+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 5,
@@ -1040,7 +1040,6 @@
   },
   "page_insights": {
    "page_media_view": {
-    "2026-12-19": 223,
     "2026-12-20": 4,
     "2026-12-21": 209,
     "2026-12-22": 1,
@@ -1051,7 +1050,6 @@
     "2026-12-27": 2
    },
    "page_total_media_view_unique": {
-    "2026-12-19": 209,
     "2026-12-20": 3,
     "2026-12-21": 195,
     "2026-12-22": 1,
@@ -1062,7 +1060,6 @@
     "2026-12-27": 2
    },
    "page_post_engagements": {
-    "2026-12-19": 3,
     "2026-12-20": 0,
     "2026-12-21": 0,
     "2026-12-22": 0,
@@ -1073,7 +1070,6 @@
     "2026-12-27": 0
    },
    "page_video_views": {
-    "2026-12-19": 41,
     "2026-12-20": 1,
     "2026-12-21": 52,
     "2026-12-22": 0,
@@ -1084,7 +1080,6 @@
     "2026-12-27": 1
    },
    "page_follows": {
-    "2026-12-19": 4,
     "2026-12-20": 4,
     "2026-12-21": 4,
     "2026-12-22": 4,
@@ -1095,7 +1090,6 @@
     "2026-12-27": 3
    },
    "page_daily_follows_unique": {
-    "2026-12-19": 1,
     "2026-12-20": 0,
     "2026-12-21": 0,
     "2026-12-22": 0,
@@ -1106,7 +1100,6 @@
     "2026-12-27": 0
    },
    "page_views_total": {
-    "2026-12-19": 0,
     "2026-12-20": 0,
     "2026-12-21": 0,
     "2026-12-22": 0,
@@ -2497,11 +2490,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 4203,
+     "post_video_avg_time_watched": 4191,
      "post_video_social_actions": {},
-     "post_video_view_time": 807104,
-     "blue_reels_play_count": 192,
-     "fb_reels_total_plays": 210,
+     "post_video_view_time": 808879,
+     "blue_reels_play_count": 193,
+     "fb_reels_total_plays": 211,
      "fb_reels_replay_count": 18,
      "post_video_retention_graph": {
       "0": 1,
