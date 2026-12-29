@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T21:11+09:00",
+ "fetched_at": "2026-12-30T06:12+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -17,8 +17,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 15,
-     "reach": 15,
+     "views": 40,
+     "reach": 38,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-28T08:00:00+0000"
       },
       {
-       "value": 7,
+       "value": 13,
        "end_time": "2026-12-29T08:00:00+0000"
       }
      ],
@@ -602,8 +602,8 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798373493&until=1798459893",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798546295&until=1798632695"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798405960&until=1798492360",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798578762&until=1798665162"
    }
   },
   "posts": [
@@ -613,7 +613,7 @@
     "text": "1月から、新しい税金。  ・2027年1月から「防衛特別所得税」が始まる。所得税額の1% ・同時に「復興特別所得税」は2",
     "permalink": "https://www.threads.com/@onaricreations/post/Dhh1hAjkTlF",
     "insights": {
-     "views": 5,
+     "views": 10,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -1019,7 +1019,7 @@
     "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
     "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
     "insights": {
-     "views": 14284,
+     "views": 14285,
      "likes": 56,
      "replies": 16,
      "reposts": 0,
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-29T21:11+09:00",
+  "fetched_at": "2026-12-30T06:12+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 5,
@@ -1040,7 +1040,6 @@
   },
   "page_insights": {
    "page_media_view": {
-    "2026-12-20": 4,
     "2026-12-21": 209,
     "2026-12-22": 1,
     "2026-12-23": 1,
@@ -1051,7 +1050,6 @@
     "2026-12-28": 211
    },
    "page_total_media_view_unique": {
-    "2026-12-20": 3,
     "2026-12-21": 195,
     "2026-12-22": 1,
     "2026-12-23": 1,
@@ -1062,7 +1060,6 @@
     "2026-12-28": 193
    },
    "page_post_engagements": {
-    "2026-12-20": 0,
     "2026-12-21": 0,
     "2026-12-22": 0,
     "2026-12-23": 0,
@@ -1073,7 +1070,6 @@
     "2026-12-28": 0
    },
    "page_video_views": {
-    "2026-12-20": 1,
     "2026-12-21": 52,
     "2026-12-22": 0,
     "2026-12-23": 0,
@@ -1084,7 +1080,6 @@
     "2026-12-28": 63
    },
    "page_follows": {
-    "2026-12-20": 4,
     "2026-12-21": 4,
     "2026-12-22": 4,
     "2026-12-23": 4,
@@ -1095,7 +1090,6 @@
     "2026-12-28": 5
    },
    "page_daily_follows_unique": {
-    "2026-12-20": 0,
     "2026-12-21": 0,
     "2026-12-22": 0,
     "2026-12-23": 0,
@@ -1106,7 +1100,6 @@
     "2026-12-28": 2
    },
    "page_views_total": {
-    "2026-12-20": 0,
     "2026-12-21": 0,
     "2026-12-22": 0,
     "2026-12-23": 0,
@@ -2500,8 +2493,8 @@
      "post_video_avg_time_watched": 4191,
      "post_video_social_actions": {},
      "post_video_view_time": 808879,
-     "blue_reels_play_count": 193,
-     "fb_reels_total_plays": 211,
+     "blue_reels_play_count": 194,
+     "fb_reels_total_plays": 212,
      "fb_reels_replay_count": 18,
      "post_video_retention_graph": {
       "0": 1,
@@ -2542,34 +2535,34 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 1671,
+     "post_video_avg_time_watched": 1670,
      "post_video_social_actions": {},
-     "post_video_view_time": 341008,
-     "blue_reels_play_count": 204,
-     "fb_reels_total_plays": 216,
+     "post_video_view_time": 347395,
+     "blue_reels_play_count": 208,
+     "fb_reels_total_plays": 220,
      "fb_reels_replay_count": 12,
      "post_video_retention_graph": {
       "0": 1,
       "1": 1,
       "2": 1,
       "3": 1,
-      "4": 0.6818,
-      "5": 0.4091,
-      "6": 0.3182,
-      "7": 0.2727,
-      "8": 0.2273,
-      "9": 0.2273,
-      "10": 0.2273,
-      "11": 0.2273,
-      "12": 0.1818,
-      "13": 0.1364,
-      "14": 0.1364,
-      "15": 0.1364,
-      "16": 0.0909,
-      "17": 0.0909,
-      "18": 0.0455,
-      "19": 0.0455,
-      "20": 0.0455
+      "4": 0.6957,
+      "5": 0.3913,
+      "6": 0.3043,
+      "7": 0.2609,
+      "8": 0.2174,
+      "9": 0.2174,
+      "10": 0.2174,
+      "11": 0.2174,
+      "12": 0.1739,
+      "13": 0.1304,
+      "14": 0.1304,
+      "15": 0.1304,
+      "16": 0.087,
+      "17": 0.087,
+      "18": 0.0435,
+      "19": 0.0435,
+      "20": 0.0435
      },
      "post_video_followers": 0
     },
