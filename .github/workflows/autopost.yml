@@ -3,13 +3,14 @@ name: Instagram Auto Post
 on:
   workflow_dispatch:
   schedule:
-    # 1日3本（7時台・12時台・19時台）。本当の起動は定期タスクの手動起動で、これは予備（GitHub は遅れる）
+    # 1日3本（7時台・12時台・19時台）。本当の起動は、朝昼は ig-relay.yml（中継）、夜は定期タスク。これは予備（GitHub は遅れる）
     # 日本時間 7:07〜9:37 / 12:07〜14:37 / 19:07〜21:37 に30分ごと（cron は UTC 表記）
     # 枠の外や、その枠をもう出した回は何もしない（post.py の SLOTS）
     - cron: "7,37 22,23,0,3,4,5,10,11,12 * * *"
 
 permissions:
   contents: write
+  actions: write  # 最後に中継（ig-relay.yml）を起こし直すため
 
 concurrency:
   group: autopost
@@ -47,3 +48,13 @@ jobs:
           done
           echo "::error::投稿記録を保存できなかった（投稿自体は済んでいる可能性あり）"
           exit 1
+      - name: 朝昼の中継を起こし直す（止まっていたとき用。動いていれば後ろで待つだけ）
+        if: always() && github.actor != 'github-actions[bot]'  # 中継から起こされた回は、起こし直さない（行ったり来たりを防ぐ）
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -s -o /dev/null -w '%{http_code}\n' -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/ig-relay.yml/dispatches" \
+            -d '{"ref":"main"}'

@@ -1,0 +1,90 @@
+name: Instagram 朝昼の起動（中継）
+
+# 朝7時・昼12時の Instagram 投稿を、時間どおりに起こすための中継。
+# GitHub の cron は1日に1〜3回しか動かず時間もばらばらなので、それには頼らない。
+# しくみ：この中継が次の時間まで待つ（1回で最大5時間40分）→ 時間が来たら autopost.yml を起動
+#        → 自分をもう一度起動して、次の時間まで待つ。これをずっと繰り返す。
+# 止まっても、夜の投稿（autopost.yml）や下の cron がまた起こし直す。
+# 二重投稿は post.py の posted_slots.txt で防いでいる（同じ枠は1回しか出さない）。
+# 公開リポジトリなので、待っている時間の分も料金はかからない。
+
+on:
+  workflow_dispatch:
+    inputs:
+      done:
+        description: "もう起動した時間（UNIX秒）。中継どうしの受け渡し用。ふつうは空でいい"
+        required: false
+        default: "0"
+      test:
+        description: "true にすると、すぐ autopost.yml を1回起動して、つながるか試す"
+        required: false
+        default: "false"
+  schedule:
+    # 中継が止まったときの起こし直し用（時間どおりに動かなくてもいい）
+    - cron: "23 1,7,13,19 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: ig-relay
+  cancel-in-progress: false  # 待っている中継は消さない。新しい方は後ろで待つ
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: 次の時間まで待って、autopost を起動する
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          DONE: ${{ inputs.done || '0' }}
+          TEST: ${{ inputs.test || 'false' }}
+        run: |
+          set -u
+          TARGETS="07:03 12:03"   # 日本時間。post.py の枠（7:00・12:00）の少しあと
+          WINDOW=7200             # 時間を過ぎても2時間以内なら、すぐ起動する（中継が遅れて起きたとき用）
+          MAXWAIT=20400           # 1回で待つのは最大5時間40分（GitHub の1回の上限は6時間）
+
+          dispatch() {  # $1 = ワークフローのファイル名、$2 = JSON
+            for i in 1 2 3 4 5; do
+              code=$(curl -s -o /tmp/resp -w '%{http_code}' -X POST \
+                -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+                "https://api.github.com/repos/$REPO/actions/workflows/$1/dispatches" -d "$2")
+              [ "$code" = "204" ] && { echo "起動した: $1"; return 0; }
+              echo "起動に失敗（$code）: $(cat /tmp/resp)。やり直す"; sleep $((i * 10))
+            done
+            echo "::error::$1 を起動できなかった"; return 1
+          }
+
+          if [ "$TEST" = "true" ]; then
+            echo "試し：autopost.yml を今すぐ1回起動する（枠の外なら post.py は何もしない）"
+            dispatch autopost.yml '{"ref":"main"}'
+          fi
+
+          now=$(date +%s)
+          next=0
+          for d in 0 1 2; do
+            day=$(TZ=Asia/Tokyo date -d "+$d day" +%F)
+            for t in $TARGETS; do
+              ts=$(TZ=Asia/Tokyo date -d "$day $t" +%s)
+              if [ "$ts" -le "$now" ] && [ "$now" -lt $((ts + WINDOW)) ] && [ "$ts" != "$DONE" ]; then
+                echo "$day $t を過ぎたばかり。今すぐ起動する"
+                dispatch autopost.yml '{"ref":"main"}' && DONE=$ts
+              fi
+              if [ "$ts" -gt "$now" ] && [ "$next" = 0 ]; then next=$ts; fi
+            done
+          done
+
+          wait=$((next - now))
+          if [ "$wait" -le "$MAXWAIT" ]; then
+            echo "次は $(TZ=Asia/Tokyo date -d @$next '+%m/%d %H:%M')。あと $((wait / 60)) 分待つ"
+            sleep "$wait"
+            dispatch autopost.yml '{"ref":"main"}' && DONE=$next
+          else
+            echo "次は $(TZ=Asia/Tokyo date -d @$next '+%m/%d %H:%M')。まず $((MAXWAIT / 60)) 分待って、中継を次に渡す"
+            sleep "$MAXWAIT"
+          fi
+          dispatch ig-relay.yml "{\"ref\":\"main\",\"inputs\":{\"done\":\"$DONE\"}}"
