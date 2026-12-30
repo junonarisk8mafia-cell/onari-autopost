@@ -1,29 +1,83 @@
 {
- "fetched_at": "2026-12-30T06:12+09:00",
+ "fetched_at": "2026-12-30T21:11+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
-   "followers_count": 20,
-   "media_count": 121,
+   "followers_count": 21,
+   "media_count": 124,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "17871481557680538",
+    "time": "2026-12-30T10:13:55+0000",
+    "type": "VIDEO",
+    "caption": "建設の会社、10社に7社が困ってる。  帝国データバンクの調べ（12月24日の記事、約1万社が回答）。 ・人手不足で仕事",
+    "permalink": "https://www.instagram.com/reel/DhkaVG9AMCi/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 60,
+     "reach": 59,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "18004030071062557",
+    "time": "2026-12-30T03:04:38+0000",
+    "type": "VIDEO",
+    "caption": "1月の給料、ちょっとだけ増える。  2027年1月1日以後に払われる給料から、所得税の天引きの表が変わる。 ・月給20万",
+    "permalink": "https://www.instagram.com/reel/DhjpMw9hY0c/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 105,
+     "reach": 94,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "17886135588629770",
+    "time": "2026-12-29T22:04:41+0000",
+    "type": "VIDEO",
+    "caption": "造船の予算、去年の約170倍。  国土交通省の2027年度の予算（12月に決定）。 ・「造船業の再生」に231億円。前の",
+    "permalink": "https://www.instagram.com/reel/DhjG4CBP4PV/",
+    "likes": 2,
+    "comments": 0,
+    "insights": {
+     "views": 458,
+     "reach": 391,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 2
+    }
+   },
    {
     "id": "18483861379142162",
     "time": "2026-12-29T10:13:53+0000",
     "type": "VIDEO",
     "caption": "現場に、ロボットが来る。  人が足りない現場で、溶接ロボットの開発が進んでる。川崎重工の例（MONOist 11月26日",
     "permalink": "https://www.instagram.com/reel/Dhh1h_1Mbf0/",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 40,
-     "reach": 38,
-     "likes": 0,
+     "views": 85,
+     "reach": 82,
+     "likes": 1,
      "comments": 0,
      "shares": 0,
      "saved": 0,
-     "total_interactions": 0
+     "total_interactions": 1
     }
    },
    {
@@ -35,8 +89,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 143,
-     "reach": 125,
+     "views": 145,
+     "reach": 127,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -53,8 +107,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 156,
-     "reach": 139,
+     "views": 158,
+     "reach": 141,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -71,8 +125,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 134,
-     "reach": 115,
+     "views": 135,
+     "reach": 116,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -89,8 +143,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 120,
-     "reach": 108,
+     "views": 121,
+     "reach": 109,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -107,8 +161,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 128,
-     "reach": 112,
+     "views": 131,
+     "reach": 114,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -125,8 +179,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 30,
-     "reach": 26,
+     "views": 34,
+     "reach": 29,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -143,8 +197,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 268,
-     "reach": 233,
+     "views": 271,
+     "reach": 235,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -161,8 +215,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 193,
-     "reach": 173,
+     "views": 195,
+     "reach": 175,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -179,8 +233,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 119,
-     "reach": 110,
+     "views": 121,
+     "reach": 112,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -197,8 +251,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 118,
-     "reach": 111,
+     "views": 120,
+     "reach": 113,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -215,8 +269,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 124,
-     "reach": 114,
+     "views": 126,
+     "reach": 116,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -233,8 +287,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 119,
-     "reach": 113,
+     "views": 121,
+     "reach": 115,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -251,8 +305,8 @@
     "likes": 3,
     "comments": 0,
     "insights": {
-     "views": 559,
-     "reach": 495,
+     "views": 561,
+     "reach": 498,
      "likes": 3,
      "comments": 0,
      "shares": 0,
@@ -269,8 +323,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 133,
-     "reach": 119,
+     "views": 138,
+     "reach": 122,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -287,8 +341,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 92,
-     "reach": 75,
+     "views": 94,
+     "reach": 77,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -305,8 +359,8 @@
     "likes": 2,
     "comments": 0,
     "insights": {
-     "views": 141,
-     "reach": 127,
+     "views": 143,
+     "reach": 129,
      "likes": 2,
      "comments": 0,
      "shares": 0,
@@ -323,8 +377,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 25,
-     "reach": 21,
+     "views": 27,
+     "reach": 23,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -359,8 +413,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 50,
-     "reach": 45,
+     "views": 53,
+     "reach": 47,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -377,8 +431,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 120,
-     "reach": 106,
+     "views": 122,
+     "reach": 108,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -395,8 +449,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 134,
-     "reach": 115,
+     "views": 136,
+     "reach": 117,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -413,8 +467,8 @@
     "likes": 3,
     "comments": 0,
     "insights": {
-     "views": 261,
-     "reach": 221,
+     "views": 263,
+     "reach": 223,
      "likes": 3,
      "comments": 0,
      "shares": 0,
@@ -431,8 +485,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 123,
-     "reach": 112,
+     "views": 125,
+     "reach": 114,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -449,8 +503,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 143,
-     "reach": 130,
+     "views": 145,
+     "reach": 132,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -467,8 +521,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 127,
-     "reach": 114,
+     "views": 129,
+     "reach": 116,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -485,62 +539,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 122,
-     "reach": 115,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 1
-    }
-   },
-   {
-    "id": "18150099025605072",
-    "time": "2026-11-28T10:10:27+0000",
-    "type": "VIDEO",
-    "caption": "税務署に行ってきた。  屋号は「Onari Creations」。 昼は造船所で溶接。 夜はAIを相棒に、アプリを作って",
-    "permalink": "https://www.instagram.com/reel/DgSAgZdK8ue/",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 125,
-     "reach": 116,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 0
-    }
-   },
-   {
-    "id": "17885610930628516",
-    "time": "2026-11-27T10:10:57+0000",
-    "type": "VIDEO",
-    "caption": "本屋のランキング、溶接の本は0冊。  本屋のビジネス書の週間ランキングを見てきた。 上位10冊のうち、AIの本が2冊。 ",
-    "permalink": "https://www.instagram.com/reel/DgPbwfMBc2k/",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 131,
+     "views": 124,
      "reach": 117,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 0
-    }
-   },
-   {
-    "id": "18131725498848408",
-    "time": "2026-11-26T10:10:14+0000",
-    "type": "VIDEO",
-    "caption": "リフォーム会社の倒産が、過去最多。  2026年1〜9月のリフォーム工事会社の倒産は96件。前の年より20%増えて、20",
-    "permalink": "https://www.instagram.com/reel/DgM24gwS8SF/",
-    "likes": 1,
-    "comments": 0,
-    "insights": {
-     "views": 251,
-     "reach": 223,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 21,
-       "end_time": "2026-12-28T08:00:00+0000"
+       "value": 26,
+       "end_time": "2026-12-29T08:00:00+0000"
       },
       {
-       "value": 13,
-       "end_time": "2026-12-29T08:00:00+0000"
+       "value": 29,
+       "end_time": "2026-12-30T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -602,18 +602,32 @@
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798405960&until=1798492360",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYlpMd0F1ZAWd0bS1nT3p2ZAE04amd3cUpURzdjUk9wSTBKN0ExbEtYMWdlekdvMk13M1pfMmlpSVB3Tno3SHhBaVh5MHp0dmgtcFFEY2pPTWc5YWVQcmJVTDlJdWVNWHQxOGgyLWdMZAmc1SlBQcWVrQ3hFTW1vUjZARZA0RkRWFUTGJydnFBSVUZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798578762&until=1798665162"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYmJMZAkRibVRzMnhndnZAuTmdjdTVtSWdBa3UtU0ttOExuN3ZAYNDR2TmtfejJCRDZAiWDhuWS1BRzhoWmpsSFBHZAUZAiZADVTWENiSllyNkNuc1plY3NId1RVam43VzF0bXA5aExGc0VBS3F6Y0hUVmVBNkJCNFJxY1JFUQZDZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798459893&until=1798546293",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYmJMZAkRibVRzMnhndnZAuTmdjdTVtSWdBa3UtU0ttOExuN3ZAYNDR2TmtfejJCRDZAiWDhuWS1BRzhoWmpsSFBHZAUZAiZADVTWENiSllyNkNuc1plY3NId1RVam43VzF0bXA5aExGc0VBS3F6Y0hUVmVBNkJCNFJxY1JFUQZDZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798632695&until=1798719095"
    }
   },
   "posts": [
+   {
+    "id": "18398918983226196",
+    "time": "2026-12-30T10:13:56+0000",
+    "text": "1月の給料、ちょっとだけ増える。  2027年1月1日以後に払われる給料から、所得税の天引きの表が変わる。 ・月給20万",
+    "permalink": "https://www.threads.com/@onaricreations/post/DhkaYATnCuB",
+    "insights": {
+     "views": 26,
+     "likes": 0,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "18151334011580172",
     "time": "2026-12-29T10:13:22+0000",
     "text": "1月から、新しい税金。  ・2027年1月から「防衛特別所得税」が始まる。所得税額の1% ・同時に「復興特別所得税」は2",
     "permalink": "https://www.threads.com/@onaricreations/post/Dhh1hAjkTlF",
     "insights": {
-     "views": 10,
+     "views": 13,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -642,7 +656,7 @@
     "permalink": "https://www.threads.com/@onaricreations/post/Dhct1ScFTKg",
     "insights": {
      "views": 12,
-     "likes": 0,
+     "likes": 1,
      "replies": 1,
      "reposts": 0,
      "quotes": 0,
@@ -670,7 +684,7 @@
     "permalink": "https://www.threads.com/@onaricreations/post/DhP0DXCoE7h",
     "insights": {
      "views": 20,
-     "likes": 0,
+     "likes": 1,
      "replies": 0,
      "reposts": 0,
      "quotes": 0,
@@ -684,7 +698,7 @@
     "permalink": "https://www.threads.com/@onaricreations/post/DhNPM0qG_3q",
     "insights": {
      "views": 78,
-     "likes": 0,
+     "likes": 1,
      "replies": 0,
      "reposts": 0,
      "quotes": 0,
@@ -698,7 +712,7 @@
     "permalink": "https://www.threads.com/@onaricreations/post/DhKqVl3G5fK",
     "insights": {
      "views": 21,
-     "likes": 0,
+     "likes": 1,
      "replies": 0,
      "reposts": 0,
      "quotes": 0,
@@ -712,7 +726,7 @@
     "permalink": "https://www.threads.com/@onaricreations/post/DhIFjmqFq-9",
     "insights": {
      "views": 16,
-     "likes": 0,
+     "likes": 1,
      "replies": 0,
      "reposts": 0,
      "quotes": 0,
@@ -740,7 +754,7 @@
     "permalink": "https://www.threads.com/@onaricreations/post/DhC79FIHIMK",
     "insights": {
      "views": 65,
-     "likes": 0,
+     "likes": 2,
      "replies": 1,
      "reposts": 0,
      "quotes": 0,
@@ -781,7 +795,7 @@
     "text": "仕事のケガで「健康保険で行って」と言われたら、労災かくしの可能性がある。 労災かくしは犯罪。相談は匿名でもできる。  黙",
     "permalink": "https://www.threads.com/@onaricreations/post/DgkB9XbFds2",
     "insights": {
-     "views": 106,
+     "views": 107,
      "likes": 2,
      "replies": 0,
      "reposts": 0,
@@ -1006,22 +1020,8 @@
     "permalink": "https://www.threads.com/@onaricreations/post/Df1rpKOGxes",
     "insights": {
      "views": 7346,
-     "likes": 36,
+     "likes": 34,
      "replies": 15,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
-   },
-   {
-    "id": "18102252059415938",
-    "time": "2026-11-16T10:08:46+0000",
-    "text": "仕事は続くって言われてる。 でも、まわりの造船所はどんどん撤退してる。  新しい船の注文、今年は8割以上が中国らしい。 ",
-    "permalink": "https://www.threads.com/@onaricreations/post/DfzG0H1ltBR",
-    "insights": {
-     "views": 14285,
-     "likes": 56,
-     "replies": 16,
      "reposts": 0,
      "quotes": 0,
      "shares": 0
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-30T06:12+09:00",
+  "fetched_at": "2026-12-30T21:11+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 5,
@@ -1047,7 +1047,8 @@
     "2026-12-25": 7,
     "2026-12-26": 210,
     "2026-12-27": 2,
-    "2026-12-28": 211
+    "2026-12-28": 212,
+    "2026-12-29": 2
    },
    "page_total_media_view_unique": {
     "2026-12-21": 195,
@@ -1057,7 +1058,8 @@
     "2026-12-25": 1,
     "2026-12-26": 199,
     "2026-12-27": 2,
-    "2026-12-28": 193
+    "2026-12-28": 194,
+    "2026-12-29": 2
    },
    "page_post_engagements": {
     "2026-12-21": 0,
@@ -1067,7 +1069,8 @@
     "2026-12-25": 0,
     "2026-12-26": 0,
     "2026-12-27": 0,
-    "2026-12-28": 0
+    "2026-12-28": 0,
+    "2026-12-29": 0
    },
    "page_video_views": {
     "2026-12-21": 52,
@@ -1077,7 +1080,8 @@
     "2026-12-25": 0,
     "2026-12-26": 29,
     "2026-12-27": 1,
-    "2026-12-28": 63
+    "2026-12-28": 63,
+    "2026-12-29": 0
    },
    "page_follows": {
     "2026-12-21": 4,
@@ -1087,7 +1091,8 @@
     "2026-12-25": 4,
     "2026-12-26": 3,
     "2026-12-27": 3,
-    "2026-12-28": 5
+    "2026-12-28": 5,
+    "2026-12-29": 5
    },
    "page_daily_follows_unique": {
     "2026-12-21": 0,
@@ -1097,7 +1102,8 @@
     "2026-12-25": 0,
     "2026-12-26": 0,
     "2026-12-27": 0,
-    "2026-12-28": 2
+    "2026-12-28": 2,
+    "2026-12-29": 0
    },
    "page_views_total": {
     "2026-12-21": 0,
@@ -1107,7 +1113,8 @@
     "2026-12-25": 0,
     "2026-12-26": 0,
     "2026-12-27": 0,
-    "2026-12-28": 0
+    "2026-12-28": 0,
+    "2026-12-29": 0
    }
   },
   "reels": [
@@ -2490,11 +2497,11 @@
     "comments": 0,
     "insights": {
      "post_video_likes_by_reaction_type": {},
-     "post_video_avg_time_watched": 4191,
+     "post_video_avg_time_watched": 4169,
      "post_video_social_actions": {},
-     "post_video_view_time": 808879,
-     "blue_reels_play_count": 194,
-     "fb_reels_total_plays": 212,
+     "post_video_view_time": 813121,
+     "blue_reels_play_count": 195,
+     "fb_reels_total_plays": 213,
      "fb_reels_replay_count": 18,
      "post_video_retention_graph": {
       "0": 1,
