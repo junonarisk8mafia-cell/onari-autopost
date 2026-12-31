@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T21:11+09:00",
+ "fetched_at": "2027-01-01T06:13+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
@@ -17,8 +17,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 93,
-     "reach": 70,
+     "views": 117,
+     "reach": 109,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -53,8 +53,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 37,
-     "reach": 30,
+     "views": 39,
+     "reach": 33,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -563,7 +563,7 @@
        "end_time": "2026-12-30T08:00:00+0000"
       },
       {
-       "value": 7,
+       "value": 17,
        "end_time": "2026-12-31T08:00:00+0000"
       }
      ],
@@ -577,7 +577,7 @@
      "title": "likes",
      "description": "The number of likes on your posts.",
      "total_value": {
-      "value": 0
+      "value": 1
      }
     },
     {
@@ -597,13 +597,13 @@
      "title": "followers_count",
      "description": "This is your total number of followers on Threads.",
      "total_value": {
-      "value": 17
+      "value": 16
      }
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYmJMZAkRibVRzMnhndnZAuTmdjdTVtSWdBa3UtU0ttOExuN3ZAYNDR2TmtfejJCRDZAiWDhuWS1BRzhoWmpsSFBHZAUZAiZADVTWENiSllyNkNuc1plY3NId1RVam43VzF0bXA5aExGc0VBS3F6Y0hUVmVBNkJCNFJxY1JFUQZDZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798546308&until=1798632708",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYmJMZAkRibVRzMnhndnZAuTmdjdTVtSWdBa3UtU0ttOExuN3ZAYNDR2TmtfejJCRDZAiWDhuWS1BRzhoWmpsSFBHZAUZAiZADVTWENiSllyNkNuc1plY3NId1RVam43VzF0bXA5aExGc0VBS3F6Y0hUVmVBNkJCNFJxY1JFUQZDZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798719110&until=1798805510"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYmJMZAkRibVRzMnhndnZAuTmdjdTVtSWdBa3UtU0ttOExuN3ZAYNDR2TmtfejJCRDZAiWDhuWS1BRzhoWmpsSFBHZAUZAiZADVTWENiSllyNkNuc1plY3NId1RVam43VzF0bXA5aExGc0VBS3F6Y0hUVmVBNkJCNFJxY1JFUQZDZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798578809&until=1798665209",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYmJMZAkRibVRzMnhndnZAuTmdjdTVtSWdBa3UtU0ttOExuN3ZAYNDR2TmtfejJCRDZAiWDhuWS1BRzhoWmpsSFBHZAUZAiZADVTWENiSllyNkNuc1plY3NId1RVam43VzF0bXA5aExGc0VBS3F6Y0hUVmVBNkJCNFJxY1JFUQZDZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798751611&until=1798838011"
    }
   },
   "posts": [
@@ -613,8 +613,8 @@
     "text": "国のお金で、溶接ロボットが来る。  政府が12月24日に出した「日本成長戦略実行計画」の案（LOGISTICS TODA",
     "permalink": "https://www.threads.com/@onaricreations/post/Dhm_MG-m0Sn",
     "insights": {
-     "views": 4,
-     "likes": 0,
+     "views": 8,
+     "likes": 1,
      "replies": 0,
      "reposts": 0,
      "quotes": 0,
@@ -1030,7 +1030,7 @@
   ]
  },
  "facebook": {
-  "fetched_at": "2026-12-31T21:12+09:00",
+  "fetched_at": "2027-01-01T06:13+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 5,
@@ -1040,7 +1040,6 @@
   },
   "page_insights": {
    "page_media_view": {
-    "2026-12-22": 1,
     "2026-12-23": 1,
     "2026-12-24": 1,
     "2026-12-25": 7,
@@ -1051,7 +1050,6 @@
     "2026-12-30": 221
    },
    "page_total_media_view_unique": {
-    "2026-12-22": 1,
     "2026-12-23": 1,
     "2026-12-24": 1,
     "2026-12-25": 1,
@@ -1062,7 +1060,6 @@
     "2026-12-30": 209
    },
    "page_post_engagements": {
-    "2026-12-22": 0,
     "2026-12-23": 0,
     "2026-12-24": 0,
     "2026-12-25": 0,
@@ -1073,7 +1070,6 @@
     "2026-12-30": 0
    },
    "page_video_views": {
-    "2026-12-22": 0,
     "2026-12-23": 0,
     "2026-12-24": 0,
     "2026-12-25": 0,
@@ -1084,7 +1080,6 @@
     "2026-12-30": 23
    },
    "page_follows": {
-    "2026-12-22": 4,
     "2026-12-23": 4,
     "2026-12-24": 4,
     "2026-12-25": 4,
@@ -1095,7 +1090,6 @@
     "2026-12-30": 5
    },
    "page_daily_follows_unique": {
-    "2026-12-22": 0,
     "2026-12-23": 0,
     "2026-12-24": 0,
     "2026-12-25": 0,
@@ -1106,7 +1100,6 @@
     "2026-12-30": 0
    },
    "page_views_total": {
-    "2026-12-22": 0,
     "2026-12-23": 0,
     "2026-12-24": 0,
     "2026-12-25": 0,
