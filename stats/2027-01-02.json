@@ -1,13 +1,67 @@
 {
- "fetched_at": "2027-01-02T06:12+09:00",
+ "fetched_at": "2027-01-02T21:11+09:00",
  "instagram": {
   "account": {
    "username": "onaricreations",
    "followers_count": 21,
-   "media_count": 130,
+   "media_count": 133,
    "id": "28482597618057822"
   },
   "media": [
+   {
+    "id": "18083233376438317",
+    "time": "2027-01-02T10:12:22+0000",
+    "type": "VIDEO",
+    "caption": "建設の職人、約30年で160万人へった。  NetIB-News（12月3日）の記事より。 ・建設の職人（技能者）は、1",
+    "permalink": "https://www.instagram.com/reel/DhsIi-ohQ9p/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 68,
+     "reach": 56,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "18370930531246952",
+    "time": "2027-01-02T03:05:08+0000",
+    "type": "VIDEO",
+    "caption": "三菱が、船の工場を新しく建てる。  12月24日、三菱重工・三菱造船・山口県・下関市が協定を結んだ。 ・下関に、船体ブロ",
+    "permalink": "https://www.instagram.com/reel/DhrXpEwNMi7/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 132,
+     "reach": 121,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
+   {
+    "id": "17886302616548792",
+    "time": "2027-01-01T22:05:31+0000",
+    "type": "VIDEO",
+    "caption": "ガソリン、春まで175円。  政府が12月18日に発表（ベストカーWeb 12月19日の記事）。 ・レギュラーガソリンの",
+    "permalink": "https://www.instagram.com/reel/Dhq1WeChXHE/",
+    "likes": 0,
+    "comments": 0,
+    "insights": {
+     "views": 113,
+     "reach": 106,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0
+    }
+   },
    {
     "id": "18105985784384439",
     "time": "2027-01-01T10:14:21+0000",
@@ -17,8 +71,8 @@
     "likes": 1,
     "comments": 0,
     "insights": {
-     "views": 160,
-     "reach": 149,
+     "views": 218,
+     "reach": 198,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -35,8 +89,8 @@
     "likes": 0,
     "comments": 0,
     "insights": {
-     "views": 80,
-     "reach": 75,
+     "views": 94,
+     "reach": 89,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -53,8 +107,8 @@
     "likes": 2,
     "comments": 0,
     "insights": {
-     "views": 251,
-     "reach": 221,
+     "views": 280,
+     "reach": 257,
      "likes": 2,
      "comments": 0,
      "shares": 0,
@@ -493,60 +547,6 @@
      "saved": 0,
      "total_interactions": 1
     }
-   },
-   {
-    "id": "18134732458829297",
-    "time": "2026-12-11T10:13:54+0000",
-    "type": "CAROUSEL_ALBUM",
-    "caption": "全部あてはまったら、たぶん疲れてる。 今日もおつかれさま。 最近ずっと疲れてる人に送ってあげて。 #疲れてる大人 #ある",
-    "permalink": "https://www.instagram.com/p/DgzfQ2lkenD/",
-    "likes": 1,
-    "comments": 0,
-    "insights": {
-     "views": 9,
-     "reach": 4,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 1
-    }
-   },
-   {
-    "id": "17972587683212076",
-    "time": "2026-12-08T10:09:09+0000",
-    "type": "VIDEO",
-    "caption": "もしもの時のために、録音アプリを作った。名前は KIROKU（記録）。  ・録音は自分の端末に残る ・録音ファイルの「指",
-    "permalink": "https://www.instagram.com/reel/DgrwS08hJTQ/",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 54,
-     "reach": 48,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 0
-    }
-   },
-   {
-    "id": "18017358806764921",
-    "time": "2026-12-07T10:11:21+0000",
-    "type": "VIDEO",
-    "caption": "日曜。今週はお金と労災の話をしてきた。  ・所得税の控除が変わった ・「自業自得」でも労災は出る ・「健康保険で」は労災",
-    "permalink": "https://www.instagram.com/reel/DgpLwnKgDwz/",
-    "likes": 0,
-    "comments": 0,
-    "insights": {
-     "views": 123,
-     "reach": 109,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "saved": 0,
-     "total_interactions": 0
-    }
    }
   ]
  },
@@ -559,12 +559,12 @@
      "period": "day",
      "values": [
       {
-       "value": 28,
-       "end_time": "2026-12-31T08:00:00+0000"
+       "value": 23,
+       "end_time": "2027-01-01T08:00:00+0000"
       },
       {
-       "value": 12,
-       "end_time": "2027-01-01T08:00:00+0000"
+       "value": 218,
+       "end_time": "2027-01-02T08:00:00+0000"
       }
      ],
      "title": "views",
@@ -577,7 +577,7 @@
      "title": "likes",
      "description": "The number of likes on your posts.",
      "total_value": {
-      "value": 0
+      "value": 1
      }
     },
     {
@@ -597,23 +597,37 @@
      "title": "followers_count",
      "description": "This is your total number of followers on Threads.",
      "total_value": {
-      "value": 16
+      "value": 17
      }
     }
    ],
    "paging": {
-    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYmJMZAkRibVRzMnhndnZAuTmdjdTVtSWdBa3UtU0ttOExuN3ZAYNDR2TmtfejJCRDZAiWDhuWS1BRzhoWmpsSFBHZAUZAiZADVTWENiSllyNkNuc1plY3NId1RVam43VzF0bXA5aExGc0VBS3F6Y0hUVmVBNkJCNFJxY1JFUQZDZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798665162&until=1798751562",
-    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYmJMZAkRibVRzMnhndnZAuTmdjdTVtSWdBa3UtU0ttOExuN3ZAYNDR2TmtfejJCRDZAiWDhuWS1BRzhoWmpsSFBHZAUZAiZADVTWENiSllyNkNuc1plY3NId1RVam43VzF0bXA5aExGc0VBS3F6Y0hUVmVBNkJCNFJxY1JFUQZDZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798837964&until=1798924364"
+    "previous": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYmJMZAkRibVRzMnhndnZAuTmdjdTVtSWdBa3UtU0ttOExuN3ZAYNDR2TmtfejJCRDZAiWDhuWS1BRzhoWmpsSFBHZAUZAiZADVTWENiSllyNkNuc1plY3NId1RVam43VzF0bXA5aExGc0VBS3F6Y0hUVmVBNkJCNFJxY1JFUQZDZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798719094&until=1798805494",
+    "next": "https://graph.threads.net/v1.0/17841416095292156/threads_insights?access_token=THAAhkZCW0jzc5BYmJMZAkRibVRzMnhndnZAuTmdjdTVtSWdBa3UtU0ttOExuN3ZAYNDR2TmtfejJCRDZAiWDhuWS1BRzhoWmpsSFBHZAUZAiZADVTWENiSllyNkNuc1plY3NId1RVam43VzF0bXA5aExGc0VBS3F6Y0hUVmVBNkJCNFJxY1JFUQZDZD&metric=views%2Clikes%2Creplies%2Cfollowers_count&since=1798891896&until=1798978296"
    }
   },
   "posts": [
+   {
+    "id": "18010976648792962",
+    "time": "2027-01-02T10:13:27+0000",
+    "text": "三菱が、船の工場を新しく建てる。  12月24日、三菱重工・三菱造船・山口県・下関市が協定を結んだ。 ・下関に、船体ブロ",
+    "permalink": "https://www.threads.com/@onaricreations/post/DhsItJkFfw1",
+    "insights": {
+     "views": 192,
+     "likes": 1,
+     "replies": 0,
+     "reposts": 0,
+     "quotes": 0,
+     "shares": 0
+    }
+   },
    {
     "id": "18145229674722163",
     "time": "2027-01-01T10:13:27+0000",
     "text": "WELDON君のクイズ。いちばん足りない職人は？（建設の8職種、11月） A とび工　B 配管工　C 鉄筋工  答えは ",
     "permalink": "https://www.threads.com/@onaricreations/post/Dhpj6IVkSjC",
     "insights": {
-     "views": 10,
+     "views": 25,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -627,7 +641,7 @@
     "text": "国のお金で、溶接ロボットが来る。  政府が12月24日に出した「日本成長戦略実行計画」の案（LOGISTICS TODA",
     "permalink": "https://www.threads.com/@onaricreations/post/Dhm_MG-m0Sn",
     "insights": {
-     "views": 8,
+     "views": 9,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -641,7 +655,7 @@
     "text": "1月の給料、ちょっとだけ増える。  2027年1月1日以後に払われる給料から、所得税の天引きの表が変わる。 ・月給20万",
     "permalink": "https://www.threads.com/@onaricreations/post/DhkaYATnCuB",
     "insights": {
-     "views": 31,
+     "views": 32,
      "likes": 1,
      "replies": 0,
      "reposts": 0,
@@ -655,7 +669,7 @@
     "text": "1月から、新しい税金。  ・2027年1月から「防衛特別所得税」が始まる。所得税額の1% ・同時に「復興特別所得税」は2",
     "permalink": "https://www.threads.com/@onaricreations/post/Dhh1hAjkTlF",
     "insights": {
-     "views": 16,
+     "views": 17,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -669,7 +683,7 @@
     "text": "冬のボーナス？　フリーには、ない。  帝国データバンクの調べ（12月9日発表）。 ・冬のボーナスを増やした会社は24.2",
     "permalink": "https://www.threads.com/@onaricreations/post/DhcuMMYnHtF",
     "insights": {
-     "views": 15,
+     "views": 16,
      "likes": 0,
      "replies": 0,
      "reposts": 0,
@@ -683,7 +697,7 @@
     "text": "首相が「来年も賃上げを」。現場には届く？  12月21日、首相官邸で政府・経営者・労働組合の会議（政労使会議）。 ・首相",
     "permalink": "https://www.threads.com/@onaricreations/post/Dhct1ScFTKg",
     "insights": {
-     "views": 12,
+     "views": 13,
      "likes": 1,
      "replies": 1,
      "reposts": 0,
@@ -1012,25 +1026,11 @@
      "quotes": 0,
      "shares": 0
     }
-   },
-   {
-    "id": "17977526106160318",
-    "time": "2026-11-19T10:08:42+0000",
-    "text": "造船所で一番すごいと思うのは、クレーンの運転士。  ブロックを反転する時や、壁で見えへん所は、 玉掛けの指示だけを頼りに",
-    "permalink": "https://www.threads.com/@onaricreations/post/Df61MRMEQP3",
-    "insights": {
-     "views": 265,
-     "likes": 0,
-     "replies": 0,
-     "reposts": 0,
-     "quotes": 0,
-     "shares": 0
-    }
    }
   ]
  },
  "facebook": {
-  "fetched_at": "2027-01-02T06:12+09:00",
+  "fetched_at": "2027-01-02T21:11+09:00",
   "page": {
    "name": "Debt Welder Japan - Onari Creations",
    "followers_count": 5,
@@ -1047,7 +1047,8 @@
     "2026-12-28": 212,
     "2026-12-29": 2,
     "2026-12-30": 221,
-    "2026-12-31": 1
+    "2026-12-31": 1,
+    "2027-01-01": 1
    },
    "page_total_media_view_unique": {
     "2026-12-24": 1,
@@ -1057,7 +1058,8 @@
     "2026-12-28": 194,
     "2026-12-29": 2,
     "2026-12-30": 209,
-    "2026-12-31": 1
+    "2026-12-31": 1,
+    "2027-01-01": 1
    },
    "page_post_engagements": {
     "2026-12-24": 0,
@@ -1067,7 +1069,8 @@
     "2026-12-28": 0,
     "2026-12-29": 0,
     "2026-12-30": 0,
-    "2026-12-31": 0
+    "2026-12-31": 0,
+    "2027-01-01": 0
    },
    "page_video_views": {
     "2026-12-24": 0,
@@ -1077,7 +1080,8 @@
     "2026-12-28": 63,
     "2026-12-29": 0,
     "2026-12-30": 23,
-    "2026-12-31": 1
+    "2026-12-31": 1,
+    "2027-01-01": 1
    },
    "page_follows": {
     "2026-12-24": 4,
@@ -1087,7 +1091,8 @@
     "2026-12-28": 5,
     "2026-12-29": 5,
     "2026-12-30": 5,
-    "2026-12-31": 5
+    "2026-12-31": 5,
+    "2027-01-01": 5
    },
    "page_daily_follows_unique": {
     "2026-12-24": 0,
@@ -1097,7 +1102,8 @@
     "2026-12-28": 2,
     "2026-12-29": 0,
     "2026-12-30": 0,
-    "2026-12-31": 0
+    "2026-12-31": 0,
+    "2027-01-01": 0
    },
    "page_views_total": {
     "2026-12-24": 0,
@@ -1107,7 +1113,8 @@
     "2026-12-28": 0,
     "2026-12-29": 0,
     "2026-12-30": 0,
-    "2026-12-31": 0
+    "2026-12-31": 0,
+    "2027-01-01": 0
    }
   },
   "reels": [
